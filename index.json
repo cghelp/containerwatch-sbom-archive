@@ -1,0 +1,295 @@
+{
+  "site_url": "https://containerwatch-sbom.pages.dev",
+  "public_repo_url": "https://github.com/cghelp/containerwatch-sbom-archive",
+  "totals": {
+    "apps_count": 40,
+    "apps_with_sboms": 22,
+    "current_sboms": 203,
+    "archived_sboms": 31,
+    "new_files_written": 234,
+    "files_moved_to_archive": 0,
+    "current_limit": 10
+  },
+  "apps": [
+    {
+      "slug": "adguard-home",
+      "name": "AdGuard Home",
+      "category": "Networking & DNS",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "authelia",
+      "name": "Authelia",
+      "category": "Security & Identity",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "authentik",
+      "name": "Authentik",
+      "category": "Security & Identity",
+      "current_count": 10,
+      "archived_count": 0
+    },
+    {
+      "slug": "bookstack",
+      "name": "BookStack",
+      "category": "Productivity & Notes",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "caddy",
+      "name": "Caddy",
+      "category": "Networking & Reverse Proxy",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "elasticsearch",
+      "name": "Elasticsearch",
+      "category": "Search & Analytics",
+      "current_count": 9,
+      "archived_count": 0
+    },
+    {
+      "slug": "frigate",
+      "name": "Frigate NVR",
+      "category": "Home Automation",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "ghost",
+      "name": "Ghost",
+      "category": "Publishing & CMS",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "gitea",
+      "name": "Gitea",
+      "category": "Developer Tools",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "grafana",
+      "name": "Grafana",
+      "category": "Monitoring & Observability",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "home-assistant",
+      "name": "Home Assistant",
+      "category": "Home Automation",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "immich",
+      "name": "Immich",
+      "category": "Media & Streaming",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "jellyfin",
+      "name": "Jellyfin",
+      "category": "Media & Streaming",
+      "current_count": 10,
+      "archived_count": 2
+    },
+    {
+      "slug": "mariadb",
+      "name": "MariaDB",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "mealie",
+      "name": "Mealie",
+      "category": "Productivity & Notes",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "minio",
+      "name": "MinIO",
+      "category": "Storage & Backups",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "n8n",
+      "name": "n8n",
+      "category": "Automation & Workflows",
+      "current_count": 10,
+      "archived_count": 3
+    },
+    {
+      "slug": "nextcloud",
+      "name": "Nextcloud",
+      "category": "File Sync & Collaboration",
+      "current_count": 10,
+      "archived_count": 12
+    },
+    {
+      "slug": "nginx",
+      "name": "NGINX",
+      "category": "Networking & Reverse Proxy",
+      "current_count": 5,
+      "archived_count": 0
+    },
+    {
+      "slug": "nginx-proxy-manager",
+      "name": "Nginx Proxy Manager",
+      "category": "Networking & Reverse Proxy",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "ollama",
+      "name": "Ollama",
+      "category": "AI & LLMs",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "open-webui",
+      "name": "Open WebUI",
+      "category": "AI & LLMs",
+      "current_count": 9,
+      "archived_count": 0
+    },
+    {
+      "slug": "overseerr",
+      "name": "Overseerr",
+      "category": "Media & Streaming",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "paperless-ngx",
+      "name": "Paperless-ngx",
+      "category": "Document Management",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "pihole",
+      "name": "Pi-hole",
+      "category": "Networking & DNS",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "plex",
+      "name": "Plex Media Server",
+      "category": "Media & Streaming",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "portainer",
+      "name": "Portainer CE",
+      "category": "Container Management",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "postgres",
+      "name": "PostgreSQL",
+      "category": "Databases",
+      "current_count": 5,
+      "archived_count": 0
+    },
+    {
+      "slug": "prometheus",
+      "name": "Prometheus",
+      "category": "Monitoring & Observability",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "prowlarr",
+      "name": "Prowlarr",
+      "category": "Media & Streaming",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "radarr",
+      "name": "Radarr",
+      "category": "Media & Streaming",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "redis",
+      "name": "Redis",
+      "category": "Databases",
+      "current_count": 5,
+      "archived_count": 0
+    },
+    {
+      "slug": "sonarr",
+      "name": "Sonarr",
+      "category": "Media & Streaming",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "stirling-pdf",
+      "name": "Stirling PDF",
+      "category": "Document Management",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "syncthing",
+      "name": "Syncthing",
+      "category": "File Sync & Collaboration",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "traefik",
+      "name": "Traefik Proxy",
+      "category": "Networking & Reverse Proxy",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "uptime-kuma",
+      "name": "Uptime Kuma",
+      "category": "Monitoring & Observability",
+      "current_count": 10,
+      "archived_count": 2
+    },
+    {
+      "slug": "vaultwarden",
+      "name": "Vaultwarden",
+      "category": "Security & Identity",
+      "current_count": 10,
+      "archived_count": 1
+    },
+    {
+      "slug": "wg-easy",
+      "name": "wg-easy (WireGuard)",
+      "category": "Networking & VPN",
+      "current_count": 0,
+      "archived_count": 0
+    },
+    {
+      "slug": "wordpress",
+      "name": "WordPress",
+      "category": "Publishing & CMS",
+      "current_count": 0,
+      "archived_count": 0
+    }
+  ]
+}

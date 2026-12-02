@@ -1,0 +1,29 @@
+# Gitea — Historical SBOM Archive
+
+Painless self-hosted all-in-one Git service, package registry, and CI runner host.
+
+- **Interactive CVE & KEV View:** [https://containerwatch-sbom.pages.dev/apps/gitea/](https://containerwatch-sbom.pages.dev/apps/gitea/)
+- **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
+- **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
+- **Last Updated:** 2026-12-02T03:21:18+00:00
+
+## Current Releases (Latest 10)
+
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `1565a01ff935` | alpine 3.24.4 | 940 | 0 | 0C / 20H | 100.0 | [official--latest__1565a01ff935.cdx.json.gz](./current/official--latest__1565a01ff935.cdx.json.gz) |
+| official | `1.22` | `dfc61e347c8b` | alpine 3.20.3 | 982 | 4 | 47C / 177H | 100.0 | [official--1.22__dfc61e347c8b.cdx.json.gz](./current/official--1.22__dfc61e347c8b.cdx.json.gz) |
+| official | `28.4.0` | `1565a01ff935` | alpine 3.24.4 | 940 | 0 | 0C / 20H | 100.0 | [official--28.4.0__1565a01ff935.cdx.json.gz](./current/official--28.4.0__1565a01ff935.cdx.json.gz) |
+| official | `28.3.0` | `411af83e9be7` | alpine 3.24.3 | 940 | 2 | 2C / 26H | 100.0 | [official--28.3.0__411af83e9be7.cdx.json.gz](./current/official--28.3.0__411af83e9be7.cdx.json.gz) |
+| official | `28.2.0` | `d154aee25ff1` | alpine 3.24.2 | 943 | 2 | 8C / 50H | 100.0 | [official--28.2.0__d154aee25ff1.cdx.json.gz](./current/official--28.2.0__d154aee25ff1.cdx.json.gz) |
+| official | `28.1.0` | `52b4862a6baa` | alpine 3.24.2 | 943 | 2 | 10C / 61H | 100.0 | [official--28.1.0__52b4862a6baa.cdx.json.gz](./current/official--28.1.0__52b4862a6baa.cdx.json.gz) |
+| official | `28.0.0` | `ac83af429cdb` | alpine 3.24.2 | 943 | 2 | 10C / 62H | 100.0 | [official--28.0.0__ac83af429cdb.cdx.json.gz](./current/official--28.0.0__ac83af429cdb.cdx.json.gz) |
+| official | `1.27.3` | `d584940b7143` | alpine 3.24.1 | 973 | 2 | 15C / 94H | 100.0 | [official--1.27.3__d584940b7143.cdx.json.gz](./current/official--1.27.3__d584940b7143.cdx.json.gz) |
+| official | `1.27.2` | `b67389c60424` | alpine 3.24.1 | 973 | 2 | 15C / 94H | 100.0 | [official--1.27.2__b67389c60424.cdx.json.gz](./current/official--1.27.2__b67389c60424.cdx.json.gz) |
+| official | `1.27.1` | `b64126cf5c3f` | alpine 3.24.1 | 973 | 2 | 15C / 94H | 100.0 | [official--1.27.1__b64126cf5c3f.cdx.json.gz](./current/official--1.27.1__b64126cf5c3f.cdx.json.gz) |
+
+## Archived Releases (Historical — Older than 10 Releases)
+
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `1.27.0` | `7b58541345f5` | alpine 3.24.1 | 973 | 3 | 16C / 94H | 100.0 | [official--1.27.0__7b58541345f5.cdx.json.gz](./archive/official--1.27.0__7b58541345f5.cdx.json.gz) |

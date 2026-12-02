@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "minio",
+    "name": "MinIO",
+    "category": "Storage & Backups",
+    "description": "High-performance S3-compatible object storage server.",
+    "homepage": "https://min.io/",
+    "repo_url": "https://github.com/minio/minio"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

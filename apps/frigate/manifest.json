@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "frigate",
+    "name": "Frigate NVR",
+    "category": "Home Automation",
+    "description": "Open-source NVR with real-time local AI object detection for IP cameras.",
+    "homepage": "https://frigate.video/",
+    "repo_url": "https://github.com/blakeblackshear/frigate"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "syncthing",
+    "name": "Syncthing",
+    "category": "File Sync & Collaboration",
+    "description": "Continuous peer-to-peer decentralized file synchronization tool.",
+    "homepage": "https://syncthing.net/",
+    "repo_url": "https://github.com/syncthing/syncthing"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

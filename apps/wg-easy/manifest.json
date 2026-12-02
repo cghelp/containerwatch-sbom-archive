@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "wg-easy",
+    "name": "wg-easy (WireGuard)",
+    "category": "Networking & VPN",
+    "description": "All-in-one WireGuard VPN server and web management UI.",
+    "homepage": "https://github.com/wg-easy/wg-easy",
+    "repo_url": "https://github.com/wg-easy/wg-easy"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

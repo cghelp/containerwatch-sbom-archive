@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "ghost",
+    "name": "Ghost",
+    "category": "Publishing & CMS",
+    "description": "Modern open-source publishing platform and newsletter CMS.",
+    "homepage": "https://ghost.org/",
+    "repo_url": "https://github.com/TryGhost/Ghost"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

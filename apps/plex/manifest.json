@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "plex",
+    "name": "Plex Media Server",
+    "category": "Media & Streaming",
+    "description": "Popular self-hosted media streaming server (LinuxServer.io build).",
+    "homepage": "https://www.plex.tv/",
+    "repo_url": "https://github.com/linuxserver/docker-plex"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

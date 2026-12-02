@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "stirling-pdf",
+    "name": "Stirling PDF",
+    "category": "Document Management",
+    "description": "Locally hosted web app for PDF merging, splitting, OCR, and conversion.",
+    "homepage": "https://stirlingpdf.com/",
+    "repo_url": "https://github.com/Stirling-Tools/Stirling-PDF"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live Container & CVE Dashboard
+    url: https://containerwatch-sbom.pages.dev/
+    about: Browse public container SBOMs, CISA KEV alerts, Compose scanning, and VEX triage
+  - name: Pro Watchlist Alerts Dashboard
+    url: https://containerwatch-sbom.pages.dev/alerts/
+    about: Sign in with GitHub to configure Discord, Slack, or Webhook container alerts

@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "sonarr",
+    "name": "Sonarr",
+    "category": "Media & Streaming",
+    "description": "Automated TV series management and PVR for self-hosted media libraries.",
+    "homepage": "https://sonarr.tv/",
+    "repo_url": "https://github.com/linuxserver/docker-sonarr"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

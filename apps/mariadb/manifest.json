@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "mariadb",
+    "name": "MariaDB",
+    "category": "Databases",
+    "description": "Community-developed relational database fork of MySQL.",
+    "homepage": "https://mariadb.org/",
+    "repo_url": "https://github.com/MariaDB/mariadb-docker"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

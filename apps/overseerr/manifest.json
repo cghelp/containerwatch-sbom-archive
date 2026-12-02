@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "overseerr",
+    "name": "Overseerr",
+    "category": "Media & Streaming",
+    "description": "Request management and media discovery UI built for Plex, Sonarr, and Radarr.",
+    "homepage": "https://overseerr.dev/",
+    "repo_url": "https://github.com/sct/overseerr"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

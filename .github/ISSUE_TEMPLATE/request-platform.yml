@@ -1,0 +1,43 @@
+name: Request a Platform or Container Image
+description: Suggest a new Docker container image, Linux distro variant, or platform to add to nightly SBOM & CVE scanning
+title: "[Platform Request]: "
+labels: ["platform-request"]
+body:
+  - type: input
+    id: platform_name
+    attributes:
+      label: Platform / Container Name
+      placeholder: e.g. Authentik, Forgejo, Caddy, ClickHouse
+    validations:
+      required: true
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request Type
+      options:
+        - New Docker Container Image
+        - Additional OS / Variant Tag (e.g. Alpine, Distroless, Bookworm)
+        - New Registry or Ecosystem Support
+    validations:
+      required: true
+  - type: input
+    id: image_ref
+    attributes:
+      label: Registry & Image Repository
+      placeholder: e.g. ghcr.io/goauthentik/server or docker.io/library/caddy
+    validations:
+      required: true
+  - type: input
+    id: homepage
+    attributes:
+      label: Official Homepage / Source Repository
+      placeholder: https://github.com/...
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Preferred Tags, Architectures, or Variant Notes
+      placeholder: e.g. latest, alpine, release, amd64/arm64
+    validations:
+      required: false

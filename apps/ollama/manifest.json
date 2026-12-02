@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "ollama",
+    "name": "Ollama",
+    "category": "AI & LLMs",
+    "description": "Local LLM runtime for running Llama, Mistral, Gemma, and Qwen models.",
+    "homepage": "https://ollama.com/",
+    "repo_url": "https://github.com/ollama/ollama"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

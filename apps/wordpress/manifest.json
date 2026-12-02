@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "wordpress",
+    "name": "WordPress",
+    "category": "Publishing & CMS",
+    "description": "Popular open-source CMS and blogging platform.",
+    "homepage": "https://wordpress.org/",
+    "repo_url": "https://github.com/docker-library/wordpress"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "radarr",
+    "name": "Radarr",
+    "category": "Media & Streaming",
+    "description": "Movie collection manager for Usenet and BitTorrent users.",
+    "homepage": "https://radarr.video/",
+    "repo_url": "https://github.com/linuxserver/docker-radarr"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

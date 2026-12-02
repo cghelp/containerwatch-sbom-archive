@@ -1,0 +1,43 @@
+name: Request Pro Watchlist Early Access
+description: Request early access to ContainerWatch Pro Watchlist Alerts ($9/mo) for unlimited monitored containers
+title: "[Early Access]: "
+labels: ["early-access"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest in **Pro Watchlist Alerts** on [Docker and SBOM CVE Tracker](https://containerwatch-sbom.pages.dev/pricing/)!
+        Do **not** post passwords, tokens, webhook URLs, or private emails here.
+  - type: input
+    id: github_handle
+    attributes:
+      label: GitHub Username (for /alerts/ login)
+      placeholder: "@your-github-handle"
+    validations:
+      required: true
+  - type: dropdown
+    id: stack_size
+    attributes:
+      label: Approximate Containers Monitored
+      options:
+        - "3 - 10 containers"
+        - "11 - 25 containers"
+        - "26 - 100 containers"
+        - "100+ containers (team / org)"
+    validations:
+      required: true
+  - type: checkboxes
+    id: alert_channels
+    attributes:
+      label: Preferred Alert Channels
+      options:
+        - label: Discord Webhook
+        - label: Slack Webhook
+        - label: Custom HTTPS Webhook / ntfy / Gotify
+  - type: textarea
+    id: notes
+    attributes:
+      label: Containers or Features You Want Prioritized
+      placeholder: e.g. Traefik, Vaultwarden, Postgres, instant KEV webhook alerts...
+    validations:
+      required: false

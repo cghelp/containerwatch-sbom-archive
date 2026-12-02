@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "prowlarr",
+    "name": "Prowlarr",
+    "category": "Media & Streaming",
+    "description": "Indexer manager and proxy integrating with Sonarr, Radarr, and Readarr.",
+    "homepage": "https://prowlarr.com/",
+    "repo_url": "https://github.com/linuxserver/docker-prowlarr"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

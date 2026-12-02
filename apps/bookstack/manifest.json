@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "bookstack",
+    "name": "BookStack",
+    "category": "Productivity & Notes",
+    "description": "Organized self-hosted wiki and documentation platform (LinuxServer.io build).",
+    "homepage": "https://www.bookstackapp.com/",
+    "repo_url": "https://github.com/linuxserver/docker-bookstack"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "authelia",
+    "name": "Authelia",
+    "category": "Security & Identity",
+    "description": "Open-source authentication, 2FA, and SSO portal for reverse proxies.",
+    "homepage": "https://www.authelia.com/",
+    "repo_url": "https://github.com/authelia/authelia"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

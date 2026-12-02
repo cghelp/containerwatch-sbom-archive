@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "mealie",
+    "name": "Mealie",
+    "category": "Productivity & Notes",
+    "description": "Self-hosted recipe manager, meal planner, and shopping list app.",
+    "homepage": "https://mealie.io/",
+    "repo_url": "https://github.com/mealie-recipes/mealie"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

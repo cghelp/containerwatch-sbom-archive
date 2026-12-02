@@ -1,0 +1,15 @@
+{
+  "app": {
+    "slug": "prometheus",
+    "name": "Prometheus",
+    "category": "Monitoring & Observability",
+    "description": "Time-series metrics collection, alerting toolkit, and monitoring system.",
+    "homepage": "https://prometheus.io/",
+    "repo_url": "https://github.com/prometheus/prometheus"
+  },
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

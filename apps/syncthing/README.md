@@ -2,15 +2,28 @@
 
 Continuous peer-to-peer decentralized file synchronization tool.
 
-- **Interactive CVE & KEV View:** [https://containerwatch-sbom.pages.dev/apps/syncthing/](https://containerwatch-sbom.pages.dev/apps/syncthing/)
+- **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/syncthing/](https://sbompulse.dev/apps/syncthing/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-02T03:21:18+00:00
+- **Last Updated:** 2026-12-06T14:09:21+00:00
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `c28e86f5173b` | alpine 3.24.2 | 921 | 1 | 9C / 30H | 100.0 | [official--latest__c28e86f5173b.cdx.json.gz](./current/official--latest__c28e86f5173b.cdx.json.gz) |
+| official | `2.1.7` | `c28e86f5173b` | alpine 3.24.2 | 921 | 1 | 9C / 30H | 100.0 | [official--2.1.7__c28e86f5173b.cdx.json.gz](./current/official--2.1.7__c28e86f5173b.cdx.json.gz) |
+| official | `2.1.6` | `92e9a8bf5590` | alpine 3.24.2 | 916 | 1 | 11C / 41H | 100.0 | [official--2.1.6__92e9a8bf5590.cdx.json.gz](./current/official--2.1.6__92e9a8bf5590.cdx.json.gz) |
+| official | `2.1.5` | `84dcf202b089` | alpine 3.24.1 | 914 | 1 | 13C / 48H | 100.0 | [official--2.1.5__84dcf202b089.cdx.json.gz](./current/official--2.1.5__84dcf202b089.cdx.json.gz) |
+| official | `2.1.4` | `9c3ff56467be` | alpine 3.24.1 | 914 | 1 | 13C / 48H | 100.0 | [official--2.1.4__9c3ff56467be.cdx.json.gz](./current/official--2.1.4__9c3ff56467be.cdx.json.gz) |
+| official | `2.1.3` | `72714d73c43b` | alpine 3.24.1 | 919 | 1 | 15C / 62H | 100.0 | [official--2.1.3__72714d73c43b.cdx.json.gz](./current/official--2.1.3__72714d73c43b.cdx.json.gz) |
+| official | `2.1.2` | `d4a6dca9676d` | alpine 3.24.1 | 920 | 1 | 15C / 65H | 100.0 | [official--2.1.2__d4a6dca9676d.cdx.json.gz](./current/official--2.1.2__d4a6dca9676d.cdx.json.gz) |
+| official | `2.1.1` | `daa3fb23422a` | alpine 3.23.4 | 946 | 1 | 30C / 89H | 100.0 | [official--2.1.1__daa3fb23422a.cdx.json.gz](./current/official--2.1.1__daa3fb23422a.cdx.json.gz) |
+| official | `2.1.0` | `094995dbcdf5` | alpine 3.23.4 | 948 | 1 | 30C / 90H | 100.0 | [official--2.1.0__094995dbcdf5.cdx.json.gz](./current/official--2.1.0__094995dbcdf5.cdx.json.gz) |
+| official | `2.0.16` | `dc80aea826fe` | alpine 3.23.3 | 951 | 1 | 31C / 105H | 100.0 | [official--2.0.16__dc80aea826fe.cdx.json.gz](./current/official--2.0.16__dc80aea826fe.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `2.0.15` | `f7e45beb583a` | alpine 3.23.3 | 951 | 1 | 31C / 106H | 100.0 | [official--2.0.15__f7e45beb583a.cdx.json.gz](./archive/official--2.0.15__f7e45beb583a.cdx.json.gz) |

@@ -2,30 +2,41 @@
 
 Fair-code workflow automation tool for technical teams and self-hosters.
 
-- **Interactive CVE & KEV View:** [https://containerwatch-sbom.pages.dev/apps/n8n/](https://containerwatch-sbom.pages.dev/apps/n8n/)
+- **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/n8n/](https://sbompulse.dev/apps/n8n/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-02T03:21:18+00:00
+- **Last Updated:** 2026-12-06T14:09:21+00:00
 
 ## Current Releases (Latest 10)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `393d29f84eb1` | alpine 3.24 | 6835 | 0 | 1C / 30H | 100.0 | [official--latest__393d29f84eb1.cdx.json.gz](./current/official--latest__393d29f84eb1.cdx.json.gz) |
-| official | `3.5.0` | `3b031c2fe64a` | alpine 3.24 | 6849 | 0 | 1C / 30H | 100.0 | [official--3.5.0__3b031c2fe64a.cdx.json.gz](./current/official--3.5.0__3b031c2fe64a.cdx.json.gz) |
-| official | `3.4.1` | `393d29f84eb1` | alpine 3.24 | 6835 | 0 | 1C / 30H | 100.0 | [official--3.4.1__393d29f84eb1.cdx.json.gz](./current/official--3.4.1__393d29f84eb1.cdx.json.gz) |
-| official | `2.50.5` | `c901e2deda67` | alpine 3.24 | 6815 | 0 | 1C / 30H | 100.0 | [official--2.50.5__c901e2deda67.cdx.json.gz](./current/official--2.50.5__c901e2deda67.cdx.json.gz) |
-| official | `2.50.4` | `033c6e19e391` | alpine 3.24 | 6815 | 0 | 1C / 30H | 100.0 | [official--2.50.4__033c6e19e391.cdx.json.gz](./current/official--2.50.4__033c6e19e391.cdx.json.gz) |
-| official | `2.50.3` | `ef5931e3e9d6` | alpine 3.24 | 6815 | 0 | 1C / 30H | 100.0 | [official--2.50.3__ef5931e3e9d6.cdx.json.gz](./current/official--2.50.3__ef5931e3e9d6.cdx.json.gz) |
-| official | `2.50.2` | `1657caf413fa` | alpine 3.24 | 6815 | 0 | 1C / 30H | 100.0 | [official--2.50.2__1657caf413fa.cdx.json.gz](./current/official--2.50.2__1657caf413fa.cdx.json.gz) |
-| official | `2.50.1` | `352af39b1645` | alpine 3.24 | 6815 | 0 | 1C / 30H | 100.0 | [official--2.50.1__352af39b1645.cdx.json.gz](./current/official--2.50.1__352af39b1645.cdx.json.gz) |
-| official | `2.50.0` | `b85fdf5ddf40` | alpine 3.24 | 6815 | 0 | 1C / 30H | 100.0 | [official--2.50.0__b85fdf5ddf40.cdx.json.gz](./current/official--2.50.0__b85fdf5ddf40.cdx.json.gz) |
-| official | `2.49.9` | `928aece38434` | alpine 3.24 | 6811 | 0 | 1C / 30H | 100.0 | [official--2.49.9__928aece38434.cdx.json.gz](./current/official--2.49.9__928aece38434.cdx.json.gz) |
+| official | `latest` | `7281f487a2a3` | alpine 3.24 | 6835 | 0 | 1C / 48H | 100.0 | [official--latest__7281f487a2a3.cdx.json.gz](./current/official--latest__7281f487a2a3.cdx.json.gz) |
+| official | `3.5.3` | `4ee76a2760b8` | alpine 3.24 | 6849 | 0 | 1C / 47H | 100.0 | [official--3.5.3__4ee76a2760b8.cdx.json.gz](./current/official--3.5.3__4ee76a2760b8.cdx.json.gz) |
+| official | `3.5.2` | `8d2f5bff3b14` | alpine 3.24 | 6849 | 0 | 2C / 49H | 100.0 | [official--3.5.2__8d2f5bff3b14.cdx.json.gz](./current/official--3.5.2__8d2f5bff3b14.cdx.json.gz) |
+| official | `3.5.1` | `6e39bcda022e` | alpine 3.24 | 6849 | 0 | 2C / 49H | 100.0 | [official--3.5.1__6e39bcda022e.cdx.json.gz](./current/official--3.5.1__6e39bcda022e.cdx.json.gz) |
+| official | `3.5.0` | `3b031c2fe64a` | alpine 3.24 | 6849 | 0 | 2C / 49H | 100.0 | [official--3.5.0__3b031c2fe64a.cdx.json.gz](./current/official--3.5.0__3b031c2fe64a.cdx.json.gz) |
+| official | `3.4.4` | `7281f487a2a3` | alpine 3.24 | 6835 | 0 | 1C / 48H | 100.0 | [official--3.4.4__7281f487a2a3.cdx.json.gz](./current/official--3.4.4__7281f487a2a3.cdx.json.gz) |
+| official | `3.4.3` | `9159b232bf8c` | alpine 3.24 | 6835 | 0 | 2C / 50H | 100.0 | [official--3.4.3__9159b232bf8c.cdx.json.gz](./current/official--3.4.3__9159b232bf8c.cdx.json.gz) |
+| official | `3.4.2` | `fd276acacc09` | alpine 3.24 | 6835 | 0 | 2C / 50H | 100.0 | [official--3.4.2__fd276acacc09.cdx.json.gz](./current/official--3.4.2__fd276acacc09.cdx.json.gz) |
+| official | `3.4.1` | `393d29f84eb1` | alpine 3.24 | 6835 | 0 | 2C / 50H | 100.0 | [official--3.4.1__393d29f84eb1.cdx.json.gz](./current/official--3.4.1__393d29f84eb1.cdx.json.gz) |
+| official | `2.50.7` | `fb6a63fa8af9` | alpine 3.24 | 6815 | 0 | 2C / 50H | 100.0 | [official--2.50.7__fb6a63fa8af9.cdx.json.gz](./current/official--2.50.7__fb6a63fa8af9.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `2.49.8` | `9e236035f3ef` | alpine 3.24 | 6811 | 0 | 1C / 30H | 100.0 | [official--2.49.8__9e236035f3ef.cdx.json.gz](./archive/official--2.49.8__9e236035f3ef.cdx.json.gz) |
-| official | `2.49.7` | `97b941e279be` | alpine 3.24 | 6811 | 0 | 1C / 30H | 100.0 | [official--2.49.7__97b941e279be.cdx.json.gz](./archive/official--2.49.7__97b941e279be.cdx.json.gz) |
-| official | `latest` | `928aece38434` | alpine 3.24 | 6811 | 0 | 1C / 30H | 100.0 | [official--latest__928aece38434.cdx.json.gz](./archive/official--latest__928aece38434.cdx.json.gz) |
+| official | `2.50.6` | `424a36549b7c` | alpine 3.24 | 6815 | 0 | 2C / 50H | 100.0 | [official--2.50.6__424a36549b7c.cdx.json.gz](./archive/official--2.50.6__424a36549b7c.cdx.json.gz) |
+| official | `2.50.5` | `c901e2deda67` | alpine 3.24 | 6815 | 0 | 2C / 50H | 100.0 | [official--2.50.5__c901e2deda67.cdx.json.gz](./archive/official--2.50.5__c901e2deda67.cdx.json.gz) |
+| official | `2.50.4` | `033c6e19e391` | alpine 3.24 | 6815 | 0 | 2C / 50H | 100.0 | [official--2.50.4__033c6e19e391.cdx.json.gz](./archive/official--2.50.4__033c6e19e391.cdx.json.gz) |
+| official | `2.50.3` | `ef5931e3e9d6` | alpine 3.24 | 6815 | 0 | 2C / 50H | 100.0 | [official--2.50.3__ef5931e3e9d6.cdx.json.gz](./archive/official--2.50.3__ef5931e3e9d6.cdx.json.gz) |
+| official | `2.50.2` | `1657caf413fa` | alpine 3.24 | 6815 | 0 | 2C / 50H | 100.0 | [official--2.50.2__1657caf413fa.cdx.json.gz](./archive/official--2.50.2__1657caf413fa.cdx.json.gz) |
+| official | `2.50.1` | `352af39b1645` | alpine 3.24 | 6815 | 0 | 2C / 50H | 100.0 | [official--2.50.1__352af39b1645.cdx.json.gz](./archive/official--2.50.1__352af39b1645.cdx.json.gz) |
+| official | `2.50.0` | `b85fdf5ddf40` | alpine 3.24 | 6815 | 0 | 2C / 50H | 100.0 | [official--2.50.0__b85fdf5ddf40.cdx.json.gz](./archive/official--2.50.0__b85fdf5ddf40.cdx.json.gz) |
+| official | `2.49.9` | `928aece38434` | alpine 3.24 | 6811 | 0 | 2C / 50H | 100.0 | [official--2.49.9__928aece38434.cdx.json.gz](./archive/official--2.49.9__928aece38434.cdx.json.gz) |
+| official | `2.49.8` | `9e236035f3ef` | alpine 3.24 | 6811 | 0 | 2C / 50H | 100.0 | [official--2.49.8__9e236035f3ef.cdx.json.gz](./archive/official--2.49.8__9e236035f3ef.cdx.json.gz) |
+| official | `2.49.7` | `97b941e279be` | alpine 3.24 | 6811 | 0 | 2C / 50H | 100.0 | [official--2.49.7__97b941e279be.cdx.json.gz](./archive/official--2.49.7__97b941e279be.cdx.json.gz) |
+| official | `latest` | `928aece38434` | alpine 3.24 | 6811 | 0 | 2C / 50H | 100.0 | [official--latest__928aece38434.cdx.json.gz](./archive/official--latest__928aece38434.cdx.json.gz) |
+| official | `latest` | `fd276acacc09` | alpine 3.24 | 6835 | 0 | 2C / 50H | 100.0 | [official--latest__fd276acacc09.cdx.json.gz](./archive/official--latest__fd276acacc09.cdx.json.gz) |
+| official | `latest` | `9159b232bf8c` | alpine 3.24 | 6835 | 0 | 2C / 50H | 100.0 | [official--latest__9159b232bf8c.cdx.json.gz](./archive/official--latest__9159b232bf8c.cdx.json.gz) |
+| official | `latest` | `393d29f84eb1` | alpine 3.24 | 6835 | 0 | 2C / 50H | 100.0 | [official--latest__393d29f84eb1.cdx.json.gz](./archive/official--latest__393d29f84eb1.cdx.json.gz) |

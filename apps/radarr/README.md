@@ -2,15 +2,28 @@
 
 Movie collection manager for Usenet and BitTorrent users.
 
-- **Interactive CVE & KEV View:** [https://containerwatch-sbom.pages.dev/apps/radarr/](https://containerwatch-sbom.pages.dev/apps/radarr/)
+- **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/radarr/](https://sbompulse.dev/apps/radarr/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-02T03:21:18+00:00
+- **Last Updated:** 2026-12-06T14:09:21+00:00
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| linuxserver | `latest` | `ee90f529885f` | alpine 3.24.4 | 2017 | 0 | 0C / 9H | 79.7 | [linuxserver--latest__ee90f529885f.cdx.json.gz](./current/linuxserver--latest__ee90f529885f.cdx.json.gz) |
+| linuxserver | `0.0.5444` | `e3cb1b396c5a` | ubuntu 20.04 | 5410 | 2 | 11C / 50H | 100.0 | [linuxserver--0.0.5444__e3cb1b396c5a.cdx.json.gz](./current/linuxserver--0.0.5444__e3cb1b396c5a.cdx.json.gz) |
+| linuxserver | `0.0.5437` | `e747dcb29700` | ubuntu 20.04 | 5410 | 2 | 11C / 50H | 100.0 | [linuxserver--0.0.5437__e747dcb29700.cdx.json.gz](./current/linuxserver--0.0.5437__e747dcb29700.cdx.json.gz) |
+| linuxserver | `0.0.5426` | `bf40efd443d2` | ubuntu 20.04 | 5437 | 2 | 11C / 50H | 100.0 | [linuxserver--0.0.5426__bf40efd443d2.cdx.json.gz](./current/linuxserver--0.0.5426__bf40efd443d2.cdx.json.gz) |
+| linuxserver | `0.0.5424` | `a17704e0e566` | ubuntu 20.04 | 5437 | 2 | 11C / 50H | 100.0 | [linuxserver--0.0.5424__a17704e0e566.cdx.json.gz](./current/linuxserver--0.0.5424__a17704e0e566.cdx.json.gz) |
+| linuxserver | `0.0.5417` | `6984d43fe9e5` | ubuntu 20.04 | 5275 | 2 | 11C / 49H | 100.0 | [linuxserver--0.0.5417__6984d43fe9e5.cdx.json.gz](./current/linuxserver--0.0.5417__6984d43fe9e5.cdx.json.gz) |
+| linuxserver | `0.0.5391` | `63be82a0cd3f` | ubuntu 20.04 | 5275 | 2 | 11C / 49H | 100.0 | [linuxserver--0.0.5391__63be82a0cd3f.cdx.json.gz](./current/linuxserver--0.0.5391__63be82a0cd3f.cdx.json.gz) |
+| linuxserver | `0.0.5385` | `563f283dba04` | ubuntu 20.04 | 5275 | 2 | 11C / 49H | 100.0 | [linuxserver--0.0.5385__563f283dba04.cdx.json.gz](./current/linuxserver--0.0.5385__563f283dba04.cdx.json.gz) |
+| linuxserver | `0.0.5383` | `a8c72ccc715e` | ubuntu 20.04 | 5275 | 2 | 11C / 49H | 100.0 | [linuxserver--0.0.5383__a8c72ccc715e.cdx.json.gz](./current/linuxserver--0.0.5383__a8c72ccc715e.cdx.json.gz) |
+| linuxserver | `0.0.5380` | `3653ef3daded` | ubuntu 20.04 | 5275 | 2 | 11C / 49H | 100.0 | [linuxserver--0.0.5380__3653ef3daded.cdx.json.gz](./current/linuxserver--0.0.5380__3653ef3daded.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| linuxserver | `0.0.5379` | `50d39438f68d` | ubuntu 20.04 | 5275 | 2 | 11C / 49H | 100.0 | [linuxserver--0.0.5379__50d39438f68d.cdx.json.gz](./archive/linuxserver--0.0.5379__50d39438f68d.cdx.json.gz) |

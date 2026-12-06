@@ -2,15 +2,28 @@
 
 Time-series metrics collection, alerting toolkit, and monitoring system.
 
-- **Interactive CVE & KEV View:** [https://containerwatch-sbom.pages.dev/apps/prometheus/](https://containerwatch-sbom.pages.dev/apps/prometheus/)
+- **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/prometheus/](https://sbompulse.dev/apps/prometheus/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-02T03:21:18+00:00
+- **Last Updated:** 2026-12-06T14:09:21+00:00
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `89c1a644817e` | busybox 1.38.0 | 445 | 0 | 0C / 4H | 24.5 | [official--latest__89c1a644817e.cdx.json.gz](./current/official--latest__89c1a644817e.cdx.json.gz) |
+| official | `v3.16.0` | `89c1a644817e` | busybox 1.38.0 | 445 | 0 | 0C / 4H | 24.5 | [official--v3.16.0__89c1a644817e.cdx.json.gz](./current/official--v3.16.0__89c1a644817e.cdx.json.gz) |
+| official | `v3.15.1` | `d445d1806b38` | busybox 1.38.0 | 443 | 0 | 0C / 5H | 33.9 | [official--v3.15.1__d445d1806b38.cdx.json.gz](./current/official--v3.15.1__d445d1806b38.cdx.json.gz) |
+| official | `v3.15.0` | `86b17a25c2db` | busybox 1.38.0 | 443 | 0 | 2C / 14H | 100.0 | [official--v3.15.0__86b17a25c2db.cdx.json.gz](./current/official--v3.15.0__86b17a25c2db.cdx.json.gz) |
+| official | `v3.14.0` | `e906cef99831` | busybox 1.38.0 | 443 | 0 | 2C / 20H | 100.0 | [official--v3.14.0__e906cef99831.cdx.json.gz](./current/official--v3.14.0__e906cef99831.cdx.json.gz) |
+| official | `v3.13.5` | `dc30314819e0` | busybox 1.38.0 | 435 | 0 | 0C / 6H | 39.4 | [official--v3.13.5__dc30314819e0.cdx.json.gz](./current/official--v3.13.5__dc30314819e0.cdx.json.gz) |
+| official | `v3.13.4` | `2b23972d85f7` | busybox 1.38.0 | 435 | 0 | 2C / 17H | 100.0 | [official--v3.13.4__2b23972d85f7.cdx.json.gz](./current/official--v3.13.4__2b23972d85f7.cdx.json.gz) |
+| official | `v3.13.3` | `595c90799595` | busybox 1.38.0 | 435 | 0 | 2C / 18H | 100.0 | [official--v3.13.3__595c90799595.cdx.json.gz](./current/official--v3.13.3__595c90799595.cdx.json.gz) |
+| official | `v3.13.2` | `1147c9284172` | busybox 1.38.0 | 435 | 0 | 2C / 27H | 100.0 | [official--v3.13.2__1147c9284172.cdx.json.gz](./current/official--v3.13.2__1147c9284172.cdx.json.gz) |
+| official | `v3.13.1` | `bd2dcadfb0d1` | busybox 1.38.0 | 435 | 0 | 2C / 29H | 100.0 | [official--v3.13.1__bd2dcadfb0d1.cdx.json.gz](./current/official--v3.13.1__bd2dcadfb0d1.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `v3.13.0` | `0e698e35e50d` | busybox 1.38.0 | 435 | 0 | 2C / 30H | 100.0 | [official--v3.13.0__0e698e35e50d.cdx.json.gz](./archive/official--v3.13.0__0e698e35e50d.cdx.json.gz) |

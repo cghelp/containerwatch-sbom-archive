@@ -8,8 +8,31 @@
     "repo_url": "https://github.com/sct/overseerr"
   },
   "current_limit": 10,
-  "current_count": 0,
+  "current_count": 1,
   "archived_count": 0,
-  "current": [],
+  "current": [
+    {
+      "variant": "official",
+      "tag": "latest",
+      "digest": "sha256:4d026271272ee9241a863f4fef08e866fd81dd3e021f21a8a1570f6c3e4d0290",
+      "is_mutable": true,
+      "semver_major": null,
+      "semver_minor": null,
+      "semver_patch": null,
+      "first_seen_at": "2026-12-03T04:14:36+00:00",
+      "last_seen_at": "2026-12-06T13:55:44+00:00",
+      "os_name": "alpine",
+      "os_version": "3.23.3",
+      "component_count": 4713,
+      "scanned_at": "2026-12-06T14:07:22+00:00",
+      "critical_count": 16,
+      "high_count": 144,
+      "medium_count": 126,
+      "kev_count": 1,
+      "risk_score": 100.0,
+      "sbom_relpath": "current/official--latest__4d026271272e.cdx.json.gz",
+      "status": "current"
+    }
+  ],
   "archive": []
 }

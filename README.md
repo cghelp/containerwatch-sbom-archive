@@ -15,20 +15,20 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 
 - **Tracked Applications:** 40 (40 with exported SBOMs)
 - **Current SBOMs (`current/`):** 381
-- **Historical SBOMs (`archive/`):** 87
-- **Last Exported:** 2026-12-06T14:09:21+00:00
+- **Historical SBOMs (`archive/`):** 94
+- **Last Exported:** 2026-12-07T16:23:09+00:00
 
 ## Applications
 
 | Application | Category | Current (`<=10`) | Archived (`>10`) | Live Tracker |
 | --- | --- | ---: | ---: | --- |
-| [AdGuard Home](./apps/adguard-home/README.md) | Networking & DNS | 10 | 3 | [CVE Report](https://sbompulse.dev/apps/adguard-home/) |
+| [AdGuard Home](./apps/adguard-home/README.md) | Networking & DNS | 10 | 5 | [CVE Report](https://sbompulse.dev/apps/adguard-home/) |
 | [Authelia](./apps/authelia/README.md) | Security & Identity | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/authelia/) |
 | [Authentik](./apps/authentik/README.md) | Security & Identity | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/authentik/) |
 | [BookStack](./apps/bookstack/README.md) | Productivity & Notes | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/bookstack/) |
 | [Caddy](./apps/caddy/README.md) | Networking & Reverse Proxy | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/caddy/) |
 | [Elasticsearch](./apps/elasticsearch/README.md) | Search & Analytics | 10 | 3 | [CVE Report](https://sbompulse.dev/apps/elasticsearch/) |
-| [Frigate NVR](./apps/frigate/README.md) | Home Automation | 6 | 0 | [CVE Report](https://sbompulse.dev/apps/frigate/) |
+| [Frigate NVR](./apps/frigate/README.md) | Home Automation | 6 | 1 | [CVE Report](https://sbompulse.dev/apps/frigate/) |
 | [Garage](./apps/garage/README.md) | Storage & Backups | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/garage/) |
 | [Ghost](./apps/ghost/README.md) | Publishing & CMS | 10 | 9 | [CVE Report](https://sbompulse.dev/apps/ghost/) |
 | [Gitea](./apps/gitea/README.md) | Developer Tools | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/gitea/) |
@@ -38,7 +38,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [Jellyfin](./apps/jellyfin/README.md) | Media & Streaming | 10 | 3 | [CVE Report](https://sbompulse.dev/apps/jellyfin/) |
 | [MariaDB](./apps/mariadb/README.md) | Databases | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/mariadb/) |
 | [Mealie](./apps/mealie/README.md) | Productivity & Notes | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/mealie/) |
-| [n8n](./apps/n8n/README.md) | Automation & Workflows | 10 | 14 | [CVE Report](https://sbompulse.dev/apps/n8n/) |
+| [n8n](./apps/n8n/README.md) | Automation & Workflows | 10 | 17 | [CVE Report](https://sbompulse.dev/apps/n8n/) |
 | [Nextcloud](./apps/nextcloud/README.md) | File Sync & Collaboration | 10 | 12 | [CVE Report](https://sbompulse.dev/apps/nextcloud/) |
 | [NGINX](./apps/nginx/README.md) | Networking & Reverse Proxy | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/nginx/) |
 | [Nginx Proxy Manager](./apps/nginx-proxy-manager/README.md) | Networking & Reverse Proxy | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/nginx-proxy-manager/) |
@@ -52,7 +52,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [PostgreSQL](./apps/postgres/README.md) | Databases | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/postgres/) |
 | [Prometheus](./apps/prometheus/README.md) | Monitoring & Observability | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/prometheus/) |
 | [Prowlarr](./apps/prowlarr/README.md) | Media & Streaming | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/prowlarr/) |
-| [Radarr](./apps/radarr/README.md) | Media & Streaming | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/radarr/) |
+| [Radarr](./apps/radarr/README.md) | Media & Streaming | 10 | 2 | [CVE Report](https://sbompulse.dev/apps/radarr/) |
 | [Redis](./apps/redis/README.md) | Databases | 10 | 7 | [CVE Report](https://sbompulse.dev/apps/redis/) |
 | [Sonarr](./apps/sonarr/README.md) | Media & Streaming | 10 | 2 | [CVE Report](https://sbompulse.dev/apps/sonarr/) |
 | [Stirling PDF](./apps/stirling-pdf/README.md) | Document Management | 10 | 1 | [CVE Report](https://sbompulse.dev/apps/stirling-pdf/) |

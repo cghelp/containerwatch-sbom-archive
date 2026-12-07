@@ -5,25 +5,25 @@ Popular self-hosted media streaming server (LinuxServer.io build).
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/plex/](https://sbompulse.dev/apps/plex/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-06T14:09:21+00:00
+- **Last Updated:** 2026-12-07T16:23:09+00:00
 
 ## Current Releases (Latest 10)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `0210ec67312a` | ubuntu 26.04 | 9485 | 0 | 0C / 10H | 100.0 | [linuxserver--latest__0210ec67312a.cdx.json.gz](./current/linuxserver--latest__0210ec67312a.cdx.json.gz) |
-| linuxserver | `1.43.6.11212-fa660d0cd-ls336` | `0210ec67312a` | ubuntu 26.04 | 9485 | 0 | 0C / 10H | 100.0 | [linuxserver--1.43.6.11212-fa660d0cd-ls336__0210ec67312a.cdx.json.gz](./current/linuxserver--1.43.6.11212-fa660d0cd-ls336__0210ec67312a.cdx.json.gz) |
-| linuxserver | `1.43.6` | `0210ec67312a` | ubuntu 26.04 | 9485 | 0 | 0C / 10H | 100.0 | [linuxserver--1.43.6__0210ec67312a.cdx.json.gz](./current/linuxserver--1.43.6__0210ec67312a.cdx.json.gz) |
-| linuxserver | `1.43.5.11079-b3b13e506-ls335` | `a03df1da0204` | ubuntu 26.04 | 10239 | 0 | 0C / 10H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls335__a03df1da0204.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls335__a03df1da0204.cdx.json.gz) |
-| linuxserver | `1.43.5.11079-b3b13e506-ls334` | `6c7c526c69e8` | ubuntu 26.04 | 10239 | 0 | 0C / 10H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls334__6c7c526c69e8.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls334__6c7c526c69e8.cdx.json.gz) |
-| linuxserver | `1.43.5.11079-b3b13e506-ls333` | `0bb69671f2c1` | ubuntu 26.04 | 10239 | 0 | 0C / 10H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls333__0bb69671f2c1.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls333__0bb69671f2c1.cdx.json.gz) |
-| linuxserver | `1.43.5.11079-b3b13e506-ls332` | `ed1bd72d15b9` | ubuntu 26.04 | 10237 | 0 | 0C / 11H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls332__ed1bd72d15b9.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls332__ed1bd72d15b9.cdx.json.gz) |
-| linuxserver | `1.43.5.11079-b3b13e506-ls331` | `2babffe6d5fd` | ubuntu 26.04 | 10237 | 0 | 0C / 11H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls331__2babffe6d5fd.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls331__2babffe6d5fd.cdx.json.gz) |
-| linuxserver | `1.43.5.11079-b3b13e506-ls330` | `e95378a5a0bd` | ubuntu 26.04 | 10237 | 1 | 3C / 20H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls330__e95378a5a0bd.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls330__e95378a5a0bd.cdx.json.gz) |
-| linuxserver | `1.43.5.11029-6bf8af3f0-ls329` | `478be45a2abf` | ubuntu 26.04 | 10238 | 1 | 5C / 34H | 100.0 | [linuxserver--1.43.5.11029-6bf8af3f0-ls329__478be45a2abf.cdx.json.gz](./current/linuxserver--1.43.5.11029-6bf8af3f0-ls329__478be45a2abf.cdx.json.gz) |
+| linuxserver | `latest` | `0210ec67312a` | ubuntu 26.04 | 9485 | 0 | 0C / 11H | 100.0 | [linuxserver--latest__0210ec67312a.cdx.json.gz](./current/linuxserver--latest__0210ec67312a.cdx.json.gz) |
+| linuxserver | `1.43.6.11212-fa660d0cd-ls336` | `0210ec67312a` | ubuntu 26.04 | 9485 | 0 | 0C / 11H | 100.0 | [linuxserver--1.43.6.11212-fa660d0cd-ls336__0210ec67312a.cdx.json.gz](./current/linuxserver--1.43.6.11212-fa660d0cd-ls336__0210ec67312a.cdx.json.gz) |
+| linuxserver | `1.43.6` | `0210ec67312a` | ubuntu 26.04 | 9485 | 0 | 0C / 11H | 100.0 | [linuxserver--1.43.6__0210ec67312a.cdx.json.gz](./current/linuxserver--1.43.6__0210ec67312a.cdx.json.gz) |
+| linuxserver | `1.43.5.11079-b3b13e506-ls335` | `a03df1da0204` | ubuntu 26.04 | 10239 | 0 | 0C / 11H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls335__a03df1da0204.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls335__a03df1da0204.cdx.json.gz) |
+| linuxserver | `1.43.5.11079-b3b13e506-ls334` | `6c7c526c69e8` | ubuntu 26.04 | 10239 | 0 | 0C / 11H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls334__6c7c526c69e8.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls334__6c7c526c69e8.cdx.json.gz) |
+| linuxserver | `1.43.5.11079-b3b13e506-ls333` | `0bb69671f2c1` | ubuntu 26.04 | 10239 | 0 | 0C / 11H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls333__0bb69671f2c1.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls333__0bb69671f2c1.cdx.json.gz) |
+| linuxserver | `1.43.5.11079-b3b13e506-ls332` | `ed1bd72d15b9` | ubuntu 26.04 | 10237 | 0 | 0C / 12H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls332__ed1bd72d15b9.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls332__ed1bd72d15b9.cdx.json.gz) |
+| linuxserver | `1.43.5.11079-b3b13e506-ls331` | `2babffe6d5fd` | ubuntu 26.04 | 10237 | 0 | 0C / 12H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls331__2babffe6d5fd.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls331__2babffe6d5fd.cdx.json.gz) |
+| linuxserver | `1.43.5.11079-b3b13e506-ls330` | `e95378a5a0bd` | ubuntu 26.04 | 10237 | 1 | 3C / 21H | 100.0 | [linuxserver--1.43.5.11079-b3b13e506-ls330__e95378a5a0bd.cdx.json.gz](./current/linuxserver--1.43.5.11079-b3b13e506-ls330__e95378a5a0bd.cdx.json.gz) |
+| linuxserver | `1.43.5.11029-6bf8af3f0-ls329` | `478be45a2abf` | ubuntu 26.04 | 10238 | 1 | 5C / 35H | 100.0 | [linuxserver--1.43.5.11029-6bf8af3f0-ls329__478be45a2abf.cdx.json.gz](./current/linuxserver--1.43.5.11029-6bf8af3f0-ls329__478be45a2abf.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `1.43.5` | `a03df1da0204` | ubuntu 26.04 | 10239 | 0 | 0C / 10H | 100.0 | [linuxserver--1.43.5__a03df1da0204.cdx.json.gz](./archive/linuxserver--1.43.5__a03df1da0204.cdx.json.gz) |
+| linuxserver | `1.43.5` | `a03df1da0204` | ubuntu 26.04 | 10239 | 0 | 0C / 11H | 100.0 | [linuxserver--1.43.5__a03df1da0204.cdx.json.gz](./archive/linuxserver--1.43.5__a03df1da0204.cdx.json.gz) |

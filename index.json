@@ -5,9 +5,9 @@
     "apps_count": 40,
     "apps_with_sboms": 40,
     "current_sboms": 381,
-    "archived_sboms": 87,
-    "new_files_written": 234,
-    "files_moved_to_archive": 18,
+    "archived_sboms": 94,
+    "new_files_written": 7,
+    "files_moved_to_archive": 7,
     "current_limit": 10
   },
   "apps": [
@@ -16,7 +16,7 @@
       "name": "AdGuard Home",
       "category": "Networking & DNS",
       "current_count": 10,
-      "archived_count": 3
+      "archived_count": 5
     },
     {
       "slug": "authelia",
@@ -58,7 +58,7 @@
       "name": "Frigate NVR",
       "category": "Home Automation",
       "current_count": 6,
-      "archived_count": 0
+      "archived_count": 1
     },
     {
       "slug": "garage",
@@ -128,7 +128,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 14
+      "archived_count": 17
     },
     {
       "slug": "nextcloud",
@@ -226,7 +226,7 @@
       "name": "Radarr",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 1
+      "archived_count": 2
     },
     {
       "slug": "redis",

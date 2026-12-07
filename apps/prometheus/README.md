@@ -5,7 +5,7 @@ Time-series metrics collection, alerting toolkit, and monitoring system.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/prometheus/](https://sbompulse.dev/apps/prometheus/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-06T14:09:21+00:00
+- **Last Updated:** 2026-12-07T16:23:09+00:00
 
 ## Current Releases (Latest 10)
 

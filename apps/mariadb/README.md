@@ -5,25 +5,25 @@ Community-developed relational database fork of MySQL.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/mariadb/](https://sbompulse.dev/apps/mariadb/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-06T14:09:21+00:00
+- **Last Updated:** 2026-12-07T16:23:09+00:00
 
 ## Current Releases (Latest 10)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `430ac7555f97` | ubuntu 26.04 | 8534 | 0 | 3C / 42H | 100.0 | [official--latest__430ac7555f97.cdx.json.gz](./current/official--latest__430ac7555f97.cdx.json.gz) |
-| official | `11` | `18a884978dcc` | ubuntu 24.04 | 5304 | 0 | 3C / 36H | 100.0 | [official--11__18a884978dcc.cdx.json.gz](./current/official--11__18a884978dcc.cdx.json.gz) |
-| official | `13.1.2` | `430ac7555f97` | ubuntu 26.04 | 8534 | 0 | 3C / 42H | 100.0 | [official--13.1.2__430ac7555f97.cdx.json.gz](./current/official--13.1.2__430ac7555f97.cdx.json.gz) |
-| official | `13.0.2` | `4817c4f8ac0c` | ubuntu 26.04 | 8531 | 0 | 3C / 42H | 100.0 | [official--13.0.2__4817c4f8ac0c.cdx.json.gz](./current/official--13.0.2__4817c4f8ac0c.cdx.json.gz) |
-| official | `12.3.4` | `c4186ae3f2e4` | ubuntu 24.04 | 5311 | 0 | 3C / 36H | 100.0 | [official--12.3.4__c4186ae3f2e4.cdx.json.gz](./current/official--12.3.4__c4186ae3f2e4.cdx.json.gz) |
-| official | `12.3.3` | `498c22ac4abb` | ubuntu 24.04 | 5319 | 0 | 3C / 36H | 100.0 | [official--12.3.3__498c22ac4abb.cdx.json.gz](./current/official--12.3.3__498c22ac4abb.cdx.json.gz) |
-| official | `12.3.2` | `63b29a06fbde` | ubuntu 24.04 | 5319 | 0 | 4C / 45H | 100.0 | [official--12.3.2__63b29a06fbde.cdx.json.gz](./current/official--12.3.2__63b29a06fbde.cdx.json.gz) |
-| official | `12.2.2` | `42a27baaba3e` | ubuntu 24.04 | 5336 | 0 | 5C / 51H | 100.0 | [official--12.2.2__42a27baaba3e.cdx.json.gz](./current/official--12.2.2__42a27baaba3e.cdx.json.gz) |
-| official | `11.8.10` | `18a884978dcc` | ubuntu 24.04 | 5304 | 0 | 3C / 36H | 100.0 | [official--11.8.10__18a884978dcc.cdx.json.gz](./current/official--11.8.10__18a884978dcc.cdx.json.gz) |
-| official | `11.8.9` | `6e562000e74c` | ubuntu 24.04 | 5312 | 0 | 3C / 36H | 100.0 | [official--11.8.9__6e562000e74c.cdx.json.gz](./current/official--11.8.9__6e562000e74c.cdx.json.gz) |
+| official | `latest` | `430ac7555f97` | ubuntu 26.04 | 8534 | 0 | 3C / 43H | 100.0 | [official--latest__430ac7555f97.cdx.json.gz](./current/official--latest__430ac7555f97.cdx.json.gz) |
+| official | `11` | `18a884978dcc` | ubuntu 24.04 | 5304 | 0 | 3C / 37H | 100.0 | [official--11__18a884978dcc.cdx.json.gz](./current/official--11__18a884978dcc.cdx.json.gz) |
+| official | `13.1.2` | `430ac7555f97` | ubuntu 26.04 | 8534 | 0 | 3C / 43H | 100.0 | [official--13.1.2__430ac7555f97.cdx.json.gz](./current/official--13.1.2__430ac7555f97.cdx.json.gz) |
+| official | `13.0.2` | `4817c4f8ac0c` | ubuntu 26.04 | 8531 | 0 | 3C / 43H | 100.0 | [official--13.0.2__4817c4f8ac0c.cdx.json.gz](./current/official--13.0.2__4817c4f8ac0c.cdx.json.gz) |
+| official | `12.3.4` | `c4186ae3f2e4` | ubuntu 24.04 | 5311 | 0 | 3C / 37H | 100.0 | [official--12.3.4__c4186ae3f2e4.cdx.json.gz](./current/official--12.3.4__c4186ae3f2e4.cdx.json.gz) |
+| official | `12.3.3` | `498c22ac4abb` | ubuntu 24.04 | 5319 | 0 | 3C / 37H | 100.0 | [official--12.3.3__498c22ac4abb.cdx.json.gz](./current/official--12.3.3__498c22ac4abb.cdx.json.gz) |
+| official | `12.3.2` | `63b29a06fbde` | ubuntu 24.04 | 5319 | 0 | 4C / 46H | 100.0 | [official--12.3.2__63b29a06fbde.cdx.json.gz](./current/official--12.3.2__63b29a06fbde.cdx.json.gz) |
+| official | `12.2.2` | `42a27baaba3e` | ubuntu 24.04 | 5336 | 0 | 5C / 52H | 100.0 | [official--12.2.2__42a27baaba3e.cdx.json.gz](./current/official--12.2.2__42a27baaba3e.cdx.json.gz) |
+| official | `11.8.10` | `18a884978dcc` | ubuntu 24.04 | 5304 | 0 | 3C / 37H | 100.0 | [official--11.8.10__18a884978dcc.cdx.json.gz](./current/official--11.8.10__18a884978dcc.cdx.json.gz) |
+| official | `11.8.9` | `6e562000e74c` | ubuntu 24.04 | 5312 | 0 | 3C / 37H | 100.0 | [official--11.8.9__6e562000e74c.cdx.json.gz](./current/official--11.8.9__6e562000e74c.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `11.8.8` | `e564bcaefb87` | ubuntu 24.04 | 5312 | 0 | 4C / 45H | 100.0 | [official--11.8.8__e564bcaefb87.cdx.json.gz](./archive/official--11.8.8__e564bcaefb87.cdx.json.gz) |
+| official | `11.8.8` | `e564bcaefb87` | ubuntu 24.04 | 5312 | 0 | 4C / 46H | 100.0 | [official--11.8.8__e564bcaefb87.cdx.json.gz](./archive/official--11.8.8__e564bcaefb87.cdx.json.gz) |

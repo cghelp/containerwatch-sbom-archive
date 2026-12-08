@@ -5,33 +5,33 @@ Modern open-source publishing platform and newsletter CMS.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/ghost/](https://sbompulse.dev/apps/ghost/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-07T16:23:09+00:00
+- **Last Updated:** 2026-12-08T16:18:34+00:00
 
 ## Current Releases (Latest 10)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `81aec973713a` | debian 12.15 | 6115 | 0 | 4C / 70H | 100.0 | [official--latest__81aec973713a.cdx.json.gz](./current/official--latest__81aec973713a.cdx.json.gz) |
-| official | `5-alpine` | `2341e27e1f3f` | alpine 3.23.3 | 5228 | 1 | 21C / 233H | 100.0 | [official--5-alpine__2341e27e1f3f.cdx.json.gz](./current/official--5-alpine__2341e27e1f3f.cdx.json.gz) |
-| official | `6.81.2-alpine` | `6ee8b8a65693` | alpine 3.24.4 | 3230 | 0 | 5C / 77H | 100.0 | [official--6.81.2-alpine__6ee8b8a65693.cdx.json.gz](./current/official--6.81.2-alpine__6ee8b8a65693.cdx.json.gz) |
-| official | `6.81.2` | `81aec973713a` | debian 12.15 | 6115 | 0 | 4C / 70H | 100.0 | [official--6.81.2__81aec973713a.cdx.json.gz](./current/official--6.81.2__81aec973713a.cdx.json.gz) |
-| official | `6.81.1-alpine` | `265110fe1a5a` | alpine 3.24.4 | 3230 | 0 | 5C / 77H | 100.0 | [official--6.81.1-alpine__265110fe1a5a.cdx.json.gz](./current/official--6.81.1-alpine__265110fe1a5a.cdx.json.gz) |
-| official | `6.81.1` | `5ddcd4036b51` | debian 12.15 | 6115 | 0 | 4C / 70H | 100.0 | [official--6.81.1__5ddcd4036b51.cdx.json.gz](./current/official--6.81.1__5ddcd4036b51.cdx.json.gz) |
-| official | `6.81.0-alpine` | `006190a8397f` | alpine 3.24.4 | 3230 | 0 | 5C / 77H | 100.0 | [official--6.81.0-alpine__006190a8397f.cdx.json.gz](./current/official--6.81.0-alpine__006190a8397f.cdx.json.gz) |
-| official | `6.81.0` | `c44688147a25` | debian 12.15 | 6115 | 0 | 4C / 70H | 100.0 | [official--6.81.0__c44688147a25.cdx.json.gz](./current/official--6.81.0__c44688147a25.cdx.json.gz) |
-| official | `6.80.0-alpine` | `d9620e63d76e` | alpine 3.23.8 | 3232 | 0 | 5C / 79H | 100.0 | [official--6.80.0-alpine__d9620e63d76e.cdx.json.gz](./current/official--6.80.0-alpine__d9620e63d76e.cdx.json.gz) |
-| official | `6.80.0` | `5bcb412a699e` | debian 12.15 | 6117 | 0 | 4C / 72H | 100.0 | [official--6.80.0__5bcb412a699e.cdx.json.gz](./current/official--6.80.0__5bcb412a699e.cdx.json.gz) |
+| official | `latest` | `81aec973713a` | debian 12.15 | 6115 | 0 | 4C / 72H | 100.0 | [official--latest__81aec973713a.cdx.json.gz](./current/official--latest__81aec973713a.cdx.json.gz) |
+| official | `5-alpine` | `2341e27e1f3f` | alpine 3.23.3 | 5228 | 1 | 21C / 234H | 100.0 | [official--5-alpine__2341e27e1f3f.cdx.json.gz](./current/official--5-alpine__2341e27e1f3f.cdx.json.gz) |
+| official | `6.81.2-alpine` | `6ee8b8a65693` | alpine 3.24.4 | 3230 | 0 | 5C / 78H | 100.0 | [official--6.81.2-alpine__6ee8b8a65693.cdx.json.gz](./current/official--6.81.2-alpine__6ee8b8a65693.cdx.json.gz) |
+| official | `6.81.2` | `81aec973713a` | debian 12.15 | 6115 | 0 | 4C / 72H | 100.0 | [official--6.81.2__81aec973713a.cdx.json.gz](./current/official--6.81.2__81aec973713a.cdx.json.gz) |
+| official | `6.81.1-alpine` | `265110fe1a5a` | alpine 3.24.4 | 3230 | 0 | 5C / 78H | 100.0 | [official--6.81.1-alpine__265110fe1a5a.cdx.json.gz](./current/official--6.81.1-alpine__265110fe1a5a.cdx.json.gz) |
+| official | `6.81.1` | `5ddcd4036b51` | debian 12.15 | 6115 | 0 | 4C / 72H | 100.0 | [official--6.81.1__5ddcd4036b51.cdx.json.gz](./current/official--6.81.1__5ddcd4036b51.cdx.json.gz) |
+| official | `6.81.0-alpine` | `006190a8397f` | alpine 3.24.4 | 3230 | 0 | 5C / 78H | 100.0 | [official--6.81.0-alpine__006190a8397f.cdx.json.gz](./current/official--6.81.0-alpine__006190a8397f.cdx.json.gz) |
+| official | `6.81.0` | `c44688147a25` | debian 12.15 | 6115 | 0 | 4C / 72H | 100.0 | [official--6.81.0__c44688147a25.cdx.json.gz](./current/official--6.81.0__c44688147a25.cdx.json.gz) |
+| official | `6.80.0-alpine` | `d9620e63d76e` | alpine 3.23.8 | 3232 | 0 | 5C / 80H | 100.0 | [official--6.80.0-alpine__d9620e63d76e.cdx.json.gz](./current/official--6.80.0-alpine__d9620e63d76e.cdx.json.gz) |
+| official | `6.80.0` | `5bcb412a699e` | debian 12.15 | 6117 | 0 | 4C / 74H | 100.0 | [official--6.80.0__5bcb412a699e.cdx.json.gz](./current/official--6.80.0__5bcb412a699e.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `6.79.0` | `0a0327b1b245` | debian 12.15 | 6111 | 0 | 4C / 80H | 100.0 | [official--6.79.0__0a0327b1b245.cdx.json.gz](./archive/official--6.79.0__0a0327b1b245.cdx.json.gz) |
-| official | `6.79.0-alpine` | `fe638cd95b61` | alpine 3.23.8 | 3226 | 0 | 5C / 79H | 100.0 | [official--6.79.0-alpine__fe638cd95b61.cdx.json.gz](./archive/official--6.79.0-alpine__fe638cd95b61.cdx.json.gz) |
-| official | `6.78.0-alpine` | `2fcbb1406f39` | alpine 3.23.8 | 3222 | 0 | 5C / 79H | 100.0 | [official--6.78.0-alpine__2fcbb1406f39.cdx.json.gz](./archive/official--6.78.0-alpine__2fcbb1406f39.cdx.json.gz) |
-| official | `6.78.0` | `777321033467` | debian 12.15 | 6107 | 0 | 4C / 80H | 100.0 | [official--6.78.0__777321033467.cdx.json.gz](./archive/official--6.78.0__777321033467.cdx.json.gz) |
-| official | `6.77.0-alpine` | `3c111909ca38` | alpine 3.23.8 | 3222 | 0 | 5C / 79H | 100.0 | [official--6.77.0-alpine__3c111909ca38.cdx.json.gz](./archive/official--6.77.0-alpine__3c111909ca38.cdx.json.gz) |
-| official | `6.77.0` | `3bf9c34dc760` | debian 12.15 | 6107 | 0 | 4C / 80H | 100.0 | [official--6.77.0__3bf9c34dc760.cdx.json.gz](./archive/official--6.77.0__3bf9c34dc760.cdx.json.gz) |
-| official | `6.76.0-alpine` | `219b3c91a5f1` | alpine 3.23.8 | 3246 | 0 | 5C / 79H | 100.0 | [official--6.76.0-alpine__219b3c91a5f1.cdx.json.gz](./archive/official--6.76.0-alpine__219b3c91a5f1.cdx.json.gz) |
-| official | `latest` | `c44688147a25` | debian 12.15 | 6115 | 0 | 4C / 70H | 100.0 | [official--latest__c44688147a25.cdx.json.gz](./archive/official--latest__c44688147a25.cdx.json.gz) |
-| official | `latest` | `5bcb412a699e` | debian 12.15 | 6117 | 0 | 4C / 72H | 100.0 | [official--latest__5bcb412a699e.cdx.json.gz](./archive/official--latest__5bcb412a699e.cdx.json.gz) |
+| official | `6.79.0` | `0a0327b1b245` | debian 12.15 | 6111 | 0 | 4C / 86H | 100.0 | [official--6.79.0__0a0327b1b245.cdx.json.gz](./archive/official--6.79.0__0a0327b1b245.cdx.json.gz) |
+| official | `6.79.0-alpine` | `fe638cd95b61` | alpine 3.23.8 | 3226 | 0 | 5C / 80H | 100.0 | [official--6.79.0-alpine__fe638cd95b61.cdx.json.gz](./archive/official--6.79.0-alpine__fe638cd95b61.cdx.json.gz) |
+| official | `6.78.0-alpine` | `2fcbb1406f39` | alpine 3.23.8 | 3222 | 0 | 5C / 81H | 100.0 | [official--6.78.0-alpine__2fcbb1406f39.cdx.json.gz](./archive/official--6.78.0-alpine__2fcbb1406f39.cdx.json.gz) |
+| official | `6.78.0` | `777321033467` | debian 12.15 | 6107 | 0 | 4C / 86H | 100.0 | [official--6.78.0__777321033467.cdx.json.gz](./archive/official--6.78.0__777321033467.cdx.json.gz) |
+| official | `6.77.0-alpine` | `3c111909ca38` | alpine 3.23.8 | 3222 | 0 | 5C / 81H | 100.0 | [official--6.77.0-alpine__3c111909ca38.cdx.json.gz](./archive/official--6.77.0-alpine__3c111909ca38.cdx.json.gz) |
+| official | `6.77.0` | `3bf9c34dc760` | debian 12.15 | 6107 | 0 | 4C / 86H | 100.0 | [official--6.77.0__3bf9c34dc760.cdx.json.gz](./archive/official--6.77.0__3bf9c34dc760.cdx.json.gz) |
+| official | `6.76.0-alpine` | `219b3c91a5f1` | alpine 3.23.8 | 3246 | 0 | 5C / 81H | 100.0 | [official--6.76.0-alpine__219b3c91a5f1.cdx.json.gz](./archive/official--6.76.0-alpine__219b3c91a5f1.cdx.json.gz) |
+| official | `latest` | `c44688147a25` | debian 12.15 | 6115 | 0 | 4C / 72H | 100.0 | [official--latest__c44688147a25.cdx.json.gz](./archive/official--latest__c44688147a25.cdx.json.gz) |
+| official | `latest` | `5bcb412a699e` | debian 12.15 | 6117 | 0 | 4C / 74H | 100.0 | [official--latest__5bcb412a699e.cdx.json.gz](./archive/official--latest__5bcb412a699e.cdx.json.gz) |

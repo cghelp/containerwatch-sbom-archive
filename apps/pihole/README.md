@@ -5,25 +5,25 @@ Network-wide ad blocking and local DNS sinkhole server.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/pihole/](https://sbompulse.dev/apps/pihole/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-07T16:23:09+00:00
+- **Last Updated:** 2026-12-08T16:18:34+00:00
 
 ## Current Releases (Latest 10)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `52762e162016` | alpine 3.24.3 | 1882 | 0 | 1C / 14H | 100.0 | [official--latest__52762e162016.cdx.json.gz](./current/official--latest__52762e162016.cdx.json.gz) |
-| official | `2026.11.0` | `52762e162016` | alpine 3.24.3 | 1882 | 0 | 1C / 14H | 100.0 | [official--2026.11.0__52762e162016.cdx.json.gz](./current/official--2026.11.0__52762e162016.cdx.json.gz) |
-| official | `2026.10.1` | `1c7aba2fdaa0` | alpine 3.24.3 | 1893 | 0 | 1C / 16H | 100.0 | [official--2026.10.1__1c7aba2fdaa0.cdx.json.gz](./current/official--2026.10.1__1c7aba2fdaa0.cdx.json.gz) |
-| official | `2026.10.0` | `d8d848307ffe` | alpine 3.24.2 | 1893 | 1 | 9C / 41H | 100.0 | [official--2026.10.0__d8d848307ffe.cdx.json.gz](./current/official--2026.10.0__d8d848307ffe.cdx.json.gz) |
-| official | `2026.09.0` | `bd3fc82ee1b1` | alpine 3.24.1 | 1891 | 1 | 11C / 55H | 100.0 | [official--2026.09.0__bd3fc82ee1b1.cdx.json.gz](./current/official--2026.09.0__bd3fc82ee1b1.cdx.json.gz) |
-| official | `2026.07.2` | `7c96327ecfb9` | alpine 3.24.1 | 1893 | 1 | 13C / 73H | 100.0 | [official--2026.07.2__7c96327ecfb9.cdx.json.gz](./current/official--2026.07.2__7c96327ecfb9.cdx.json.gz) |
-| official | `2026.07.1` | `4ed398159568` | alpine 3.24.1 | 1893 | 1 | 13C / 73H | 100.0 | [official--2026.07.1__4ed398159568.cdx.json.gz](./current/official--2026.07.1__4ed398159568.cdx.json.gz) |
-| official | `2026.07.0` | `06039fe9be1e` | alpine 3.24.1 | 1893 | 1 | 13C / 73H | 100.0 | [official--2026.07.0__06039fe9be1e.cdx.json.gz](./current/official--2026.07.0__06039fe9be1e.cdx.json.gz) |
-| official | `2026.06.0` | `1969825bde76` | alpine 3.23.4 | 1890 | 1 | 21C / 91H | 100.0 | [official--2026.06.0__1969825bde76.cdx.json.gz](./current/official--2026.06.0__1969825bde76.cdx.json.gz) |
-| official | `2026.05.0` | `441d3146d6b4` | alpine 3.23.4 | 1892 | 1 | 22C / 95H | 100.0 | [official--2026.05.0__441d3146d6b4.cdx.json.gz](./current/official--2026.05.0__441d3146d6b4.cdx.json.gz) |
+| official | `latest` | `52762e162016` | alpine 3.24.3 | 1882 | 0 | 1C / 13H | 100.0 | [official--latest__52762e162016.cdx.json.gz](./current/official--latest__52762e162016.cdx.json.gz) |
+| official | `2026.11.0` | `52762e162016` | alpine 3.24.3 | 1882 | 0 | 1C / 13H | 100.0 | [official--2026.11.0__52762e162016.cdx.json.gz](./current/official--2026.11.0__52762e162016.cdx.json.gz) |
+| official | `2026.10.1` | `1c7aba2fdaa0` | alpine 3.24.3 | 1893 | 0 | 1C / 15H | 100.0 | [official--2026.10.1__1c7aba2fdaa0.cdx.json.gz](./current/official--2026.10.1__1c7aba2fdaa0.cdx.json.gz) |
+| official | `2026.10.0` | `d8d848307ffe` | alpine 3.24.2 | 1893 | 1 | 9C / 40H | 100.0 | [official--2026.10.0__d8d848307ffe.cdx.json.gz](./current/official--2026.10.0__d8d848307ffe.cdx.json.gz) |
+| official | `2026.09.0` | `bd3fc82ee1b1` | alpine 3.24.1 | 1891 | 1 | 11C / 54H | 100.0 | [official--2026.09.0__bd3fc82ee1b1.cdx.json.gz](./current/official--2026.09.0__bd3fc82ee1b1.cdx.json.gz) |
+| official | `2026.07.2` | `7c96327ecfb9` | alpine 3.24.1 | 1893 | 1 | 13C / 70H | 100.0 | [official--2026.07.2__7c96327ecfb9.cdx.json.gz](./current/official--2026.07.2__7c96327ecfb9.cdx.json.gz) |
+| official | `2026.07.1` | `4ed398159568` | alpine 3.24.1 | 1893 | 1 | 13C / 70H | 100.0 | [official--2026.07.1__4ed398159568.cdx.json.gz](./current/official--2026.07.1__4ed398159568.cdx.json.gz) |
+| official | `2026.07.0` | `06039fe9be1e` | alpine 3.24.1 | 1893 | 1 | 13C / 70H | 100.0 | [official--2026.07.0__06039fe9be1e.cdx.json.gz](./current/official--2026.07.0__06039fe9be1e.cdx.json.gz) |
+| official | `2026.06.0` | `1969825bde76` | alpine 3.23.4 | 1890 | 1 | 21C / 88H | 100.0 | [official--2026.06.0__1969825bde76.cdx.json.gz](./current/official--2026.06.0__1969825bde76.cdx.json.gz) |
+| official | `2026.05.0` | `441d3146d6b4` | alpine 3.23.4 | 1892 | 1 | 22C / 92H | 100.0 | [official--2026.05.0__441d3146d6b4.cdx.json.gz](./current/official--2026.05.0__441d3146d6b4.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `2026.04.1` | `712b39f1fdb5` | alpine 3.23.4 | 1892 | 1 | 22C / 95H | 100.0 | [official--2026.04.1__712b39f1fdb5.cdx.json.gz](./archive/official--2026.04.1__712b39f1fdb5.cdx.json.gz) |
+| official | `2026.04.1` | `712b39f1fdb5` | alpine 3.23.4 | 1892 | 1 | 22C / 92H | 100.0 | [official--2026.04.1__712b39f1fdb5.cdx.json.gz](./archive/official--2026.04.1__712b39f1fdb5.cdx.json.gz) |

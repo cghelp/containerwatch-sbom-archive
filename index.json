@@ -5,9 +5,9 @@
     "apps_count": 40,
     "apps_with_sboms": 40,
     "current_sboms": 381,
-    "archived_sboms": 94,
-    "new_files_written": 7,
-    "files_moved_to_archive": 7,
+    "archived_sboms": 122,
+    "new_files_written": 28,
+    "files_moved_to_archive": 28,
     "current_limit": 10
   },
   "apps": [
@@ -37,7 +37,7 @@
       "name": "BookStack",
       "category": "Productivity & Notes",
       "current_count": 10,
-      "archived_count": 1
+      "archived_count": 3
     },
     {
       "slug": "caddy",
@@ -86,14 +86,14 @@
       "name": "Grafana",
       "category": "Monitoring & Observability",
       "current_count": 10,
-      "archived_count": 1
+      "archived_count": 5
     },
     {
       "slug": "home-assistant",
       "name": "Home Assistant",
       "category": "Home Automation",
       "current_count": 10,
-      "archived_count": 3
+      "archived_count": 5
     },
     {
       "slug": "immich",
@@ -128,7 +128,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 17
+      "archived_count": 19
     },
     {
       "slug": "nextcloud",
@@ -163,7 +163,7 @@
       "name": "Open WebUI",
       "category": "AI & LLMs",
       "current_count": 9,
-      "archived_count": 0
+      "archived_count": 1
     },
     {
       "slug": "overseerr",
@@ -191,7 +191,7 @@
       "name": "Plex Media Server",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 1
+      "archived_count": 4
     },
     {
       "slug": "portainer",
@@ -205,7 +205,7 @@
       "name": "PostgreSQL",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 1
+      "archived_count": 6
     },
     {
       "slug": "prometheus",
@@ -254,14 +254,14 @@
       "name": "Syncthing",
       "category": "File Sync & Collaboration",
       "current_count": 10,
-      "archived_count": 1
+      "archived_count": 3
     },
     {
       "slug": "traefik",
       "name": "Traefik Proxy",
       "category": "Networking & Reverse Proxy",
       "current_count": 10,
-      "archived_count": 1
+      "archived_count": 7
     },
     {
       "slug": "uptime-kuma",
@@ -289,7 +289,7 @@
       "name": "WordPress",
       "category": "Publishing & CMS",
       "current_count": 5,
-      "archived_count": 0
+      "archived_count": 1
     }
   ]
 }

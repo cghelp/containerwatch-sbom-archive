@@ -5,13 +5,13 @@ Extensible self-hosted web interface for Ollama and OpenAI-compatible models.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/open-webui/](https://sbompulse.dev/apps/open-webui/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-07T16:23:09+00:00
+- **Last Updated:** 2026-12-08T16:18:34+00:00
 
 ## Current Releases (Latest 10)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `main` | `1d4d711911cc` | debian 13.8 | 11519 | 1 | 21C / 160H | 100.0 | [official--main__1d4d711911cc.cdx.json.gz](./current/official--main__1d4d711911cc.cdx.json.gz) |
+| official | `main` | `db2eb3f650c0` | debian 13.8 | 11205 | 1 | 20C / 151H | 100.0 | [official--main__db2eb3f650c0.cdx.json.gz](./current/official--main__db2eb3f650c0.cdx.json.gz) |
 | official | `v0.1.125` | `b1e7dcf09910` | debian 12.5 | 6006 | 4 | 69C / 391H | 100.0 | [official--v0.1.125__b1e7dcf09910.cdx.json.gz](./current/official--v0.1.125__b1e7dcf09910.cdx.json.gz) |
 | official | `v0.1.124` | `9446723d934b` | debian 12.5 | 5952 | 4 | 59C / 368H | 100.0 | [official--v0.1.124__9446723d934b.cdx.json.gz](./current/official--v0.1.124__9446723d934b.cdx.json.gz) |
 | official | `v0.1.123` | `3bea88219347` | debian 12.5 | 5952 | 4 | 59C / 369H | 100.0 | [official--v0.1.123__3bea88219347.cdx.json.gz](./current/official--v0.1.123__3bea88219347.cdx.json.gz) |
@@ -23,4 +23,6 @@ Extensible self-hosted web interface for Ollama and OpenAI-compatible models.
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `main` | `1d4d711911cc` | debian 13.8 | 11519 | 1 | 22C / 195H | 100.0 | [official--main__1d4d711911cc.cdx.json.gz](./archive/official--main__1d4d711911cc.cdx.json.gz) |

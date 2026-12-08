@@ -5,13 +5,13 @@ Movie collection manager for Usenet and BitTorrent users.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/radarr/](https://sbompulse.dev/apps/radarr/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-07T16:23:09+00:00
+- **Last Updated:** 2026-12-08T16:18:34+00:00
 
 ## Current Releases (Latest 10)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `751d7e70b06f` | alpine 3.24.4 | 2017 | 0 | 0C / 4H | 42.7 | [linuxserver--latest__751d7e70b06f.cdx.json.gz](./current/linuxserver--latest__751d7e70b06f.cdx.json.gz) |
+| linuxserver | `latest` | `751d7e70b06f` | alpine 3.24.4 | 2017 | 0 | 0C / 5H | 45.5 | [linuxserver--latest__751d7e70b06f.cdx.json.gz](./current/linuxserver--latest__751d7e70b06f.cdx.json.gz) |
 | linuxserver | `0.0.5444` | `e3cb1b396c5a` | ubuntu 20.04 | 5410 | 2 | 11C / 51H | 100.0 | [linuxserver--0.0.5444__e3cb1b396c5a.cdx.json.gz](./current/linuxserver--0.0.5444__e3cb1b396c5a.cdx.json.gz) |
 | linuxserver | `0.0.5437` | `e747dcb29700` | ubuntu 20.04 | 5410 | 2 | 11C / 51H | 100.0 | [linuxserver--0.0.5437__e747dcb29700.cdx.json.gz](./current/linuxserver--0.0.5437__e747dcb29700.cdx.json.gz) |
 | linuxserver | `0.0.5426` | `bf40efd443d2` | ubuntu 20.04 | 5437 | 2 | 11C / 51H | 100.0 | [linuxserver--0.0.5426__bf40efd443d2.cdx.json.gz](./current/linuxserver--0.0.5426__bf40efd443d2.cdx.json.gz) |
@@ -27,4 +27,4 @@ Movie collection manager for Usenet and BitTorrent users.
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | linuxserver | `0.0.5379` | `50d39438f68d` | ubuntu 20.04 | 5275 | 2 | 11C / 50H | 100.0 | [linuxserver--0.0.5379__50d39438f68d.cdx.json.gz](./archive/linuxserver--0.0.5379__50d39438f68d.cdx.json.gz) |
-| linuxserver | `latest` | `ee90f529885f` | alpine 3.24.4 | 2017 | 0 | 0C / 13H | 91.9 | [linuxserver--latest__ee90f529885f.cdx.json.gz](./archive/linuxserver--latest__ee90f529885f.cdx.json.gz) |
+| linuxserver | `latest` | `ee90f529885f` | alpine 3.24.4 | 2017 | 0 | 0C / 14H | 96.7 | [linuxserver--latest__ee90f529885f.cdx.json.gz](./archive/linuxserver--latest__ee90f529885f.cdx.json.gz) |

@@ -5,7 +5,7 @@ Lightweight S3-compatible distributed object storage server built in Rust.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/garage/](https://sbompulse.dev/apps/garage/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-07T16:23:09+00:00
+- **Last Updated:** 2026-12-08T16:18:34+00:00
 
 > [!WARNING]
 > **Static / Minimal Binary Image Detected (`0` Packages):** `Garage` ships without an OS package manager or embedded binary dependency metadata (`cargo-auditable` / Go build info). Inspect the upstream open-source repository ([https://git.deuxfleurs.fr/Deuxfleurs/garage](https://git.deuxfleurs.fr/Deuxfleurs/garage)) to generate a source-level SBOM:

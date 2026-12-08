@@ -5,7 +5,7 @@ Open-source authentication, 2FA, and SSO portal for reverse proxies.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/authelia/](https://sbompulse.dev/apps/authelia/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-07T16:23:09+00:00
+- **Last Updated:** 2026-12-08T16:18:34+00:00
 
 ## Current Releases (Latest 10)
 

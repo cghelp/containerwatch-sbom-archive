@@ -5,13 +5,13 @@ Indexer manager and proxy integrating with Sonarr, Radarr, and Readarr.
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/prowlarr/](https://sbompulse.dev/apps/prowlarr/)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-07T16:23:09+00:00
+- **Last Updated:** 2026-12-08T16:18:34+00:00
 
 ## Current Releases (Latest 10)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `d79a4a6172a8` | alpine 3.24.4 | 1953 | 0 | 0C / 1H | 23.8 | [linuxserver--latest__d79a4a6172a8.cdx.json.gz](./current/linuxserver--latest__d79a4a6172a8.cdx.json.gz) |
+| linuxserver | `latest` | `d79a4a6172a8` | alpine 3.24.4 | 1953 | 0 | 0C / 2H | 26.6 | [linuxserver--latest__d79a4a6172a8.cdx.json.gz](./current/linuxserver--latest__d79a4a6172a8.cdx.json.gz) |
 | linuxserver | `1.8.1259` | `54fb76d08e44` | ubuntu 20.04 | 5753 | 2 | 10C / 49H | 100.0 | [linuxserver--1.8.1259__54fb76d08e44.cdx.json.gz](./current/linuxserver--1.8.1259__54fb76d08e44.cdx.json.gz) |
 | linuxserver | `1.8.1253` | `d4d87ee0322d` | ubuntu 20.04 | 5753 | 2 | 10C / 49H | 100.0 | [linuxserver--1.8.1253__d4d87ee0322d.cdx.json.gz](./current/linuxserver--1.8.1253__d4d87ee0322d.cdx.json.gz) |
 | linuxserver | `1.8.1238` | `d5659be1130b` | ubuntu 20.04 | 5753 | 2 | 10C / 49H | 100.0 | [linuxserver--1.8.1238__d5659be1130b.cdx.json.gz](./current/linuxserver--1.8.1238__d5659be1130b.cdx.json.gz) |

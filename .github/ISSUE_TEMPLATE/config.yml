@@ -1,8 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Live Container & CVE Dashboard
-    url: https://containerwatch-sbom.pages.dev/
+    url: https://sbompulse.dev/
     about: Browse public container SBOMs, CISA KEV alerts, Compose scanning, and VEX triage
+  - name: Published VEX Exclusions & BYO Check
+    url: https://sbompulse.dev/vex/
+    about: Review VEX exclusions across tracked containers or upload your own VEX JSON in-browser
   - name: Pro Watchlist Alerts Dashboard
-    url: https://containerwatch-sbom.pages.dev/alerts/
-    about: Sign in with GitHub to configure Discord, Slack, or Webhook container alerts
+    url: https://sbompulse.dev/alerts/
+    about: Sign in with GitHub to configure Email, ntfy, Discord, Slack, or Webhook container alerts

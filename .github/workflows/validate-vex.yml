@@ -1,0 +1,56 @@
+name: Validate Per-App VEX PRs
+
+permissions:
+  contents: read
+
+on:
+  pull_request:
+    paths:
+      - "apps/*/vex.openvex.json"
+
+jobs:
+  validate-vex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR
+        uses: actions/checkout@v4
+
+      - name: Validate changed apps/*/vex.openvex.json files
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          VALID_STATUSES = {"not_affected", "fixed", "affected", "under_investigation"}
+          VALID_JUSTIFICATIONS = {
+              "component_not_present",
+              "vulnerable_code_not_present",
+              "vulnerable_code_not_in_execute_path",
+              "vulnerable_code_cannot_be_controlled_by_adversary",
+              "inline_mitigations_already_exist",
+              "not_in_use",
+          }
+
+          files = sorted(Path("apps").glob("*/vex.openvex.json"))
+          assert files, "No apps/*/vex.openvex.json files found."
+          for f in files:
+              data = json.loads(f.read_text(encoding="utf-8"))
+              assert isinstance(data, dict), f"{f}: root must be a JSON object"
+              ctx = str(data.get("@context") or "")
+              assert "openvex" in ctx.lower(), f"{f}: @context must reference OpenVEX"
+              stmts = data.get("statements")
+              assert isinstance(stmts, list), f"{f}: 'statements' must be a JSON array"
+              for idx, st in enumerate(stmts):
+                  assert isinstance(st, dict), f"{f}: statement[{idx}] must be an object"
+                  vuln = st.get("vulnerability")
+                  vid = vuln.get("name") or vuln.get("@id") if isinstance(vuln, dict) else vuln
+                  assert isinstance(vid, str) and vid.strip(), f"{f}: statement[{idx}] missing vulnerability ID"
+                  status = str(st.get("status") or "").strip().lower()
+                  assert status in VALID_STATUSES, f"{f}: statement[{idx}] invalid status {status!r}"
+                  if status == "not_affected":
+                      just = str(st.get("justification") or "").strip().lower()
+                      assert just in VALID_JUSTIFICATIONS, f"{f}: statement[{idx}] invalid justification {just!r}"
+                      detail = str(st.get("impact_statement") or st.get("detail") or "").strip()
+                      assert detail, f"{f}: statement[{idx}] requires non-empty impact_statement"
+          print(f"Validated {len(files)} per-app VEX file(s) successfully.")
+          PY

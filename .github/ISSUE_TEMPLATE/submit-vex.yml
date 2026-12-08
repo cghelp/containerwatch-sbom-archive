@@ -1,0 +1,93 @@
+name: Submit Per-Container VEX Exclusion
+description: Submit a VEX (Vulnerability Exploitability eXchange) statement for a specific container app (updates apps/<slug>/vex.openvex.json)
+title: "[VEX]: "
+labels: ["vex-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit a community **OpenVEX** exclusion or status update for a tracked container app.
+        Accepted submissions are added directly into `apps/<slug>/vex.openvex.json` alongside the app's SBOMs, or you can open a **Pull Request** modifying that file directly.
+  - type: input
+    id: app_slug
+    attributes:
+      label: Container App Slug
+      description: Must match the folder name under `apps/<slug>/` (e.g. `traefik`, `postgres`, `immich`, `vaultwarden`).
+      placeholder: traefik
+    validations:
+      required: true
+  - type: input
+    id: vuln_id
+    attributes:
+      label: CVE or Vulnerability ID
+      description: CVE or GHSA identifier (uppercase, e.g. `CVE-2024-24790`).
+      placeholder: CVE-2024-24790
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: VEX Status
+      options:
+        - not_affected
+        - fixed
+        - affected
+        - under_investigation
+    validations:
+      required: true
+  - type: dropdown
+    id: justification
+    attributes:
+      label: Justification (Required when status is `not_affected`)
+      options:
+        - vulnerable_code_not_in_execute_path
+        - vulnerable_code_not_present
+        - component_not_present
+        - vulnerable_code_cannot_be_controlled_by_adversary
+        - inline_mitigations_already_exist
+        - not_in_use
+        - N/A (not using not_affected)
+    validations:
+      required: true
+  - type: input
+    id: package
+    attributes:
+      label: Affected Package Name or PURL (Optional)
+      description: Leave blank to match the CVE across all packages in this container, or enter a package name / PURL to narrow scope.
+      placeholder: pkg:apk/alpine/openssl or stdlib
+    validations:
+      required: false
+  - type: input
+    id: digest
+    attributes:
+      label: Optional Image Digest (`sha256:...`)
+      description: Leave blank to apply to the entire container app (`apps/<slug>/`), or specify an immutable digest to scope to one image build.
+      placeholder: sha256:...
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Impact Statement, Evidence & Upstream Advisory Link
+      description: Explain why this vulnerability is not exploitable or fixed in the container image, including links to upstream issues, Dockerfiles, or maintainer statements.
+      placeholder: |
+        Upstream disabled this module in the default Dockerfile: https://github.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: openvex_snippet
+    attributes:
+      label: Optional OpenVEX Statement JSON (Ready for `apps/<slug>/vex.openvex.json`)
+      description: |
+        Optional — if comfortable with JSON, paste the statement object to append to `apps/<slug>/vex.openvex.json`'s `statements` array:
+        ```json
+        {
+          "vulnerability": { "name": "CVE-2024-24790" },
+          "products": [{ "@id": "pkg:oci/traefik" }],
+          "status": "not_affected",
+          "justification": "vulnerable_code_not_in_execute_path",
+          "impact_statement": "Module disabled in default container build."
+        }
+        ```
+    validations:
+      required: false

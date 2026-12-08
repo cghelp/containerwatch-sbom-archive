@@ -7,6 +7,8 @@
     "homepage": "https://radarr.video/",
     "repo_url": "https://github.com/linuxserver/docker-radarr"
   },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
   "current_limit": 10,
   "current_count": 10,
   "archived_count": 2,

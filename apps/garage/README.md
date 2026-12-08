@@ -3,9 +3,15 @@
 Lightweight S3-compatible distributed object storage server built in Rust.
 
 - **Interactive CVE & KEV View:** [https://sbompulse.dev/apps/garage/](https://sbompulse.dev/apps/garage/)
+- **VEX Exclusions File:** [vex.openvex.json](./vex.openvex.json) (placeholder (ignored by CI until populated))
+- **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-08T16:18:34+00:00
+- **Last Updated:** 2026-12-08T18:59:15+00:00
+
+## VEX Exclusions
+
+Per-container VEX statements for `Garage` live alongside these SBOMs in [`vex.openvex.json`](./vex.openvex.json). While `statements` is empty, CI ignores this placeholder file. To submit an exclusion, open a Pull Request updating `apps/garage/vex.openvex.json` or use the [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml).
 
 > [!WARNING]
 > **Static / Minimal Binary Image Detected (`0` Packages):** `Garage` ships without an OS package manager or embedded binary dependency metadata (`cargo-auditable` / Go build info). Inspect the upstream open-source repository ([https://git.deuxfleurs.fr/Deuxfleurs/garage](https://git.deuxfleurs.fr/Deuxfleurs/garage)) to generate a source-level SBOM:

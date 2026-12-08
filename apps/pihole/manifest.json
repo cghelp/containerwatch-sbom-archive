@@ -7,6 +7,8 @@
     "homepage": "https://pi-hole.net/",
     "repo_url": "https://github.com/pi-hole/docker-pi-hole"
   },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
   "current_limit": 10,
   "current_count": 10,
   "archived_count": 1,

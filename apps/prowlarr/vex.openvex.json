@@ -1,0 +1,10 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://sbompulse.dev/apps/prowlarr/vex.openvex.json",
+  "author": "SBOM Pulse Community",
+  "role": "SBOM Pulse Container Archive Maintainer",
+  "version": 1,
+  "_sbompulse_placeholder": true,
+  "_notes": "Placeholder OpenVEX document for prowlarr. CI ignores this file while statements is empty. To submit a VEX exclusion, add entries to 'statements' via Pull Request or the Submit VEX issue form.",
+  "statements": []
+}

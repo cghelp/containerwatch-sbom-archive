@@ -7,6 +7,8 @@
     "homepage": "https://nextcloud.com/",
     "repo_url": "https://github.com/nextcloud/docker"
   },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
   "current_limit": 10,
   "current_count": 10,
   "archived_count": 12,

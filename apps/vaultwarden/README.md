@@ -7,7 +7,7 @@ Lightweight unofficial Bitwarden compatible server written in Rust.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-08T20:50:17+00:00
+- **Last Updated:** 2026-12-09T18:42:53+00:00
 
 ## VEX Exclusions
 
@@ -24,8 +24,8 @@ Per-container VEX statements for `Vaultwarden` live alongside these SBOMs in [`v
 | official | `1.37.4-alpine` | `7d90670a4e25` | alpine 3.24.2 | 849 | 1 | 9C / 25H | 100.0 | [official--1.37.4-alpine__7d90670a4e25.cdx.json.gz](./current/official--1.37.4-alpine__7d90670a4e25.cdx.json.gz) |
 | official | `1.37.4` | `2bb2e0344616` | debian 13.7 | 2822 | 0 | 0C / 0H | 0.0 | [official--1.37.4__2bb2e0344616.cdx.json.gz](./current/official--1.37.4__2bb2e0344616.cdx.json.gz) |
 | official | `1.37.3-alpine` | `c7af321414c5` | alpine 3.24.1 | 847 | 1 | 9C / 29H | 100.0 | [official--1.37.3-alpine__c7af321414c5.cdx.json.gz](./current/official--1.37.3-alpine__c7af321414c5.cdx.json.gz) |
-| official | `1.37.3` | `4ecafc9049c7` | debian 13.6 | 2813 | 1 | 12C / 76H | 100.0 | [official--1.37.3__4ecafc9049c7.cdx.json.gz](./current/official--1.37.3__4ecafc9049c7.cdx.json.gz) |
-| official | `1.37.2` | `5d326778c22f` | debian 13.6 | 2813 | 1 | 14C / 93H | 100.0 | [official--1.37.2__5d326778c22f.cdx.json.gz](./current/official--1.37.2__5d326778c22f.cdx.json.gz) |
+| official | `1.37.3` | `4ecafc9049c7` | debian 13.6 | 2813 | 1 | 12C / 79H | 100.0 | [official--1.37.3__4ecafc9049c7.cdx.json.gz](./current/official--1.37.3__4ecafc9049c7.cdx.json.gz) |
+| official | `1.37.2` | `5d326778c22f` | debian 13.6 | 2813 | 1 | 14C / 96H | 100.0 | [official--1.37.2__5d326778c22f.cdx.json.gz](./current/official--1.37.2__5d326778c22f.cdx.json.gz) |
 | official | `1.37.2-alpine` | `2e635df29ecd` | alpine 3.24.1 | 847 | 1 | 13C / 42H | 100.0 | [official--1.37.2-alpine__2e635df29ecd.cdx.json.gz](./current/official--1.37.2-alpine__2e635df29ecd.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)

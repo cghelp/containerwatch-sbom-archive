@@ -7,7 +7,7 @@ Open-source NVR with real-time local AI object detection for IP cameras.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-08T20:50:17+00:00
+- **Last Updated:** 2026-12-09T18:42:53+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `Frigate NVR` live alongside these SBOMs in [`v
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `stable` | `a9e0ec7bddee` | debian 13.8 | 6782 | 4 | 51C / 325H | 100.0 | [official--stable__a9e0ec7bddee.cdx.json.gz](./current/official--stable__a9e0ec7bddee.cdx.json.gz) |
+| official | `stable` | `a9e0ec7bddee` | debian 13.8 | 6782 | 4 | 51C / 328H | 100.0 | [official--stable__a9e0ec7bddee.cdx.json.gz](./current/official--stable__a9e0ec7bddee.cdx.json.gz) |
 | official | `0.13.2` | `8f97bd5bba1d` | debian 11.9 | 8394 | 2 | 41C / 260H | 100.0 | [official--0.13.2__8f97bd5bba1d.cdx.json.gz](./current/official--0.13.2__8f97bd5bba1d.cdx.json.gz) |
 | official | `0.13.1` | `6cbe7a809a23` | debian 11.8 | 8217 | 2 | 41C / 260H | 100.0 | [official--0.13.1__6cbe7a809a23.cdx.json.gz](./current/official--0.13.1__6cbe7a809a23.cdx.json.gz) |
 | official | `0.13.0` | `b746f3e5d7c1` | debian 11.8 | 8217 | 2 | 41C / 260H | 100.0 | [official--0.13.0__b746f3e5d7c1.cdx.json.gz](./current/official--0.13.0__b746f3e5d7c1.cdx.json.gz) |
@@ -28,4 +28,4 @@ Per-container VEX statements for `Frigate NVR` live alongside these SBOMs in [`v
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `stable` | `52ee4a7b4aa4` | debian 13.7 | 6782 | 4 | 65C / 438H | 100.0 | [official--stable__52ee4a7b4aa4.cdx.json.gz](./archive/official--stable__52ee4a7b4aa4.cdx.json.gz) |
+| official | `stable` | `52ee4a7b4aa4` | debian 13.7 | 6782 | 4 | 65C / 441H | 100.0 | [official--stable__52ee4a7b4aa4.cdx.json.gz](./archive/official--stable__52ee4a7b4aa4.cdx.json.gz) |

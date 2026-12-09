@@ -7,7 +7,7 @@ Automated TV series management and PVR for self-hosted media libraries.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-08T20:50:17+00:00
+- **Last Updated:** 2026-12-09T18:42:53+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `Sonarr` live alongside these SBOMs in [`vex.op
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `c36c8bb62f8d` | alpine 3.24.4 | 2184 | 0 | 0C / 7H | 60.7 | [linuxserver--latest__c36c8bb62f8d.cdx.json.gz](./current/linuxserver--latest__c36c8bb62f8d.cdx.json.gz) |
+| linuxserver | `latest` | `c36c8bb62f8d` | alpine 3.24.4 | 2184 | 0 | 0C / 7H | 65.2 | [linuxserver--latest__c36c8bb62f8d.cdx.json.gz](./current/linuxserver--latest__c36c8bb62f8d.cdx.json.gz) |
 | linuxserver | `3.0.8` | `22dcfa5430e8` | ubuntu 20.04 | 6023 | 4 | 10C / 47H | 100.0 | [linuxserver--3.0.8__22dcfa5430e8.cdx.json.gz](./current/linuxserver--3.0.8__22dcfa5430e8.cdx.json.gz) |
 | linuxserver | `3.0.7` | `7b3490cc9a41` | ubuntu 18.04 | 13650 | 2 | 11C / 58H | 100.0 | [linuxserver--3.0.7__7b3490cc9a41.cdx.json.gz](./current/linuxserver--3.0.7__7b3490cc9a41.cdx.json.gz) |
 | linuxserver | `3.0.6` | `7866facb0d74` | ubuntu 18.04 | 13646 | 2 | 11C / 61H | 100.0 | [linuxserver--3.0.6__7866facb0d74.cdx.json.gz](./current/linuxserver--3.0.6__7866facb0d74.cdx.json.gz) |

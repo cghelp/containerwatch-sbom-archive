@@ -7,7 +7,7 @@ Open-source analytics, observability dashboards, and alerting platform.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-09T18:55:49+00:00
+- **Last Updated:** 2026-12-10T20:25:15+00:00
 
 ## VEX Exclusions
 
@@ -18,7 +18,7 @@ Per-container VEX statements for `Grafana` live alongside these SBOMs in [`vex.o
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `latest` | `39ea0b320e02` | alpine 3.24.4 | 2820 | 0 | 1C / 11H | 90.1 | [official--latest__39ea0b320e02.cdx.json.gz](./current/official--latest__39ea0b320e02.cdx.json.gz) |
-| official | `main` | `a37cfa1becf7` | alpine 3.23.4 | 1745 | 1 | 31C / 123H | 100.0 | [official--main__a37cfa1becf7.cdx.json.gz](./current/official--main__a37cfa1becf7.cdx.json.gz) |
+| official | `main` | `a37cfa1becf7` | alpine 3.23.4 | 1745 | 1 | 31C / 124H | 100.0 | [official--main__a37cfa1becf7.cdx.json.gz](./current/official--main__a37cfa1becf7.cdx.json.gz) |
 | official | `13.4.0` | `39ea0b320e02` | alpine 3.24.4 | 2820 | 0 | 1C / 11H | 90.1 | [official--13.4.0__39ea0b320e02.cdx.json.gz](./current/official--13.4.0__39ea0b320e02.cdx.json.gz) |
 | official | `13.3.3` | `2bffd29b5a58` | alpine 3.24.4 | 2744 | 0 | 1C / 12H | 95.1 | [official--13.3.3__2bffd29b5a58.cdx.json.gz](./current/official--13.3.3__2bffd29b5a58.cdx.json.gz) |
 | official | `13.3.2` | `1b8b4d34bde1` | alpine 3.24.4 | 2740 | 0 | 3C / 23H | 100.0 | [official--13.3.2__1b8b4d34bde1.cdx.json.gz](./current/official--13.3.2__1b8b4d34bde1.cdx.json.gz) |
@@ -35,5 +35,5 @@ Per-container VEX statements for `Grafana` live alongside these SBOMs in [`vex.o
 | official | `13.2.5` | `ffeeebf613b0` | alpine 3.24.3 | 2682 | 1 | 4C / 31H | 100.0 | [official--13.2.5__ffeeebf613b0.cdx.json.gz](./archive/official--13.2.5__ffeeebf613b0.cdx.json.gz) |
 | official | `13.2.4` | `7b22f3edf947` | alpine 3.24.2 | 2690 | 1 | 10C / 65H | 100.0 | [official--13.2.4__7b22f3edf947.cdx.json.gz](./archive/official--13.2.4__7b22f3edf947.cdx.json.gz) |
 | official | `13.2.3` | `d84563330dc9` | alpine 3.24.2 | 2688 | 1 | 10C / 65H | 100.0 | [official--13.2.3__d84563330dc9.cdx.json.gz](./archive/official--13.2.3__d84563330dc9.cdx.json.gz) |
-| official | `13.2.2` | `9924c7fe0eff` | alpine 3.24.1 | 2692 | 1 | 12C / 98H | 100.0 | [official--13.2.2__9924c7fe0eff.cdx.json.gz](./archive/official--13.2.2__9924c7fe0eff.cdx.json.gz) |
+| official | `13.2.2` | `9924c7fe0eff` | alpine 3.24.1 | 2692 | 1 | 12C / 99H | 100.0 | [official--13.2.2__9924c7fe0eff.cdx.json.gz](./archive/official--13.2.2__9924c7fe0eff.cdx.json.gz) |
 | official | `latest` | `1b8b4d34bde1` | alpine 3.24.4 | 2740 | 0 | 3C / 23H | 100.0 | [official--latest__1b8b4d34bde1.cdx.json.gz](./archive/official--latest__1b8b4d34bde1.cdx.json.gz) |

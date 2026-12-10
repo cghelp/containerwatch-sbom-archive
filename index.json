@@ -5,11 +5,11 @@
     "apps_count": 40,
     "apps_with_sboms": 40,
     "current_sboms": 382,
-    "archived_sboms": 138,
+    "archived_sboms": 155,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 0,
-    "files_moved_to_archive": 0,
+    "new_files_written": 17,
+    "files_moved_to_archive": 18,
     "current_limit": 10
   },
   "apps": [
@@ -34,7 +34,7 @@
       "name": "Authentik",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 2,
       "vex_statement_count": 0
     },
     {
@@ -58,7 +58,7 @@
       "name": "Elasticsearch",
       "category": "Search & Analytics",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -82,7 +82,7 @@
       "name": "Ghost",
       "category": "Publishing & CMS",
       "current_count": 10,
-      "archived_count": 12,
+      "archived_count": 15,
       "vex_statement_count": 0
     },
     {
@@ -146,7 +146,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 21,
+      "archived_count": 24,
       "vex_statement_count": 0
     },
     {
@@ -162,7 +162,7 @@
       "name": "NGINX",
       "category": "Networking & Reverse Proxy",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -226,7 +226,7 @@
       "name": "Portainer CE",
       "category": "Container Management",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {

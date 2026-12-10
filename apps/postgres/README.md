@@ -7,7 +7,7 @@ Advanced open-source relational database server with Alpine image variants.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-09T18:55:49+00:00
+- **Last Updated:** 2026-12-10T20:25:15+00:00
 
 ## VEX Exclusions
 
@@ -23,9 +23,9 @@ Per-container VEX statements for `PostgreSQL` live alongside these SBOMs in [`ve
 | official | `18.7-alpine` | `21972f924ebc` | alpine 3.25.0 | 889 | 0 | 3C / 35H | 100.0 | [official--18.7-alpine__21972f924ebc.cdx.json.gz](./current/official--18.7-alpine__21972f924ebc.cdx.json.gz) |
 | official | `18.7` | `32f5fdbf4d27` | debian 13.8 | 8034 | 0 | 3C / 47H | 100.0 | [official--18.7__32f5fdbf4d27.cdx.json.gz](./current/official--18.7__32f5fdbf4d27.cdx.json.gz) |
 | official | `18.6-alpine` | `300ebd02c6d4` | alpine 3.24.4 | 888 | 1 | 4C / 83H | 100.0 | [official--18.6-alpine__300ebd02c6d4.cdx.json.gz](./current/official--18.6-alpine__300ebd02c6d4.cdx.json.gz) |
-| official | `18.6` | `e923a22ac074` | debian 13.7 | 7481 | 0 | 0C / 0H | 0.0 | [official--18.6__e923a22ac074.cdx.json.gz](./current/official--18.6__e923a22ac074.cdx.json.gz) |
-| official | `18.4-alpine` | `b6a16ed0eb96` | alpine 3.24.1 | 888 | 2 | 16C / 142H | 100.0 | [official--18.4-alpine__b6a16ed0eb96.cdx.json.gz](./current/official--18.4-alpine__b6a16ed0eb96.cdx.json.gz) |
+| official | `18.6` | `e923a22ac074` | debian 13.7 | 7481 | 0 | 3C / 47H | 100.0 | [official--18.6__e923a22ac074.cdx.json.gz](./current/official--18.6__e923a22ac074.cdx.json.gz) |
 | official | `18.4` | `4cc13dede823` | debian 13.6 | 7472 | 0 | 5C / 64H | 100.0 | [official--18.4__4cc13dede823.cdx.json.gz](./current/official--18.4__4cc13dede823.cdx.json.gz) |
+| official | `18.4-alpine` | `b6a16ed0eb96` | alpine 3.24.1 | 888 | 2 | 16C / 142H | 100.0 | [official--18.4-alpine__b6a16ed0eb96.cdx.json.gz](./current/official--18.4-alpine__b6a16ed0eb96.cdx.json.gz) |
 | official | `17.12-alpine` | `e80acae3f110` | alpine 3.24.4 | 870 | 0 | 3C / 42H | 100.0 | [official--17.12-alpine__e80acae3f110.cdx.json.gz](./current/official--17.12-alpine__e80acae3f110.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)

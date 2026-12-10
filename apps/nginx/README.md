@@ -7,7 +7,7 @@ High-performance HTTP web server, reverse proxy, and load balancer.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-09T18:55:49+00:00
+- **Last Updated:** 2026-12-10T20:25:15+00:00
 
 ## VEX Exclusions
 
@@ -17,19 +17,23 @@ Per-container VEX statements for `NGINX` live alongside these SBOMs in [`vex.ope
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `9aa9949a8f50` | debian 13.8 | 3390 | 0 | 10C / 38H | 100.0 | [official--latest__9aa9949a8f50.cdx.json.gz](./current/official--latest__9aa9949a8f50.cdx.json.gz) |
-| official | `alpine` | `54845972134f` | alpine 3.24.4 | 1285 | 0 | 1C / 6H | 73.2 | [official--alpine__54845972134f.cdx.json.gz](./current/official--alpine__54845972134f.cdx.json.gz) |
+| official | `latest` | `54404a4fa906` | debian 13.8 | 3390 | 0 | 10C / 29H | 100.0 | [official--latest__54404a4fa906.cdx.json.gz](./current/official--latest__54404a4fa906.cdx.json.gz) |
+| official | `alpine` | `fce2b71d8490` | alpine 3.24.4 | 1285 | 0 | 1C / 1H | 22.3 | [official--alpine__fce2b71d8490.cdx.json.gz](./current/official--alpine__fce2b71d8490.cdx.json.gz) |
+| official | `1.31.11-alpine` | `fce2b71d8490` | alpine 3.24.4 | 1285 | 0 | 1C / 1H | 22.3 | [official--1.31.11-alpine__fce2b71d8490.cdx.json.gz](./current/official--1.31.11-alpine__fce2b71d8490.cdx.json.gz) |
+| official | `1.31.11` | `54404a4fa906` | debian 13.8 | 3390 | 0 | 10C / 29H | 100.0 | [official--1.31.11__54404a4fa906.cdx.json.gz](./current/official--1.31.11__54404a4fa906.cdx.json.gz) |
 | official | `1.31.10-alpine` | `54845972134f` | alpine 3.24.4 | 1285 | 0 | 1C / 6H | 73.2 | [official--1.31.10-alpine__54845972134f.cdx.json.gz](./current/official--1.31.10-alpine__54845972134f.cdx.json.gz) |
 | official | `1.31.10` | `9aa9949a8f50` | debian 13.8 | 3390 | 0 | 10C / 38H | 100.0 | [official--1.31.10__9aa9949a8f50.cdx.json.gz](./current/official--1.31.10__9aa9949a8f50.cdx.json.gz) |
 | official | `1.31.9-alpine` | `e68702efeaad` | alpine 3.24.4 | 1285 | 0 | 1C / 10H | 95.6 | [official--1.31.9-alpine__e68702efeaad.cdx.json.gz](./current/official--1.31.9-alpine__e68702efeaad.cdx.json.gz) |
-| official | `1.31.9` | `5b9ebb95001c` | debian 13.7 | 3390 | 0 | 0C / 0H | 0.0 | [official--1.31.9__5b9ebb95001c.cdx.json.gz](./current/official--1.31.9__5b9ebb95001c.cdx.json.gz) |
+| official | `1.31.9` | `5b9ebb95001c` | debian 13.7 | 3390 | 0 | 10C / 38H | 100.0 | [official--1.31.9__5b9ebb95001c.cdx.json.gz](./current/official--1.31.9__5b9ebb95001c.cdx.json.gz) |
 | official | `1.31.8-alpine` | `697b0b156c70` | alpine 3.24.4 | 1285 | 1 | 1C / 13H | 100.0 | [official--1.31.8-alpine__697b0b156c70.cdx.json.gz](./current/official--1.31.8-alpine__697b0b156c70.cdx.json.gz) |
-| official | `1.31.8` | `5cb45c657131` | debian 13.7 | 3390 | 0 | 0C / 0H | 0.0 | [official--1.31.8__5cb45c657131.cdx.json.gz](./current/official--1.31.8__5cb45c657131.cdx.json.gz) |
-| official | `1.31.7-alpine` | `138af827713b` | alpine 3.24.2 | 1288 | 2 | 9C / 29H | 100.0 | [official--1.31.7-alpine__138af827713b.cdx.json.gz](./current/official--1.31.7-alpine__138af827713b.cdx.json.gz) |
-| official | `1.31.7` | `37c8e9baaff4` | debian 13.7 | 3390 | 0 | 0C / 0H | 0.0 | [official--1.31.7__37c8e9baaff4.cdx.json.gz](./current/official--1.31.7__37c8e9baaff4.cdx.json.gz) |
+| official | `1.31.8` | `5cb45c657131` | debian 13.7 | 3390 | 0 | 10C / 38H | 100.0 | [official--1.31.8__5cb45c657131.cdx.json.gz](./current/official--1.31.8__5cb45c657131.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `1.31.6-alpine` | `0530961ff059` | alpine 3.24.2 | 1286 | 2 | 9C / 33H | 100.0 | [official--1.31.6-alpine__0530961ff059.cdx.json.gz](./archive/official--1.31.6-alpine__0530961ff059.cdx.json.gz) |
+| official | `1.31.7` | `37c8e9baaff4` | debian 13.7 | 3390 | 1 | 11C / 75H | 100.0 | [official--1.31.7__37c8e9baaff4.cdx.json.gz](./archive/official--1.31.7__37c8e9baaff4.cdx.json.gz) |
+| official | `1.31.7-alpine` | `138af827713b` | alpine 3.24.2 | 1288 | 2 | 9C / 29H | 100.0 | [official--1.31.7-alpine__138af827713b.cdx.json.gz](./archive/official--1.31.7-alpine__138af827713b.cdx.json.gz) |
+| official | `1.31.6-alpine` | `0530961ff059` | alpine 3.24.2 | 1286 | 2 | 8C / 49H | 100.0 | [official--1.31.6-alpine__0530961ff059.cdx.json.gz](./archive/official--1.31.6-alpine__0530961ff059.cdx.json.gz) |
+| official | `latest` | `9aa9949a8f50` | debian 13.8 | 3390 | 0 | 10C / 38H | 100.0 | [official--latest__9aa9949a8f50.cdx.json.gz](./archive/official--latest__9aa9949a8f50.cdx.json.gz) |
+| official | `alpine` | `54845972134f` | alpine 3.24.4 | 1285 | 0 | 1C / 6H | 73.2 | [official--alpine__54845972134f.cdx.json.gz](./archive/official--alpine__54845972134f.cdx.json.gz) |

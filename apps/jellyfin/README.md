@@ -7,7 +7,7 @@ Free software media system for organizing and streaming personal media libraries
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-09T18:55:49+00:00
+- **Last Updated:** 2026-12-10T20:25:15+00:00
 
 ## VEX Exclusions
 
@@ -17,8 +17,8 @@ Per-container VEX statements for `Jellyfin` live alongside these SBOMs in [`vex.
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `231a0236aa6b` | ubuntu 26.04 | 11194 | 0 | 0C / 8H | 100.0 | [linuxserver--latest__231a0236aa6b.cdx.json.gz](./current/linuxserver--latest__231a0236aa6b.cdx.json.gz) |
-| official | `latest` | `7da5184caa38` | debian 13.7 | 4370 | 0 | 0C / 0H | 0.0 | [official--latest__7da5184caa38.cdx.json.gz](./current/official--latest__7da5184caa38.cdx.json.gz) |
+| linuxserver | `latest` | `231a0236aa6b` | ubuntu 26.04 | 11194 | 0 | 0C / 9H | 100.0 | [linuxserver--latest__231a0236aa6b.cdx.json.gz](./current/linuxserver--latest__231a0236aa6b.cdx.json.gz) |
+| official | `latest` | `7da5184caa38` | debian 13.7 | 4370 | 0 | 9C / 38H | 100.0 | [official--latest__7da5184caa38.cdx.json.gz](./current/official--latest__7da5184caa38.cdx.json.gz) |
 | official | `10.11.11` | `0b901391a662` | debian 13.5 | 4618 | 1 | 16C / 76H | 100.0 | [official--10.11.11__0b901391a662.cdx.json.gz](./current/official--10.11.11__0b901391a662.cdx.json.gz) |
 | official | `10.11.10` | `20627fde0aa9` | debian 13.5 | 4618 | 1 | 16C / 76H | 100.0 | [official--10.11.10__20627fde0aa9.cdx.json.gz](./current/official--10.11.10__20627fde0aa9.cdx.json.gz) |
 | official | `10.11.9` | `4e73363b4a19` | debian 13.5 | 4618 | 1 | 16C / 76H | 100.0 | [official--10.11.9__4e73363b4a19.cdx.json.gz](./current/official--10.11.9__4e73363b4a19.cdx.json.gz) |

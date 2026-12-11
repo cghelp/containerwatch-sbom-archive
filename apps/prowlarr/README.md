@@ -7,7 +7,7 @@ Indexer manager and proxy integrating with Sonarr, Radarr, and Readarr.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-10T20:25:15+00:00
+- **Last Updated:** 2026-12-11T21:39:16+00:00
 
 ## VEX Exclusions
 
@@ -17,20 +17,20 @@ Per-container VEX statements for `Prowlarr` live alongside these SBOMs in [`vex.
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `dd1955e22e17` | alpine 3.24.4 | 1953 | 0 | 0C / 1H | 8.1 | [linuxserver--latest__dd1955e22e17.cdx.json.gz](./current/linuxserver--latest__dd1955e22e17.cdx.json.gz) |
-| linuxserver | `1.8.1259` | `54fb76d08e44` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1259__54fb76d08e44.cdx.json.gz](./current/linuxserver--1.8.1259__54fb76d08e44.cdx.json.gz) |
-| linuxserver | `1.8.1253` | `d4d87ee0322d` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1253__d4d87ee0322d.cdx.json.gz](./current/linuxserver--1.8.1253__d4d87ee0322d.cdx.json.gz) |
-| linuxserver | `1.8.1238` | `d5659be1130b` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1238__d5659be1130b.cdx.json.gz](./current/linuxserver--1.8.1238__d5659be1130b.cdx.json.gz) |
-| linuxserver | `1.8.1234` | `1dcc161ac9b1` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1234__1dcc161ac9b1.cdx.json.gz](./current/linuxserver--1.8.1234__1dcc161ac9b1.cdx.json.gz) |
-| linuxserver | `1.8.1232` | `074dbe7159ff` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1232__074dbe7159ff.cdx.json.gz](./current/linuxserver--1.8.1232__074dbe7159ff.cdx.json.gz) |
-| linuxserver | `1.8.1231` | `05cc0808adb3` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1231__05cc0808adb3.cdx.json.gz](./current/linuxserver--1.8.1231__05cc0808adb3.cdx.json.gz) |
-| linuxserver | `1.8.1229` | `91b5507a1463` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1229__91b5507a1463.cdx.json.gz](./current/linuxserver--1.8.1229__91b5507a1463.cdx.json.gz) |
-| linuxserver | `1.8.1223` | `c8adea3509ba` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1223__c8adea3509ba.cdx.json.gz](./current/linuxserver--1.8.1223__c8adea3509ba.cdx.json.gz) |
-| linuxserver | `1.8.1221` | `53211778082e` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1221__53211778082e.cdx.json.gz](./current/linuxserver--1.8.1221__53211778082e.cdx.json.gz) |
+| linuxserver | `latest` | `dd1955e22e17` | alpine 3.24.4 | 1953 | 0 | 0C / 1H | 9.1 | [linuxserver--latest__dd1955e22e17.cdx.json.gz](./current/linuxserver--latest__dd1955e22e17.cdx.json.gz) |
+| linuxserver | `1.8.1259` | `54fb76d08e44` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1259__54fb76d08e44.cdx.json.gz](./current/linuxserver--1.8.1259__54fb76d08e44.cdx.json.gz) |
+| linuxserver | `1.8.1253` | `d4d87ee0322d` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1253__d4d87ee0322d.cdx.json.gz](./current/linuxserver--1.8.1253__d4d87ee0322d.cdx.json.gz) |
+| linuxserver | `1.8.1238` | `d5659be1130b` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1238__d5659be1130b.cdx.json.gz](./current/linuxserver--1.8.1238__d5659be1130b.cdx.json.gz) |
+| linuxserver | `1.8.1234` | `1dcc161ac9b1` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1234__1dcc161ac9b1.cdx.json.gz](./current/linuxserver--1.8.1234__1dcc161ac9b1.cdx.json.gz) |
+| linuxserver | `1.8.1232` | `074dbe7159ff` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1232__074dbe7159ff.cdx.json.gz](./current/linuxserver--1.8.1232__074dbe7159ff.cdx.json.gz) |
+| linuxserver | `1.8.1231` | `05cc0808adb3` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1231__05cc0808adb3.cdx.json.gz](./current/linuxserver--1.8.1231__05cc0808adb3.cdx.json.gz) |
+| linuxserver | `1.8.1229` | `91b5507a1463` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1229__91b5507a1463.cdx.json.gz](./current/linuxserver--1.8.1229__91b5507a1463.cdx.json.gz) |
+| linuxserver | `1.8.1223` | `c8adea3509ba` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1223__c8adea3509ba.cdx.json.gz](./current/linuxserver--1.8.1223__c8adea3509ba.cdx.json.gz) |
+| linuxserver | `1.8.1221` | `53211778082e` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1221__53211778082e.cdx.json.gz](./current/linuxserver--1.8.1221__53211778082e.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `1.8.1217` | `39965545ac1f` | ubuntu 20.04 | 5753 | 2 | 10C / 50H | 100.0 | [linuxserver--1.8.1217__39965545ac1f.cdx.json.gz](./archive/linuxserver--1.8.1217__39965545ac1f.cdx.json.gz) |
+| linuxserver | `1.8.1217` | `39965545ac1f` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1217__39965545ac1f.cdx.json.gz](./archive/linuxserver--1.8.1217__39965545ac1f.cdx.json.gz) |
 | linuxserver | `latest` | `d79a4a6172a8` | alpine 3.24.4 | 1953 | 0 | 0C / 5H | 41.0 | [linuxserver--latest__d79a4a6172a8.cdx.json.gz](./archive/linuxserver--latest__d79a4a6172a8.cdx.json.gz) |

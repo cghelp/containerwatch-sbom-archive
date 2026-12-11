@@ -7,7 +7,7 @@ Open-source home automation platform focused on local control and privacy.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-10T20:25:15+00:00
+- **Last Updated:** 2026-12-11T21:39:16+00:00
 
 ## VEX Exclusions
 
@@ -17,8 +17,8 @@ Per-container VEX statements for `Home Assistant` live alongside these SBOMs in 
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `0a3a7badf29b` | alpine 3.24.3 | 9431 | 1 | 13C / 79H | 100.0 | [official--latest__0a3a7badf29b.cdx.json.gz](./current/official--latest__0a3a7badf29b.cdx.json.gz) |
-| official | `stable` | `0a3a7badf29b` | alpine 3.24.3 | 9431 | 1 | 13C / 79H | 100.0 | [official--stable__0a3a7badf29b.cdx.json.gz](./current/official--stable__0a3a7badf29b.cdx.json.gz) |
+| official | `latest` | `43ce996bc9aa` | alpine 3.24.3 | 9437 | 1 | 14C / 84H | 100.0 | [official--latest__43ce996bc9aa.cdx.json.gz](./current/official--latest__43ce996bc9aa.cdx.json.gz) |
+| official | `stable` | `43ce996bc9aa` | alpine 3.24.3 | 9437 | 1 | 14C / 84H | 100.0 | [official--stable__43ce996bc9aa.cdx.json.gz](./current/official--stable__43ce996bc9aa.cdx.json.gz) |
 | official | `2024.10.2` | `4a9f22291ca5` | alpine 3.20.1 | 12990 | 3 | 68C / 434H | 100.0 | [official--2024.10.2__4a9f22291ca5.cdx.json.gz](./current/official--2024.10.2__4a9f22291ca5.cdx.json.gz) |
 | official | `2024.10.1` | `4576a54b0771` | alpine 3.20.1 | 12992 | 3 | 68C / 434H | 100.0 | [official--2024.10.1__4576a54b0771.cdx.json.gz](./current/official--2024.10.1__4576a54b0771.cdx.json.gz) |
 | official | `2024.10.0` | `2906842d3eb2` | alpine 3.20.1 | 12992 | 3 | 68C / 434H | 100.0 | [official--2024.10.0__2906842d3eb2.cdx.json.gz](./current/official--2024.10.0__2906842d3eb2.cdx.json.gz) |
@@ -33,7 +33,9 @@ Per-container VEX statements for `Home Assistant` live alongside these SBOMs in 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `2024.8.2` | `f4f1dbd0187b` | alpine 3.20.1 | 12858 | 3 | 68C / 429H | 100.0 | [official--2024.8.2__f4f1dbd0187b.cdx.json.gz](./archive/official--2024.8.2__f4f1dbd0187b.cdx.json.gz) |
-| official | `stable` | `fbbd521bd989` | alpine 3.24.3 | 9431 | 1 | 15C / 106H | 100.0 | [official--stable__fbbd521bd989.cdx.json.gz](./archive/official--stable__fbbd521bd989.cdx.json.gz) |
-| official | `stable` | `6bdeff76dcd5` | alpine 3.24.3 | 9434 | 1 | 14C / 102H | 100.0 | [official--stable__6bdeff76dcd5.cdx.json.gz](./archive/official--stable__6bdeff76dcd5.cdx.json.gz) |
-| official | `latest` | `fbbd521bd989` | alpine 3.24.3 | 9431 | 1 | 15C / 106H | 100.0 | [official--latest__fbbd521bd989.cdx.json.gz](./archive/official--latest__fbbd521bd989.cdx.json.gz) |
-| official | `latest` | `6bdeff76dcd5` | alpine 3.24.3 | 9434 | 1 | 14C / 102H | 100.0 | [official--latest__6bdeff76dcd5.cdx.json.gz](./archive/official--latest__6bdeff76dcd5.cdx.json.gz) |
+| official | `stable` | `fbbd521bd989` | alpine 3.24.3 | 9431 | 1 | 16C / 110H | 100.0 | [official--stable__fbbd521bd989.cdx.json.gz](./archive/official--stable__fbbd521bd989.cdx.json.gz) |
+| official | `stable` | `6bdeff76dcd5` | alpine 3.24.3 | 9434 | 1 | 15C / 106H | 100.0 | [official--stable__6bdeff76dcd5.cdx.json.gz](./archive/official--stable__6bdeff76dcd5.cdx.json.gz) |
+| official | `stable` | `0a3a7badf29b` | alpine 3.24.3 | 9431 | 1 | 15C / 105H | 100.0 | [official--stable__0a3a7badf29b.cdx.json.gz](./archive/official--stable__0a3a7badf29b.cdx.json.gz) |
+| official | `latest` | `fbbd521bd989` | alpine 3.24.3 | 9431 | 1 | 16C / 110H | 100.0 | [official--latest__fbbd521bd989.cdx.json.gz](./archive/official--latest__fbbd521bd989.cdx.json.gz) |
+| official | `latest` | `6bdeff76dcd5` | alpine 3.24.3 | 9434 | 1 | 15C / 106H | 100.0 | [official--latest__6bdeff76dcd5.cdx.json.gz](./archive/official--latest__6bdeff76dcd5.cdx.json.gz) |
+| official | `latest` | `0a3a7badf29b` | alpine 3.24.3 | 9431 | 1 | 15C / 105H | 100.0 | [official--latest__0a3a7badf29b.cdx.json.gz](./archive/official--latest__0a3a7badf29b.cdx.json.gz) |

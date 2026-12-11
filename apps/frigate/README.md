@@ -7,7 +7,7 @@ Open-source NVR with real-time local AI object detection for IP cameras.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-10T20:25:15+00:00
+- **Last Updated:** 2026-12-11T21:39:16+00:00
 
 ## VEX Exclusions
 
@@ -28,4 +28,4 @@ Per-container VEX statements for `Frigate NVR` live alongside these SBOMs in [`v
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `stable` | `52ee4a7b4aa4` | debian 13.7 | 6782 | 4 | 65C / 437H | 100.0 | [official--stable__52ee4a7b4aa4.cdx.json.gz](./archive/official--stable__52ee4a7b4aa4.cdx.json.gz) |
+| official | `stable` | `52ee4a7b4aa4` | debian 13.7 | 6782 | 4 | 65C / 445H | 100.0 | [official--stable__52ee4a7b4aa4.cdx.json.gz](./archive/official--stable__52ee4a7b4aa4.cdx.json.gz) |

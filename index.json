@@ -5,11 +5,11 @@
     "apps_count": 40,
     "apps_with_sboms": 40,
     "current_sboms": 382,
-    "archived_sboms": 155,
+    "archived_sboms": 186,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 17,
-    "files_moved_to_archive": 18,
+    "new_files_written": 31,
+    "files_moved_to_archive": 29,
     "current_limit": 10
   },
   "apps": [
@@ -58,7 +58,7 @@
       "name": "Elasticsearch",
       "category": "Search & Analytics",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 7,
       "vex_statement_count": 0
     },
     {
@@ -82,7 +82,7 @@
       "name": "Ghost",
       "category": "Publishing & CMS",
       "current_count": 10,
-      "archived_count": 15,
+      "archived_count": 18,
       "vex_statement_count": 0
     },
     {
@@ -106,7 +106,7 @@
       "name": "Home Assistant",
       "category": "Home Automation",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 7,
       "vex_statement_count": 0
     },
     {
@@ -146,7 +146,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 24,
+      "archived_count": 26,
       "vex_statement_count": 0
     },
     {
@@ -154,7 +154,7 @@
       "name": "Nextcloud",
       "category": "File Sync & Collaboration",
       "current_count": 10,
-      "archived_count": 12,
+      "archived_count": 20,
       "vex_statement_count": 0
     },
     {
@@ -170,7 +170,7 @@
       "name": "Nginx Proxy Manager",
       "category": "Networking & Reverse Proxy",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -178,7 +178,7 @@
       "name": "Ollama",
       "category": "AI & LLMs",
       "current_count": 10,
-      "archived_count": 4,
+      "archived_count": 6,
       "vex_statement_count": 0
     },
     {
@@ -202,7 +202,7 @@
       "name": "Paperless-ngx",
       "category": "Document Management",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -242,7 +242,7 @@
       "name": "Prometheus",
       "category": "Monitoring & Observability",
       "current_count": 10,
-      "archived_count": 2,
+      "archived_count": 4,
       "vex_statement_count": 0
     },
     {
@@ -298,7 +298,7 @@
       "name": "Traefik Proxy",
       "category": "Networking & Reverse Proxy",
       "current_count": 10,
-      "archived_count": 7,
+      "archived_count": 13,
       "vex_statement_count": 0
     },
     {

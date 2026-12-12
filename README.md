@@ -17,9 +17,9 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 
 - **Tracked Applications:** 40 (40 with exported SBOMs)
 - **Current SBOMs (`current/`):** 382
-- **Historical SBOMs (`archive/`):** 186
+- **Historical SBOMs (`archive/`):** 191
 - **Apps with Active VEX Statements:** 0
-- **Last Exported:** 2026-12-11T21:39:16+00:00
+- **Last Exported:** 2026-12-12T20:15:53+00:00
 
 ## Applications
 
@@ -40,7 +40,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [Immich](./apps/immich/README.md) | Media & Streaming | 10 | 1 | [placeholder](./apps/immich/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/immich/) |
 | [Jellyfin](./apps/jellyfin/README.md) | Media & Streaming | 10 | 4 | [placeholder](./apps/jellyfin/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/jellyfin/) |
 | [MariaDB](./apps/mariadb/README.md) | Databases | 10 | 1 | [placeholder](./apps/mariadb/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/mariadb/) |
-| [Mealie](./apps/mealie/README.md) | Productivity & Notes | 10 | 1 | [placeholder](./apps/mealie/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/mealie/) |
+| [Mealie](./apps/mealie/README.md) | Productivity & Notes | 10 | 3 | [placeholder](./apps/mealie/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/mealie/) |
 | [n8n](./apps/n8n/README.md) | Automation & Workflows | 10 | 26 | [placeholder](./apps/n8n/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/n8n/) |
 | [Nextcloud](./apps/nextcloud/README.md) | File Sync & Collaboration | 10 | 20 | [placeholder](./apps/nextcloud/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/nextcloud/) |
 | [NGINX](./apps/nginx/README.md) | Networking & Reverse Proxy | 10 | 5 | [placeholder](./apps/nginx/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/nginx/) |
@@ -57,8 +57,8 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [Prowlarr](./apps/prowlarr/README.md) | Media & Streaming | 10 | 2 | [placeholder](./apps/prowlarr/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/prowlarr/) |
 | [Radarr](./apps/radarr/README.md) | Media & Streaming | 10 | 2 | [placeholder](./apps/radarr/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/radarr/) |
 | [Redis](./apps/redis/README.md) | Databases | 10 | 12 | [placeholder](./apps/redis/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/redis/) |
-| [Sonarr](./apps/sonarr/README.md) | Media & Streaming | 10 | 2 | [placeholder](./apps/sonarr/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/sonarr/) |
-| [Stirling PDF](./apps/stirling-pdf/README.md) | Document Management | 10 | 1 | [placeholder](./apps/stirling-pdf/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/stirling-pdf/) |
+| [Sonarr](./apps/sonarr/README.md) | Media & Streaming | 10 | 3 | [placeholder](./apps/sonarr/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/sonarr/) |
+| [Stirling PDF](./apps/stirling-pdf/README.md) | Document Management | 10 | 3 | [placeholder](./apps/stirling-pdf/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/stirling-pdf/) |
 | [Syncthing](./apps/syncthing/README.md) | File Sync & Collaboration | 10 | 3 | [placeholder](./apps/syncthing/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/syncthing/) |
 | [Traefik Proxy](./apps/traefik/README.md) | Networking & Reverse Proxy | 10 | 13 | [placeholder](./apps/traefik/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/traefik/) |
 | [Uptime Kuma](./apps/uptime-kuma/README.md) | Monitoring & Observability | 10 | 2 | [placeholder](./apps/uptime-kuma/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/uptime-kuma/) |

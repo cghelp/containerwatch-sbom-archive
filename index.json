@@ -5,11 +5,11 @@
     "apps_count": 40,
     "apps_with_sboms": 40,
     "current_sboms": 382,
-    "archived_sboms": 186,
+    "archived_sboms": 191,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 31,
-    "files_moved_to_archive": 29,
+    "new_files_written": 5,
+    "files_moved_to_archive": 6,
     "current_limit": 10
   },
   "apps": [
@@ -138,7 +138,7 @@
       "name": "Mealie",
       "category": "Productivity & Notes",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -274,7 +274,7 @@
       "name": "Sonarr",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 2,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -282,7 +282,7 @@
       "name": "Stirling PDF",
       "category": "Document Management",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {

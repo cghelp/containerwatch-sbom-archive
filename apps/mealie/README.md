@@ -7,7 +7,7 @@ Self-hosted recipe manager, meal planner, and shopping list app.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-11T21:39:16+00:00
+- **Last Updated:** 2026-12-12T20:15:53+00:00
 
 ## VEX Exclusions
 
@@ -17,19 +17,21 @@ Per-container VEX statements for `Mealie` live alongside these SBOMs in [`vex.op
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `6f4667d566bc` | debian 13.7 | 4897 | 0 | 17C / 139H | 100.0 | [official--latest__6f4667d566bc.cdx.json.gz](./current/official--latest__6f4667d566bc.cdx.json.gz) |
-| official | `v3.32.0` | `6f4667d566bc` | debian 13.7 | 4897 | 0 | 17C / 139H | 100.0 | [official--v3.32.0__6f4667d566bc.cdx.json.gz](./current/official--v3.32.0__6f4667d566bc.cdx.json.gz) |
-| official | `v3.31.0` | `e0c056e73012` | debian 13.7 | 4872 | 0 | 17C / 139H | 100.0 | [official--v3.31.0__e0c056e73012.cdx.json.gz](./current/official--v3.31.0__e0c056e73012.cdx.json.gz) |
-| official | `v3.30.0` | `d552b662eb93` | debian 13.7 | 4866 | 0 | 18C / 159H | 100.0 | [official--v3.30.0__d552b662eb93.cdx.json.gz](./current/official--v3.30.0__d552b662eb93.cdx.json.gz) |
-| official | `v3.29.0` | `243e33ea66e7` | debian 13.7 | 4870 | 1 | 27C / 194H | 100.0 | [official--v3.29.0__243e33ea66e7.cdx.json.gz](./current/official--v3.29.0__243e33ea66e7.cdx.json.gz) |
-| official | `v3.28.0` | `3e57058bfcb4` | debian 13.7 | 5039 | 1 | 30C / 217H | 100.0 | [official--v3.28.0__3e57058bfcb4.cdx.json.gz](./current/official--v3.28.0__3e57058bfcb4.cdx.json.gz) |
-| official | `v3.27.0` | `cb6f7ccbfa0d` | debian 13.4 | 5052 | 1 | 34C / 255H | 100.0 | [official--v3.27.0__cb6f7ccbfa0d.cdx.json.gz](./current/official--v3.27.0__cb6f7ccbfa0d.cdx.json.gz) |
-| official | `v3.26.0` | `20270d875154` | debian 13.4 | 5052 | 1 | 36C / 262H | 100.0 | [official--v3.26.0__20270d875154.cdx.json.gz](./current/official--v3.26.0__20270d875154.cdx.json.gz) |
-| official | `v3.25.1` | `ad0e6335c0a3` | debian 13.4 | 5052 | 1 | 39C / 270H | 100.0 | [official--v3.25.1__ad0e6335c0a3.cdx.json.gz](./current/official--v3.25.1__ad0e6335c0a3.cdx.json.gz) |
-| official | `v3.25.0` | `6b6c1b9c1bff` | debian 13.4 | 5052 | 1 | 39C / 270H | 100.0 | [official--v3.25.0__6b6c1b9c1bff.cdx.json.gz](./current/official--v3.25.0__6b6c1b9c1bff.cdx.json.gz) |
+| official | `latest` | `4cf388684f37` | debian 13.7 | 4903 | 0 | 11C / 66H | 100.0 | [official--latest__4cf388684f37.cdx.json.gz](./current/official--latest__4cf388684f37.cdx.json.gz) |
+| official | `v3.33.0` | `4cf388684f37` | debian 13.7 | 4903 | 0 | 11C / 66H | 100.0 | [official--v3.33.0__4cf388684f37.cdx.json.gz](./current/official--v3.33.0__4cf388684f37.cdx.json.gz) |
+| official | `v3.32.0` | `6f4667d566bc` | debian 13.7 | 4897 | 0 | 13C / 127H | 100.0 | [official--v3.32.0__6f4667d566bc.cdx.json.gz](./current/official--v3.32.0__6f4667d566bc.cdx.json.gz) |
+| official | `v3.31.0` | `e0c056e73012` | debian 13.7 | 4872 | 0 | 13C / 127H | 100.0 | [official--v3.31.0__e0c056e73012.cdx.json.gz](./current/official--v3.31.0__e0c056e73012.cdx.json.gz) |
+| official | `v3.30.0` | `d552b662eb93` | debian 13.7 | 4866 | 0 | 14C / 147H | 100.0 | [official--v3.30.0__d552b662eb93.cdx.json.gz](./current/official--v3.30.0__d552b662eb93.cdx.json.gz) |
+| official | `v3.29.0` | `243e33ea66e7` | debian 13.7 | 4870 | 1 | 23C / 182H | 100.0 | [official--v3.29.0__243e33ea66e7.cdx.json.gz](./current/official--v3.29.0__243e33ea66e7.cdx.json.gz) |
+| official | `v3.28.0` | `3e57058bfcb4` | debian 13.7 | 5039 | 1 | 23C / 203H | 100.0 | [official--v3.28.0__3e57058bfcb4.cdx.json.gz](./current/official--v3.28.0__3e57058bfcb4.cdx.json.gz) |
+| official | `v3.27.0` | `cb6f7ccbfa0d` | debian 13.4 | 5052 | 1 | 27C / 220H | 100.0 | [official--v3.27.0__cb6f7ccbfa0d.cdx.json.gz](./current/official--v3.27.0__cb6f7ccbfa0d.cdx.json.gz) |
+| official | `v3.26.0` | `20270d875154` | debian 13.4 | 5052 | 1 | 29C / 227H | 100.0 | [official--v3.26.0__20270d875154.cdx.json.gz](./current/official--v3.26.0__20270d875154.cdx.json.gz) |
+| official | `v3.25.1` | `ad0e6335c0a3` | debian 13.4 | 5052 | 1 | 32C / 235H | 100.0 | [official--v3.25.1__ad0e6335c0a3.cdx.json.gz](./current/official--v3.25.1__ad0e6335c0a3.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `v3.24.0` | `3d2384661634` | debian 13.4 | 5056 | 1 | 39C / 270H | 100.0 | [official--v3.24.0__3d2384661634.cdx.json.gz](./archive/official--v3.24.0__3d2384661634.cdx.json.gz) |
+| official | `v3.25.0` | `6b6c1b9c1bff` | debian 13.4 | 5052 | 1 | 32C / 235H | 100.0 | [official--v3.25.0__6b6c1b9c1bff.cdx.json.gz](./archive/official--v3.25.0__6b6c1b9c1bff.cdx.json.gz) |
+| official | `v3.24.0` | `3d2384661634` | debian 13.4 | 5056 | 1 | 35C / 307H | 100.0 | [official--v3.24.0__3d2384661634.cdx.json.gz](./archive/official--v3.24.0__3d2384661634.cdx.json.gz) |
+| official | `latest` | `6f4667d566bc` | debian 13.7 | 4897 | 0 | 13C / 127H | 100.0 | [official--latest__6f4667d566bc.cdx.json.gz](./archive/official--latest__6f4667d566bc.cdx.json.gz) |

@@ -7,7 +7,7 @@ Indexer manager and proxy integrating with Sonarr, Radarr, and Readarr.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-13T19:46:49+00:00
+- **Last Updated:** 2026-12-14T21:45:41+00:00
 
 ## VEX Exclusions
 
@@ -33,4 +33,4 @@ Per-container VEX statements for `Prowlarr` live alongside these SBOMs in [`vex.
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | linuxserver | `1.8.1217` | `39965545ac1f` | ubuntu 20.04 | 5753 | 2 | 10C / 51H | 100.0 | [linuxserver--1.8.1217__39965545ac1f.cdx.json.gz](./archive/linuxserver--1.8.1217__39965545ac1f.cdx.json.gz) |
-| linuxserver | `latest` | `d79a4a6172a8` | alpine 3.24.4 | 1953 | 0 | 0C / 5H | 41.2 | [linuxserver--latest__d79a4a6172a8.cdx.json.gz](./archive/linuxserver--latest__d79a4a6172a8.cdx.json.gz) |
+| linuxserver | `latest` | `d79a4a6172a8` | alpine 3.24.4 | 1953 | 0 | 0C / 5H | 44.2 | [linuxserver--latest__d79a4a6172a8.cdx.json.gz](./archive/linuxserver--latest__d79a4a6172a8.cdx.json.gz) |

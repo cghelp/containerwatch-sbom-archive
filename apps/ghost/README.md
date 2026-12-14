@@ -7,7 +7,7 @@ Modern open-source publishing platform and newsletter CMS.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-13T19:46:49+00:00
+- **Last Updated:** 2026-12-14T21:45:41+00:00
 
 ## VEX Exclusions
 
@@ -42,8 +42,8 @@ Per-container VEX statements for `Ghost` live alongside these SBOMs in [`vex.ope
 | official | `6.79.0` | `0a0327b1b245` | debian 12.15 | 6111 | 0 | 5C / 92H | 100.0 | [official--6.79.0__0a0327b1b245.cdx.json.gz](./archive/official--6.79.0__0a0327b1b245.cdx.json.gz) |
 | official | `6.78.0-alpine` | `2fcbb1406f39` | alpine 3.23.8 | 3222 | 0 | 5C / 77H | 100.0 | [official--6.78.0-alpine__2fcbb1406f39.cdx.json.gz](./archive/official--6.78.0-alpine__2fcbb1406f39.cdx.json.gz) |
 | official | `6.78.0` | `777321033467` | debian 12.15 | 6107 | 0 | 5C / 92H | 100.0 | [official--6.78.0__777321033467.cdx.json.gz](./archive/official--6.78.0__777321033467.cdx.json.gz) |
-| official | `6.77.0` | `3bf9c34dc760` | debian 12.15 | 6107 | 0 | 5C / 92H | 100.0 | [official--6.77.0__3bf9c34dc760.cdx.json.gz](./archive/official--6.77.0__3bf9c34dc760.cdx.json.gz) |
 | official | `6.77.0-alpine` | `3c111909ca38` | alpine 3.23.8 | 3222 | 0 | 5C / 77H | 100.0 | [official--6.77.0-alpine__3c111909ca38.cdx.json.gz](./archive/official--6.77.0-alpine__3c111909ca38.cdx.json.gz) |
+| official | `6.77.0` | `3bf9c34dc760` | debian 12.15 | 6107 | 0 | 5C / 92H | 100.0 | [official--6.77.0__3bf9c34dc760.cdx.json.gz](./archive/official--6.77.0__3bf9c34dc760.cdx.json.gz) |
 | official | `6.76.0-alpine` | `219b3c91a5f1` | alpine 3.23.8 | 3246 | 0 | 5C / 77H | 100.0 | [official--6.76.0-alpine__219b3c91a5f1.cdx.json.gz](./archive/official--6.76.0-alpine__219b3c91a5f1.cdx.json.gz) |
 | official | `latest` | `c44688147a25` | debian 12.15 | 6115 | 0 | 5C / 90H | 100.0 | [official--latest__c44688147a25.cdx.json.gz](./archive/official--latest__c44688147a25.cdx.json.gz) |
 | official | `latest` | `b7bb2e3240aa` | debian 12.15 | 5827 | 0 | 5C / 85H | 100.0 | [official--latest__b7bb2e3240aa.cdx.json.gz](./archive/official--latest__b7bb2e3240aa.cdx.json.gz) |

@@ -7,7 +7,7 @@ Distributed RESTful search and analytics engine for logs, metrics, and full-text
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-13T19:46:49+00:00
+- **Last Updated:** 2026-12-14T21:45:41+00:00
 
 ## VEX Exclusions
 
@@ -32,10 +32,10 @@ Per-container VEX statements for `Elasticsearch` live alongside these SBOMs in [
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `9.5.7` | `d049b3556544` | rhel 9.9 | 3616 | 0 | 1C / 16H | 100.0 | [official--9.5.7__d049b3556544.cdx.json.gz](./archive/official--9.5.7__d049b3556544.cdx.json.gz) |
 | official | `9.5.7` | `f7890269fb7d` | rhel 9.9 | 3616 | 0 | 1C / 16H | 100.0 | [official--9.5.7__f7890269fb7d.cdx.json.gz](./archive/official--9.5.7__f7890269fb7d.cdx.json.gz) |
+| official | `9.5.7` | `d049b3556544` | rhel 9.9 | 3616 | 0 | 1C / 16H | 100.0 | [official--9.5.7__d049b3556544.cdx.json.gz](./archive/official--9.5.7__d049b3556544.cdx.json.gz) |
 | official | `9.5.7` | `3548ded80309` | rhel 9.9 | 3616 | 0 | 1C / 16H | 100.0 | [official--9.5.7__3548ded80309.cdx.json.gz](./archive/official--9.5.7__3548ded80309.cdx.json.gz) |
-| official | `9.4.10` | `135e21ce1a87` | rhel 9.9 | 3524 | 0 | 1C / 16H | 100.0 | [official--9.4.10__135e21ce1a87.cdx.json.gz](./archive/official--9.4.10__135e21ce1a87.cdx.json.gz) |
 | official | `9.4.10` | `f7dc434acf88` | rhel 9.9 | 3524 | 0 | 1C / 16H | 100.0 | [official--9.4.10__f7dc434acf88.cdx.json.gz](./archive/official--9.4.10__f7dc434acf88.cdx.json.gz) |
 | official | `9.4.10` | `f4278fc3be7a` | rhel 9.9 | 3524 | 0 | 1C / 16H | 100.0 | [official--9.4.10__f4278fc3be7a.cdx.json.gz](./archive/official--9.4.10__f4278fc3be7a.cdx.json.gz) |
+| official | `9.4.10` | `135e21ce1a87` | rhel 9.9 | 3524 | 0 | 1C / 16H | 100.0 | [official--9.4.10__135e21ce1a87.cdx.json.gz](./archive/official--9.4.10__135e21ce1a87.cdx.json.gz) |
 | official | `9.4.3` | `1c3d4a35512f` | rhel 9.8 | 3552 | 0 | 14C / 86H | 100.0 | [official--9.4.3__1c3d4a35512f.cdx.json.gz](./archive/official--9.4.3__1c3d4a35512f.cdx.json.gz) |

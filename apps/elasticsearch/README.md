@@ -7,7 +7,7 @@ Distributed RESTful search and analytics engine for logs, metrics, and full-text
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-15T04:32:48+00:00
+- **Last Updated:** 2026-12-15T04:45:14+00:00
 
 ## VEX Exclusions
 
@@ -23,7 +23,7 @@ Per-container VEX statements for `Elasticsearch` live alongside these SBOMs in [
 | official | `9.5.2` | `4ab7d4c2fc00` | rhel 9.8 | 3646 | 0 | 4C / 72H | 100.0 | [official--9.5.2__4ab7d4c2fc00.cdx.json.gz](./current/official--9.5.2__4ab7d4c2fc00.cdx.json.gz) |
 | official | `9.5.1` | `dcc7cfea7f98` | rhel 9.8 | 3646 | 0 | 4C / 76H | 100.0 | [official--9.5.1__dcc7cfea7f98.cdx.json.gz](./current/official--9.5.1__dcc7cfea7f98.cdx.json.gz) |
 | official | `9.4.10` | `27ac9bceb6bd` | rhel 9.9 | 3524 | 0 | 1C / 9H | 100.0 | [official--9.4.10__27ac9bceb6bd.cdx.json.gz](./current/official--9.4.10__27ac9bceb6bd.cdx.json.gz) |
-| official | `9.4.8` | `eb1071d39362` | rhel 9.9 | 3524 | 0 | 5C / 42H | 100.0 | [official--9.4.8__eb1071d39362.cdx.json.gz](./current/official--9.4.8__eb1071d39362.cdx.json.gz) |
+| official | `9.4.8` | `eb1071d39362` | rhel 9.9 | 3524 | 0 | 1C / 30H | 100.0 | [official--9.4.8__eb1071d39362.cdx.json.gz](./current/official--9.4.8__eb1071d39362.cdx.json.gz) |
 | official | `9.4.6` | `10ba2164df6e` | rhel 9.8 | 3552 | 0 | 3C / 60H | 100.0 | [official--9.4.6__10ba2164df6e.cdx.json.gz](./current/official--9.4.6__10ba2164df6e.cdx.json.gz) |
 | official | `9.4.5` | `e17a1f69e6b6` | rhel 9.8 | 3552 | 0 | 4C / 75H | 100.0 | [official--9.4.5__e17a1f69e6b6.cdx.json.gz](./current/official--9.4.5__e17a1f69e6b6.cdx.json.gz) |
 | official | `9.4.4` | `7c8de6e3f8ec` | rhel 9.8 | 3552 | 0 | 4C / 85H | 100.0 | [official--9.4.4__7c8de6e3f8ec.cdx.json.gz](./current/official--9.4.4__7c8de6e3f8ec.cdx.json.gz) |

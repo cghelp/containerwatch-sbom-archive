@@ -7,7 +7,7 @@ Organized self-hosted wiki and documentation platform (LinuxServer.io build).
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-15T04:14:33+00:00
+- **Last Updated:** 2026-12-15T04:32:48+00:00
 
 ## VEX Exclusions
 
@@ -23,7 +23,7 @@ Per-container VEX statements for `BookStack` live alongside these SBOMs in [`vex
 | linuxserver | `26.09.3` | `633e57af8e0d` | alpine 3.24.4 | 1940 | 0 | 2C / 5H | 100.0 | [linuxserver--26.09.3__633e57af8e0d.cdx.json.gz](./current/linuxserver--26.09.3__633e57af8e0d.cdx.json.gz) |
 | linuxserver | `26.09.2` | `a2b1bfd476ad` | alpine 3.24.3 | 1943 | 0 | 15C / 26H | 100.0 | [linuxserver--26.09.2__a2b1bfd476ad.cdx.json.gz](./current/linuxserver--26.09.2__a2b1bfd476ad.cdx.json.gz) |
 | linuxserver | `26.09.1` | `d426a916b3e0` | alpine 3.24.2 | 1999 | 3 | 27C / 45H | 100.0 | [linuxserver--26.09.1__d426a916b3e0.cdx.json.gz](./current/linuxserver--26.09.1__d426a916b3e0.cdx.json.gz) |
-| linuxserver | `26.05.20260608` | `d099ee38b0e0` | alpine 3.23.4 | 2008 | 3 | 53C / 134H | 100.0 | [linuxserver--26.05.20260608__d099ee38b0e0.cdx.json.gz](./current/linuxserver--26.05.20260608__d099ee38b0e0.cdx.json.gz) |
+| linuxserver | `26.05.20260608` | `d099ee38b0e0` | alpine 3.23.4 | 2008 | 3 | 43C / 134H | 100.0 | [linuxserver--26.05.20260608__d099ee38b0e0.cdx.json.gz](./current/linuxserver--26.05.20260608__d099ee38b0e0.cdx.json.gz) |
 | linuxserver | `26.05.20260601` | `25f16d6b737f` | alpine 3.23.4 | 2008 | 3 | 53C / 135H | 100.0 | [linuxserver--26.05.20260601__25f16d6b737f.cdx.json.gz](./current/linuxserver--26.05.20260601__25f16d6b737f.cdx.json.gz) |
 | linuxserver | `26.05.20260528` | `2191970dbdaa` | alpine 3.23.4 | 2008 | 3 | 53C / 135H | 100.0 | [linuxserver--26.05.20260528__2191970dbdaa.cdx.json.gz](./current/linuxserver--26.05.20260528__2191970dbdaa.cdx.json.gz) |
 | linuxserver | `26.05.5` | `2937f2d75052` | alpine 3.24.1 | 1994 | 3 | 30C / 64H | 100.0 | [linuxserver--26.05.5__2937f2d75052.cdx.json.gz](./current/linuxserver--26.05.5__2937f2d75052.cdx.json.gz) |

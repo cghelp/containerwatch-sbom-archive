@@ -19,7 +19,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 - **Current SBOMs (`current/`):** 382
 - **Historical SBOMs (`archive/`):** 199
 - **Apps with Active VEX Statements:** 0
-- **Last Exported:** 2026-12-14T21:45:41+00:00
+- **Last Exported:** 2026-12-15T02:17:24+00:00
 
 ## Applications
 

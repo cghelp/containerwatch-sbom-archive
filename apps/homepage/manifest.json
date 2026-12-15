@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "homepage",
+    "name": "Homepage",
+    "category": "Container Management",
+    "description": "Modern application dashboard with Docker service status and API integrations.",
+    "homepage": "https://gethomepage.dev/",
+    "repo_url": "https://github.com/gethomepage/homepage"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "trivy",
+    "name": "Aqua Trivy",
+    "category": "Security & Identity",
+    "description": "Open-source vulnerability, misconfiguration, and SBOM security scanner.",
+    "homepage": "https://trivy.dev/",
+    "repo_url": "https://github.com/aquasecurity/trivy"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

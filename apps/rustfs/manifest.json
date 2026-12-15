@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "rustfs",
+    "name": "RustFS",
+    "category": "Storage & Backups",
+    "description": "High-performance S3-compatible distributed object storage written in Rust.",
+    "homepage": "https://rustfs.com/",
+    "repo_url": "https://github.com/rustfs/rustfs"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

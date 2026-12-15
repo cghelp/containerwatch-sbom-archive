@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "golang",
+    "name": "Go (Golang)",
+    "category": "Base Images & Runtimes",
+    "description": "Official Go toolchain and Alpine builder base images.",
+    "homepage": "https://go.dev/",
+    "repo_url": "https://github.com/docker-library/golang"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "kafka",
+    "name": "Apache Kafka",
+    "category": "Messaging & Streaming",
+    "description": "Distributed event streaming platform using KRaft consensus.",
+    "homepage": "https://kafka.apache.org/",
+    "repo_url": "https://github.com/apache/kafka"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

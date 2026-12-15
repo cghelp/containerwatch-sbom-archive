@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "mysql",
+    "name": "MySQL",
+    "category": "Databases",
+    "description": "Widely deployed open-source relational database management system.",
+    "homepage": "https://www.mysql.com/",
+    "repo_url": "https://github.com/docker-library/mysql"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

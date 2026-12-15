@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "loki",
+    "name": "Grafana Loki",
+    "category": "Monitoring & Observability",
+    "description": "Horizontally scalable, Prometheus-inspired log aggregation system.",
+    "homepage": "https://grafana.com/oss/loki/",
+    "repo_url": "https://github.com/grafana/loki"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

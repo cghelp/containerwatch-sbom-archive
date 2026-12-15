@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "mongo",
+    "name": "MongoDB",
+    "category": "Databases",
+    "description": "Popular document-oriented NoSQL database server.",
+    "homepage": "https://www.mongodb.com/",
+    "repo_url": "https://github.com/docker-library/mongo"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "rabbitmq",
+    "name": "RabbitMQ",
+    "category": "Messaging & Streaming",
+    "description": "Reliable open-source AMQP message broker with management UI.",
+    "homepage": "https://www.rabbitmq.com/",
+    "repo_url": "https://github.com/rabbitmq/rabbitmq-server"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

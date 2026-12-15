@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "jenkins",
+    "name": "Jenkins",
+    "category": "Developer Tools",
+    "description": "Extensible open-source CI/CD automation server (LTS builds).",
+    "homepage": "https://www.jenkins.io/",
+    "repo_url": "https://github.com/jenkinsci/jenkins"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

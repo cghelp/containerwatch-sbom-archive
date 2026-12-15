@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "alpine",
+    "name": "Alpine Linux",
+    "category": "Base Images & Runtimes",
+    "description": "Minimal security-oriented Linux base image built on musl libc and BusyBox.",
+    "homepage": "https://alpinelinux.org/",
+    "repo_url": "https://github.com/alpinelinux/docker-alpine"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

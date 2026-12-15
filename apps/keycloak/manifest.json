@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "keycloak",
+    "name": "Keycloak",
+    "category": "Security & Identity",
+    "description": "Enterprise open-source identity and access management (OIDC, SAML, OAuth2).",
+    "homepage": "https://www.keycloak.org/",
+    "repo_url": "https://github.com/keycloak/keycloak"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

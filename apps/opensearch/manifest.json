@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "opensearch",
+    "name": "OpenSearch",
+    "category": "Search & Analytics",
+    "description": "Community-driven open-source search and analytics suite.",
+    "homepage": "https://opensearch.org/",
+    "repo_url": "https://github.com/opensearch-project/OpenSearch"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

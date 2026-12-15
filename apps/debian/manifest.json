@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "debian",
+    "name": "Debian Slim",
+    "category": "Base Images & Runtimes",
+    "description": "Official Debian Slim Linux base images for production containers.",
+    "homepage": "https://www.debian.org/",
+    "repo_url": "https://github.com/debuerreotype/docker-debian-artifacts"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

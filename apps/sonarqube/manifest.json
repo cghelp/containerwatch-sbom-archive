@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "sonarqube",
+    "name": "SonarQube",
+    "category": "Developer Tools",
+    "description": "Continuous code quality and static application security analysis server.",
+    "homepage": "https://www.sonarsource.com/products/sonarqube/",
+    "repo_url": "https://github.com/SonarSource/sonarqube"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

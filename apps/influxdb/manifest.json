@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "influxdb",
+    "name": "InfluxDB",
+    "category": "Databases",
+    "description": "Open-source time-series database built for metrics, events, and IoT telemetry.",
+    "homepage": "https://www.influxdata.com/",
+    "repo_url": "https://github.com/influxdata/influxdb"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

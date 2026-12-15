@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "nodered",
+    "name": "Node-RED",
+    "category": "Automation & Workflows",
+    "description": "Low-code event-driven programming environment for IoT and automation flows.",
+    "homepage": "https://nodered.org/",
+    "repo_url": "https://github.com/node-red/node-red"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

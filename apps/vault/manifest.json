@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "vault",
+    "name": "HashiCorp Vault",
+    "category": "Security & Identity",
+    "description": "Secrets management, encryption-as-a-service, and privileged access server.",
+    "homepage": "https://www.vaultproject.io/",
+    "repo_url": "https://github.com/hashicorp/vault"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

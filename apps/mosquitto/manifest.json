@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "mosquitto",
+    "name": "Eclipse Mosquitto",
+    "category": "Messaging & Streaming",
+    "description": "Lightweight open-source MQTT broker for IoT and Home Assistant stacks.",
+    "homepage": "https://mosquitto.org/",
+    "repo_url": "https://github.com/eclipse-mosquitto/mosquitto"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

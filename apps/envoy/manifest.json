@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "envoy",
+    "name": "Envoy Proxy",
+    "category": "Networking & Reverse Proxy",
+    "description": "Cloud-native high-performance L7 edge and service proxy.",
+    "homepage": "https://www.envoyproxy.io/",
+    "repo_url": "https://github.com/envoyproxy/envoy"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

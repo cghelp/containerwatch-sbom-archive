@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "node",
+    "name": "Node.js",
+    "category": "Base Images & Runtimes",
+    "description": "Official JavaScript runtime base images (Alpine LTS and Current releases).",
+    "homepage": "https://nodejs.org/",
+    "repo_url": "https://github.com/nodejs/docker-node"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

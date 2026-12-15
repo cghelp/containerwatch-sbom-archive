@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "beszel",
+    "name": "Beszel",
+    "category": "Monitoring & Observability",
+    "description": "Lightweight server resource monitoring hub with historical stats and alerts.",
+    "homepage": "https://beszel.dev/",
+    "repo_url": "https://github.com/henrygd/beszel"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

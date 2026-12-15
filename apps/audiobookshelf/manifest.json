@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "audiobookshelf",
+    "name": "Audiobookshelf",
+    "category": "Media & Streaming",
+    "description": "Self-hosted audiobook and podcast server with mobile client support.",
+    "homepage": "https://www.audiobookshelf.org/",
+    "repo_url": "https://github.com/advplyr/audiobookshelf"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

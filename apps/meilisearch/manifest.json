@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "meilisearch",
+    "name": "Meilisearch",
+    "category": "Search & Analytics",
+    "description": "Lightning-fast typo-tolerant full-text search engine written in Rust.",
+    "homepage": "https://www.meilisearch.com/",
+    "repo_url": "https://github.com/meilisearch/meilisearch"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

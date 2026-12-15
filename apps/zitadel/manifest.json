@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "zitadel",
+    "name": "ZITADEL",
+    "category": "Security & Identity",
+    "description": "Cloud-native identity infrastructure with passkeys, OIDC, and multi-tenancy.",
+    "homepage": "https://zitadel.com/",
+    "repo_url": "https://github.com/zitadel/zitadel"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

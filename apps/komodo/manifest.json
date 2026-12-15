@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "komodo",
+    "name": "Komodo",
+    "category": "Container Management",
+    "description": "Web platform to build, deploy, and monitor Docker servers and Compose stacks.",
+    "homepage": "https://komo.do/",
+    "repo_url": "https://github.com/moghtech/komodo"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

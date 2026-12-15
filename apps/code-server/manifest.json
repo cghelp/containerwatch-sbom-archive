@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "code-server",
+    "name": "code-server (VS Code)",
+    "category": "Developer Tools",
+    "description": "Run VS Code in the browser inside a self-hosted container (LinuxServer.io build).",
+    "homepage": "https://coder.com/",
+    "repo_url": "https://github.com/coder/code-server"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "jellyseerr",
+    "name": "Jellyseerr",
+    "category": "Media & Streaming",
+    "description": "Open-source media request and discovery manager for Jellyfin, Emby, and Plex.",
+    "homepage": "https://github.com/Fallenbagel/jellyseerr",
+    "repo_url": "https://github.com/Fallenbagel/jellyseerr"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

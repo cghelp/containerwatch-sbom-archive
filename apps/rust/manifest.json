@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "rust",
+    "name": "Rust",
+    "category": "Base Images & Runtimes",
+    "description": "Official Rust compiler and Cargo Debian Slim builder images.",
+    "homepage": "https://www.rust-lang.org/",
+    "repo_url": "https://github.com/rust-lang/docker-rust"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

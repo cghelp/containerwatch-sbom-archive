@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "timescaledb",
+    "name": "TimescaleDB",
+    "category": "Databases",
+    "description": "Time-series SQL database extension packaged on PostgreSQL.",
+    "homepage": "https://www.timescale.com/",
+    "repo_url": "https://github.com/timescale/timescaledb"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

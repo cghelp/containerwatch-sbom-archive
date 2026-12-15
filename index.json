@@ -2,11 +2,11 @@
   "site_url": "https://sbompulse.dev",
   "public_repo_url": "https://github.com/cghelp/containerwatch-sbom-archive",
   "totals": {
-    "apps_count": 40,
+    "apps_count": 102,
     "apps_with_sboms": 40,
     "current_sboms": 382,
     "archived_sboms": 199,
-    "vex_placeholders_created": 0,
+    "vex_placeholders_created": 62,
     "apps_with_vex": 0,
     "new_files_written": 0,
     "files_moved_to_archive": 0,
@@ -14,11 +14,43 @@
   },
   "apps": [
     {
+      "slug": "activepieces",
+      "name": "Activepieces",
+      "category": "Automation & Workflows",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "adguard-home",
       "name": "AdGuard Home",
       "category": "Networking & DNS",
       "current_count": 10,
       "archived_count": 5,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "alertmanager",
+      "name": "Prometheus Alertmanager",
+      "category": "Monitoring & Observability",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "alpine",
+      "name": "Alpine Linux",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "audiobookshelf",
+      "name": "Audiobookshelf",
+      "category": "Media & Streaming",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -38,11 +70,27 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "beszel",
+      "name": "Beszel",
+      "category": "Monitoring & Observability",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "bookstack",
       "name": "BookStack",
       "category": "Productivity & Notes",
       "current_count": 10,
       "archived_count": 4,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "busybox",
+      "name": "BusyBox",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -54,11 +102,107 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "clickhouse",
+      "name": "ClickHouse",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "cloudflared",
+      "name": "Cloudflare Tunnel (cloudflared)",
+      "category": "Networking & VPN",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "code-server",
+      "name": "code-server (VS Code)",
+      "category": "Developer Tools",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "coredns",
+      "name": "CoreDNS",
+      "category": "Networking & DNS",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "couchdb",
+      "name": "Apache CouchDB",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "crowdsec",
+      "name": "CrowdSec",
+      "category": "Security & Identity",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "debian",
+      "name": "Debian Slim",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "dockge",
+      "name": "Dockge",
+      "category": "Container Management",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "dozzle",
+      "name": "Dozzle",
+      "category": "Container Management",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "eclipse-temurin",
+      "name": "Eclipse Temurin (Java)",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "elasticsearch",
       "name": "Elasticsearch",
       "category": "Search & Analytics",
       "current_count": 10,
       "archived_count": 7,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "envoy",
+      "name": "Envoy Proxy",
+      "category": "Networking & Reverse Proxy",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "filebrowser",
+      "name": "File Browser",
+      "category": "File Sync & Collaboration",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -94,11 +238,35 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "gitlab-ce",
+      "name": "GitLab CE",
+      "category": "Developer Tools",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "golang",
+      "name": "Go (Golang)",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "grafana",
       "name": "Grafana",
       "category": "Monitoring & Observability",
       "current_count": 10,
       "archived_count": 5,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "haproxy",
+      "name": "HAProxy",
+      "category": "Networking & Reverse Proxy",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -110,6 +278,22 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "homepage",
+      "name": "Homepage",
+      "category": "Container Management",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "httpd",
+      "name": "Apache HTTP Server",
+      "category": "Networking & Reverse Proxy",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "immich",
       "name": "Immich",
       "category": "Media & Streaming",
@@ -118,11 +302,83 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "infisical",
+      "name": "Infisical",
+      "category": "Security & Identity",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "influxdb",
+      "name": "InfluxDB",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "jaeger",
+      "name": "Jaeger",
+      "category": "Monitoring & Observability",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "jellyfin",
       "name": "Jellyfin",
       "category": "Media & Streaming",
       "current_count": 10,
       "archived_count": 4,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "jellyseerr",
+      "name": "Jellyseerr",
+      "category": "Media & Streaming",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "jenkins",
+      "name": "Jenkins",
+      "category": "Developer Tools",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "kafka",
+      "name": "Apache Kafka",
+      "category": "Messaging & Streaming",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "keycloak",
+      "name": "Keycloak",
+      "category": "Security & Identity",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "komodo",
+      "name": "Komodo",
+      "category": "Container Management",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "loki",
+      "name": "Grafana Loki",
+      "category": "Monitoring & Observability",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -142,11 +398,75 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "meilisearch",
+      "name": "Meilisearch",
+      "category": "Search & Analytics",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "memcached",
+      "name": "Memcached",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "mongo",
+      "name": "MongoDB",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "mosquitto",
+      "name": "Eclipse Mosquitto",
+      "category": "Messaging & Streaming",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "mysql",
+      "name": "MySQL",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "n8n",
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
       "archived_count": 31,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "nats",
+      "name": "NATS",
+      "category": "Messaging & Streaming",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "navidrome",
+      "name": "Navidrome",
+      "category": "Media & Streaming",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "neo4j",
+      "name": "Neo4j",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -174,6 +494,30 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "node",
+      "name": "Node.js",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "node-exporter",
+      "name": "Prometheus Node Exporter",
+      "category": "Monitoring & Observability",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "nodered",
+      "name": "Node-RED",
+      "category": "Automation & Workflows",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "ollama",
       "name": "Ollama",
       "category": "AI & LLMs",
@@ -190,6 +534,22 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "opensearch",
+      "name": "OpenSearch",
+      "category": "Search & Analytics",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "outline",
+      "name": "Outline",
+      "category": "Productivity & Notes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "overseerr",
       "name": "Overseerr",
       "category": "Media & Streaming",
@@ -203,6 +563,14 @@
       "category": "Document Management",
       "current_count": 10,
       "archived_count": 3,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "php",
+      "name": "PHP",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -254,6 +622,30 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "python",
+      "name": "Python",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "qdrant",
+      "name": "Qdrant",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "rabbitmq",
+      "name": "RabbitMQ",
+      "category": "Messaging & Streaming",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "radarr",
       "name": "Radarr",
       "category": "Media & Streaming",
@@ -267,6 +659,38 @@
       "category": "Databases",
       "current_count": 10,
       "archived_count": 12,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "registry",
+      "name": "Docker Registry (Distribution)",
+      "category": "Container Management",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "rust",
+      "name": "Rust",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "rustfs",
+      "name": "RustFS",
+      "category": "Storage & Backups",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "sonarqube",
+      "name": "SonarQube",
+      "category": "Developer Tools",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -294,11 +718,35 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "timescaledb",
+      "name": "TimescaleDB",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "traefik",
       "name": "Traefik Proxy",
       "category": "Networking & Reverse Proxy",
       "current_count": 10,
       "archived_count": 13,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "trivy",
+      "name": "Aqua Trivy",
+      "category": "Security & Identity",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "ubuntu",
+      "name": "Ubuntu",
+      "category": "Base Images & Runtimes",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -310,11 +758,35 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "valkey",
+      "name": "Valkey",
+      "category": "Databases",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "vault",
+      "name": "HashiCorp Vault",
+      "category": "Security & Identity",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "vaultwarden",
       "name": "Vaultwarden",
       "category": "Security & Identity",
       "current_count": 10,
       "archived_count": 1,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "victoria-metrics",
+      "name": "VictoriaMetrics",
+      "category": "Monitoring & Observability",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     },
     {
@@ -326,11 +798,35 @@
       "vex_statement_count": 0
     },
     {
+      "slug": "wikijs",
+      "name": "Wiki.js",
+      "category": "Productivity & Notes",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "woodpecker",
+      "name": "Woodpecker CI",
+      "category": "Developer Tools",
+      "current_count": 0,
+      "archived_count": 0,
+      "vex_statement_count": 0
+    },
+    {
       "slug": "wordpress",
       "name": "WordPress",
       "category": "Publishing & CMS",
       "current_count": 6,
       "archived_count": 3,
+      "vex_statement_count": 0
+    },
+    {
+      "slug": "zitadel",
+      "name": "ZITADEL",
+      "category": "Security & Identity",
+      "current_count": 0,
+      "archived_count": 0,
       "vex_statement_count": 0
     }
   ]

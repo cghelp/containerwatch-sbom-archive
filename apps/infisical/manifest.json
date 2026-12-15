@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "infisical",
+    "name": "Infisical",
+    "category": "Security & Identity",
+    "description": "Open-source secret management platform for syncing environment secrets.",
+    "homepage": "https://infisical.com/",
+    "repo_url": "https://github.com/Infisical/infisical"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

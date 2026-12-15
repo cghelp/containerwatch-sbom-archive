@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "couchdb",
+    "name": "Apache CouchDB",
+    "category": "Databases",
+    "description": "Multi-master document database with HTTP/JSON API and sync protocol.",
+    "homepage": "https://couchdb.apache.org/",
+    "repo_url": "https://github.com/apache/couchdb"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

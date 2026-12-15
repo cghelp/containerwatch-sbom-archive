@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "valkey",
+    "name": "Valkey",
+    "category": "Databases",
+    "description": "Open-source high-performance key-value datastore forked from Redis.",
+    "homepage": "https://valkey.io/",
+    "repo_url": "https://github.com/valkey-io/valkey"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

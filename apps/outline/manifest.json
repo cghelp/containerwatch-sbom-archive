@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "outline",
+    "name": "Outline",
+    "category": "Productivity & Notes",
+    "description": "Fast, collaborative open-source team knowledge base and wiki.",
+    "homepage": "https://www.getoutline.com/",
+    "repo_url": "https://github.com/outline/outline"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

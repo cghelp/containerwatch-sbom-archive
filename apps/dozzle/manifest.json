@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "dozzle",
+    "name": "Dozzle",
+    "category": "Container Management",
+    "description": "Lightweight real-time web viewer for Docker container logs.",
+    "homepage": "https://dozzle.dev/",
+    "repo_url": "https://github.com/amir20/dozzle"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

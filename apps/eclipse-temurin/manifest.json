@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "eclipse-temurin",
+    "name": "Eclipse Temurin (Java)",
+    "category": "Base Images & Runtimes",
+    "description": "Official Adoptium OpenJDK JRE Alpine runtime base images.",
+    "homepage": "https://adoptium.net/",
+    "repo_url": "https://github.com/adoptium/containers"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

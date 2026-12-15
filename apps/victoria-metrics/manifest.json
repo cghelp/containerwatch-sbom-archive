@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "victoria-metrics",
+    "name": "VictoriaMetrics",
+    "category": "Monitoring & Observability",
+    "description": "Fast, cost-effective monitoring solution and time-series database.",
+    "homepage": "https://victoriametrics.com/",
+    "repo_url": "https://github.com/VictoriaMetrics/VictoriaMetrics"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

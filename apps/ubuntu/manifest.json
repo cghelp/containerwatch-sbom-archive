@@ -1,0 +1,17 @@
+{
+  "app": {
+    "slug": "ubuntu",
+    "name": "Ubuntu",
+    "category": "Base Images & Runtimes",
+    "description": "Official Ubuntu LTS Linux container base images.",
+    "homepage": "https://ubuntu.com/",
+    "repo_url": "https://github.com/tianon/docker-brew-ubuntu-core"
+  },
+  "vex_file": "vex.openvex.json",
+  "vex_statement_count": 0,
+  "current_limit": 10,
+  "current_count": 0,
+  "archived_count": 0,
+  "current": [],
+  "archive": []
+}

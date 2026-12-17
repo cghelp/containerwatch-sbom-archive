@@ -7,7 +7,7 @@ Lightweight server resource monitoring hub with historical stats and alerts.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:54:54+00:00
+- **Last Updated:** 2026-12-17T11:53:38+00:00
 
 ## VEX Exclusions
 
@@ -17,9 +17,9 @@ Per-container VEX statements for `Beszel` live alongside these SBOMs in [`vex.op
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `d436e1a3fd53` | - | 47 | 0 | 0C / 4H | 24.7 | [official--latest__d436e1a3fd53.cdx.json.gz](./current/official--latest__d436e1a3fd53.cdx.json.gz) |
-| official | `0.21.2` | `d436e1a3fd53` | - | 47 | 0 | 0C / 4H | 24.7 | [official--0.21.2__d436e1a3fd53.cdx.json.gz](./current/official--0.21.2__d436e1a3fd53.cdx.json.gz) |
-| official | `0.21.1` | `dd149010e30f` | - | 47 | 0 | 0C / 5H | 34.1 | [official--0.21.1__dd149010e30f.cdx.json.gz](./current/official--0.21.1__dd149010e30f.cdx.json.gz) |
+| official | `latest` | `d436e1a3fd53` | - | 47 | 0 | 0C / 4H | 25.9 | [official--latest__d436e1a3fd53.cdx.json.gz](./current/official--latest__d436e1a3fd53.cdx.json.gz) |
+| official | `0.21.2` | `d436e1a3fd53` | - | 47 | 0 | 0C / 4H | 25.9 | [official--0.21.2__d436e1a3fd53.cdx.json.gz](./current/official--0.21.2__d436e1a3fd53.cdx.json.gz) |
+| official | `0.21.1` | `dd149010e30f` | - | 47 | 0 | 0C / 5H | 35.3 | [official--0.21.1__dd149010e30f.cdx.json.gz](./current/official--0.21.1__dd149010e30f.cdx.json.gz) |
 | official | `0.21.0` | `7b3ee8cd8902` | - | 47 | 0 | 2C / 15H | 100.0 | [official--0.21.0__7b3ee8cd8902.cdx.json.gz](./current/official--0.21.0__7b3ee8cd8902.cdx.json.gz) |
 | official | `0.20.0` | `2bc5e4415af9` | - | 47 | 0 | 2C / 15H | 100.0 | [official--0.20.0__2bc5e4415af9.cdx.json.gz](./current/official--0.20.0__2bc5e4415af9.cdx.json.gz) |
 | official | `0.19.0` | `12a4b46f6007` | - | 43 | 0 | 2C / 15H | 100.0 | [official--0.19.0__12a4b46f6007.cdx.json.gz](./current/official--0.19.0__12a4b46f6007.cdx.json.gz) |
@@ -32,4 +32,4 @@ Per-container VEX statements for `Beszel` live alongside these SBOMs in [`vex.op
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `0.18.4` | `310a716565bd` | - | 42 | 0 | 9C / 51H | 100.0 | [official--0.18.4__310a716565bd.cdx.json.gz](./archive/official--0.18.4__310a716565bd.cdx.json.gz) |
+| official | `0.18.4` | `310a716565bd` | - | 42 | 0 | 9C / 50H | 100.0 | [official--0.18.4__310a716565bd.cdx.json.gz](./archive/official--0.18.4__310a716565bd.cdx.json.gz) |

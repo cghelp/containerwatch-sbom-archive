@@ -7,7 +7,7 @@ Community-driven open-source search and analytics suite.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:54:54+00:00
+- **Last Updated:** 2026-12-17T11:53:38+00:00
 
 ## VEX Exclusions
 
@@ -19,12 +19,13 @@ Per-container VEX statements for `OpenSearch` live alongside these SBOMs in [`ve
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `latest` | `974a7845a8be` | amzn 2023 | 8475 | 0 | 0C / 3H | 23.7 | [official--latest__974a7845a8be.cdx.json.gz](./current/official--latest__974a7845a8be.cdx.json.gz) |
 | official | `3.10.1` | `974a7845a8be` | amzn 2023 | 8475 | 0 | 0C / 3H | 23.7 | [official--3.10.1__974a7845a8be.cdx.json.gz](./current/official--3.10.1__974a7845a8be.cdx.json.gz) |
-| official | `3.9.0` | `84871c53f4d8` | amzn 2023 | 9071 | 0 | 0C / 23H | 100.0 | [official--3.9.0__84871c53f4d8.cdx.json.gz](./current/official--3.9.0__84871c53f4d8.cdx.json.gz) |
-| official | `3.7.0` | `541d24318eee` | amzn 2023 | 8966 | 0 | 2C / 61H | 100.0 | [official--3.7.0__541d24318eee.cdx.json.gz](./current/official--3.7.0__541d24318eee.cdx.json.gz) |
-| official | `3.6.0` | `d0a466bd00e3` | amzn 2023 | 8854 | 0 | 2C / 72H | 100.0 | [official--3.6.0__d0a466bd00e3.cdx.json.gz](./current/official--3.6.0__d0a466bd00e3.cdx.json.gz) |
+| official | `3.9.0` | `84871c53f4d8` | amzn 2023 | 9071 | 0 | 0C / 27H | 100.0 | [official--3.9.0__84871c53f4d8.cdx.json.gz](./current/official--3.9.0__84871c53f4d8.cdx.json.gz) |
+| official | `3.8.0` | `68a688de28fb` | amzn 2023 | 9013 | 0 | 1C / 46H | 100.0 | [official--3.8.0__68a688de28fb.cdx.json.gz](./current/official--3.8.0__68a688de28fb.cdx.json.gz) |
+| official | `3.7.0` | `541d24318eee` | amzn 2023 | 8966 | 0 | 4C / 69H | 100.0 | [official--3.7.0__541d24318eee.cdx.json.gz](./current/official--3.7.0__541d24318eee.cdx.json.gz) |
+| official | `3.6.0` | `d0a466bd00e3` | amzn 2023 | 8854 | 0 | 4C / 81H | 100.0 | [official--3.6.0__d0a466bd00e3.cdx.json.gz](./current/official--3.6.0__d0a466bd00e3.cdx.json.gz) |
 | official | `3.5.0` | `40dca91def91` | amzn 2023 | 2418 | 0 | 4C / 50H | 100.0 | [official--3.5.0__40dca91def91.cdx.json.gz](./current/official--3.5.0__40dca91def91.cdx.json.gz) |
-| official | `3.3.2` | `a211fc11751b` | amzn 2023 | 8621 | 0 | 2C / 83H | 100.0 | [official--3.3.2__a211fc11751b.cdx.json.gz](./current/official--3.3.2__a211fc11751b.cdx.json.gz) |
-| official | `3.3.1` | `4b518a9ab94c` | amzn 2023 | 8621 | 0 | 2C / 85H | 100.0 | [official--3.3.1__4b518a9ab94c.cdx.json.gz](./current/official--3.3.1__4b518a9ab94c.cdx.json.gz) |
+| official | `3.3.2` | `a211fc11751b` | amzn 2023 | 8621 | 0 | 5C / 100H | 100.0 | [official--3.3.2__a211fc11751b.cdx.json.gz](./current/official--3.3.2__a211fc11751b.cdx.json.gz) |
+| official | `3.3.1` | `4b518a9ab94c` | amzn 2023 | 8621 | 0 | 5C / 101H | 100.0 | [official--3.3.1__4b518a9ab94c.cdx.json.gz](./current/official--3.3.1__4b518a9ab94c.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 

@@ -7,7 +7,7 @@ Official Apache httpd web server Alpine container images.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:54:54+00:00
+- **Last Updated:** 2026-12-17T11:53:38+00:00
 
 ## VEX Exclusions
 
@@ -17,19 +17,19 @@ Per-container VEX statements for `Apache HTTP Server` live alongside these SBOMs
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| alpine | `latest` | `2b01acd4a9fd` | debian 13.8 | 2835 | 0 | 9C / 62H | 100.0 | [alpine--latest__2b01acd4a9fd.cdx.json.gz](./current/alpine--latest__2b01acd4a9fd.cdx.json.gz) |
-| alpine | `alpine` | `53f4a610db49` | alpine 3.25.1 | 1814 | 0 | 0C / 4H | 21.7 | [alpine--alpine__53f4a610db49.cdx.json.gz](./current/alpine--alpine__53f4a610db49.cdx.json.gz) |
-| alpine | `2.4.72-alpine` | `53f4a610db49` | alpine 3.25.1 | 1814 | 0 | 0C / 4H | 21.7 | [alpine--2.4.72-alpine__53f4a610db49.cdx.json.gz](./current/alpine--2.4.72-alpine__53f4a610db49.cdx.json.gz) |
-| alpine | `2.4.71-alpine` | `a3f013713b86` | alpine 3.25.0 | 1814 | 0 | 0C / 4H | 42.1 | [alpine--2.4.71-alpine__a3f013713b86.cdx.json.gz](./current/alpine--2.4.71-alpine__a3f013713b86.cdx.json.gz) |
-| alpine | `2.4.70-alpine` | `ab148432aee4` | alpine 3.24.4 | 1797 | 0 | 0C / 20H | 100.0 | [alpine--2.4.70-alpine__ab148432aee4.cdx.json.gz](./current/alpine--2.4.70-alpine__ab148432aee4.cdx.json.gz) |
-| alpine | `2.4.69-alpine` | `dcfaa6971cd4` | alpine 3.24.4 | 1797 | 0 | 1C / 20H | 100.0 | [alpine--2.4.69-alpine__dcfaa6971cd4.cdx.json.gz](./current/alpine--2.4.69-alpine__dcfaa6971cd4.cdx.json.gz) |
-| alpine | `2.4.68-alpine` | `7ed5668e2fb3` | alpine 3.24.2 | 1800 | 1 | 17C / 70H | 100.0 | [alpine--2.4.68-alpine__7ed5668e2fb3.cdx.json.gz](./current/alpine--2.4.68-alpine__7ed5668e2fb3.cdx.json.gz) |
-| alpine | `2.4.67-alpine` | `05c68b505da5` | alpine 3.23.4 | 1826 | 1 | 32C / 123H | 100.0 | [alpine--2.4.67-alpine__05c68b505da5.cdx.json.gz](./current/alpine--2.4.67-alpine__05c68b505da5.cdx.json.gz) |
-| alpine | `2.4.66-alpine` | `f9061a65c6e8` | alpine 3.23.4 | 1826 | 1 | 32C / 130H | 100.0 | [alpine--2.4.66-alpine__f9061a65c6e8.cdx.json.gz](./current/alpine--2.4.66-alpine__f9061a65c6e8.cdx.json.gz) |
-| alpine | `2.4.65-alpine` | `e757d348507e` | alpine 3.22.2 | 1767 | 1 | 22C / 114H | 100.0 | [alpine--2.4.65-alpine__e757d348507e.cdx.json.gz](./current/alpine--2.4.65-alpine__e757d348507e.cdx.json.gz) |
+| alpine | `latest` | `2b01acd4a9fd` | debian 13.8 | 2835 | 0 | 11C / 60H | 100.0 | [alpine--latest__2b01acd4a9fd.cdx.json.gz](./current/alpine--latest__2b01acd4a9fd.cdx.json.gz) |
+| alpine | `alpine` | `53f4a610db49` | alpine 3.25.1 | 1814 | 0 | 0C / 2H | 14.4 | [alpine--alpine__53f4a610db49.cdx.json.gz](./current/alpine--alpine__53f4a610db49.cdx.json.gz) |
+| alpine | `2.4.72-alpine` | `53f4a610db49` | alpine 3.25.1 | 1814 | 0 | 0C / 2H | 14.4 | [alpine--2.4.72-alpine__53f4a610db49.cdx.json.gz](./current/alpine--2.4.72-alpine__53f4a610db49.cdx.json.gz) |
+| alpine | `2.4.71-alpine` | `a3f013713b86` | alpine 3.25.0 | 1814 | 0 | 0C / 2H | 34.8 | [alpine--2.4.71-alpine__a3f013713b86.cdx.json.gz](./current/alpine--2.4.71-alpine__a3f013713b86.cdx.json.gz) |
+| alpine | `2.4.70-alpine` | `ab148432aee4` | alpine 3.24.4 | 1797 | 0 | 0C / 22H | 100.0 | [alpine--2.4.70-alpine__ab148432aee4.cdx.json.gz](./current/alpine--2.4.70-alpine__ab148432aee4.cdx.json.gz) |
+| alpine | `2.4.69-alpine` | `dcfaa6971cd4` | alpine 3.24.4 | 1797 | 0 | 1C / 22H | 100.0 | [alpine--2.4.69-alpine__dcfaa6971cd4.cdx.json.gz](./current/alpine--2.4.69-alpine__dcfaa6971cd4.cdx.json.gz) |
+| alpine | `2.4.68-alpine` | `7ed5668e2fb3` | alpine 3.24.2 | 1800 | 1 | 17C / 71H | 100.0 | [alpine--2.4.68-alpine__7ed5668e2fb3.cdx.json.gz](./current/alpine--2.4.68-alpine__7ed5668e2fb3.cdx.json.gz) |
+| alpine | `2.4.67-alpine` | `05c68b505da5` | alpine 3.23.4 | 1826 | 1 | 31C / 124H | 100.0 | [alpine--2.4.67-alpine__05c68b505da5.cdx.json.gz](./current/alpine--2.4.67-alpine__05c68b505da5.cdx.json.gz) |
+| alpine | `2.4.66-alpine` | `f9061a65c6e8` | alpine 3.23.4 | 1826 | 1 | 31C / 131H | 100.0 | [alpine--2.4.66-alpine__f9061a65c6e8.cdx.json.gz](./current/alpine--2.4.66-alpine__f9061a65c6e8.cdx.json.gz) |
+| alpine | `2.4.65-alpine` | `e757d348507e` | alpine 3.22.2 | 1767 | 1 | 21C / 116H | 100.0 | [alpine--2.4.65-alpine__e757d348507e.cdx.json.gz](./current/alpine--2.4.65-alpine__e757d348507e.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| alpine | `2.4.64-alpine` | `09c372a73072` | alpine 3.22.1 | 1763 | 1 | 23C / 116H | 100.0 | [alpine--2.4.64-alpine__09c372a73072.cdx.json.gz](./archive/alpine--2.4.64-alpine__09c372a73072.cdx.json.gz) |
+| alpine | `2.4.64-alpine` | `09c372a73072` | alpine 3.22.1 | 1763 | 1 | 22C / 118H | 100.0 | [alpine--2.4.64-alpine__09c372a73072.cdx.json.gz](./archive/alpine--2.4.64-alpine__09c372a73072.cdx.json.gz) |

@@ -7,7 +7,7 @@ Organized self-hosted wiki and documentation platform (LinuxServer.io build).
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:54:54+00:00
+- **Last Updated:** 2026-12-17T11:53:38+00:00
 
 ## VEX Exclusions
 
@@ -17,22 +17,23 @@ Per-container VEX statements for `BookStack` live alongside these SBOMs in [`vex
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `14c983f4406c` | alpine 3.24.4 | 1941 | 0 | 2C / 3H | 78.4 | [linuxserver--latest__14c983f4406c.cdx.json.gz](./current/linuxserver--latest__14c983f4406c.cdx.json.gz) |
-| linuxserver | `26.09.20260929` | `b0808c771d92` | alpine 3.24.2 | 1999 | 3 | 30C / 58H | 100.0 | [linuxserver--26.09.20260929__b0808c771d92.cdx.json.gz](./current/linuxserver--26.09.20260929__b0808c771d92.cdx.json.gz) |
-| linuxserver | `26.09.20260924` | `b6a9aff0adec` | alpine 3.24.1 | 1997 | 3 | 30C / 58H | 100.0 | [linuxserver--26.09.20260924__b6a9aff0adec.cdx.json.gz](./current/linuxserver--26.09.20260924__b6a9aff0adec.cdx.json.gz) |
-| linuxserver | `26.09.3` | `633e57af8e0d` | alpine 3.24.4 | 1940 | 0 | 2C / 5H | 100.0 | [linuxserver--26.09.3__633e57af8e0d.cdx.json.gz](./current/linuxserver--26.09.3__633e57af8e0d.cdx.json.gz) |
-| linuxserver | `26.09.2` | `a2b1bfd476ad` | alpine 3.24.3 | 1943 | 0 | 15C / 21H | 100.0 | [linuxserver--26.09.2__a2b1bfd476ad.cdx.json.gz](./current/linuxserver--26.09.2__a2b1bfd476ad.cdx.json.gz) |
-| linuxserver | `26.09.1` | `d426a916b3e0` | alpine 3.24.2 | 1999 | 3 | 27C / 41H | 100.0 | [linuxserver--26.09.1__d426a916b3e0.cdx.json.gz](./current/linuxserver--26.09.1__d426a916b3e0.cdx.json.gz) |
-| linuxserver | `26.05.20260608` | `d099ee38b0e0` | alpine 3.23.4 | 2008 | 3 | 52C / 130H | 100.0 | [linuxserver--26.05.20260608__d099ee38b0e0.cdx.json.gz](./current/linuxserver--26.05.20260608__d099ee38b0e0.cdx.json.gz) |
-| linuxserver | `26.05.20260601` | `25f16d6b737f` | alpine 3.23.4 | 2008 | 3 | 52C / 131H | 100.0 | [linuxserver--26.05.20260601__25f16d6b737f.cdx.json.gz](./current/linuxserver--26.05.20260601__25f16d6b737f.cdx.json.gz) |
-| linuxserver | `26.05.20260528` | `2191970dbdaa` | alpine 3.23.4 | 2008 | 3 | 52C / 131H | 100.0 | [linuxserver--26.05.20260528__2191970dbdaa.cdx.json.gz](./current/linuxserver--26.05.20260528__2191970dbdaa.cdx.json.gz) |
-| linuxserver | `26.05.5` | `2937f2d75052` | alpine 3.24.1 | 1994 | 3 | 30C / 60H | 100.0 | [linuxserver--26.05.5__2937f2d75052.cdx.json.gz](./current/linuxserver--26.05.5__2937f2d75052.cdx.json.gz) |
+| linuxserver | `latest` | `8c93aa2937d4` | alpine 3.24.4 | 1941 | 0 | 1C / 2H | 31.4 | [linuxserver--latest__8c93aa2937d4.cdx.json.gz](./current/linuxserver--latest__8c93aa2937d4.cdx.json.gz) |
+| linuxserver | `26.09.20260929` | `b0808c771d92` | alpine 3.24.2 | 1999 | 3 | 31C / 80H | 100.0 | [linuxserver--26.09.20260929__b0808c771d92.cdx.json.gz](./current/linuxserver--26.09.20260929__b0808c771d92.cdx.json.gz) |
+| linuxserver | `26.09.20260924` | `b6a9aff0adec` | alpine 3.24.1 | 1997 | 3 | 31C / 81H | 100.0 | [linuxserver--26.09.20260924__b6a9aff0adec.cdx.json.gz](./current/linuxserver--26.09.20260924__b6a9aff0adec.cdx.json.gz) |
+| linuxserver | `26.09.3` | `633e57af8e0d` | alpine 3.24.4 | 1940 | 0 | 3C / 7H | 100.0 | [linuxserver--26.09.3__633e57af8e0d.cdx.json.gz](./current/linuxserver--26.09.3__633e57af8e0d.cdx.json.gz) |
+| linuxserver | `26.09.2` | `a2b1bfd476ad` | alpine 3.24.3 | 1943 | 0 | 16C / 34H | 100.0 | [linuxserver--26.09.2__a2b1bfd476ad.cdx.json.gz](./current/linuxserver--26.09.2__a2b1bfd476ad.cdx.json.gz) |
+| linuxserver | `26.09.1` | `d426a916b3e0` | alpine 3.24.2 | 1999 | 3 | 28C / 61H | 100.0 | [linuxserver--26.09.1__d426a916b3e0.cdx.json.gz](./current/linuxserver--26.09.1__d426a916b3e0.cdx.json.gz) |
+| linuxserver | `26.05.20260608` | `d099ee38b0e0` | alpine 3.23.4 | 2008 | 3 | 53C / 169H | 100.0 | [linuxserver--26.05.20260608__d099ee38b0e0.cdx.json.gz](./current/linuxserver--26.05.20260608__d099ee38b0e0.cdx.json.gz) |
+| linuxserver | `26.05.20260601` | `25f16d6b737f` | alpine 3.23.4 | 2008 | 3 | 53C / 170H | 100.0 | [linuxserver--26.05.20260601__25f16d6b737f.cdx.json.gz](./current/linuxserver--26.05.20260601__25f16d6b737f.cdx.json.gz) |
+| linuxserver | `26.05.20260528` | `2191970dbdaa` | alpine 3.23.4 | 2008 | 3 | 53C / 170H | 100.0 | [linuxserver--26.05.20260528__2191970dbdaa.cdx.json.gz](./current/linuxserver--26.05.20260528__2191970dbdaa.cdx.json.gz) |
+| linuxserver | `26.05.5` | `2937f2d75052` | alpine 3.24.1 | 1994 | 3 | 31C / 83H | 100.0 | [linuxserver--26.05.5__2937f2d75052.cdx.json.gz](./current/linuxserver--26.05.5__2937f2d75052.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | linuxserver | `26.09.3` | `42ac1628b0a4` | alpine 3.24.4 | 1943 | 0 | 2C / 10H | 100.0 | [linuxserver--26.09.3__42ac1628b0a4.cdx.json.gz](./archive/linuxserver--26.09.3__42ac1628b0a4.cdx.json.gz) |
-| linuxserver | `26.05.4` | `8d58dbce0249` | alpine 3.24.1 | 1994 | 3 | 35C / 72H | 100.0 | [linuxserver--26.05.4__8d58dbce0249.cdx.json.gz](./archive/linuxserver--26.05.4__8d58dbce0249.cdx.json.gz) |
-| linuxserver | `latest` | `633e57af8e0d` | alpine 3.24.4 | 1940 | 0 | 2C / 5H | 100.0 | [linuxserver--latest__633e57af8e0d.cdx.json.gz](./archive/linuxserver--latest__633e57af8e0d.cdx.json.gz) |
+| linuxserver | `26.05.4` | `8d58dbce0249` | alpine 3.24.1 | 1994 | 3 | 36C / 96H | 100.0 | [linuxserver--26.05.4__8d58dbce0249.cdx.json.gz](./archive/linuxserver--26.05.4__8d58dbce0249.cdx.json.gz) |
 | linuxserver | `latest` | `42ac1628b0a4` | alpine 3.24.4 | 1943 | 0 | 2C / 10H | 100.0 | [linuxserver--latest__42ac1628b0a4.cdx.json.gz](./archive/linuxserver--latest__42ac1628b0a4.cdx.json.gz) |
+| linuxserver | `latest` | `14c983f4406c` | alpine 3.24.4 | 1941 | 0 | 2C / 5H | 91.2 | [linuxserver--latest__14c983f4406c.cdx.json.gz](./archive/linuxserver--latest__14c983f4406c.cdx.json.gz) |
+| linuxserver | `latest` | `633e57af8e0d` | alpine 3.24.4 | 1940 | 0 | 3C / 7H | 100.0 | [linuxserver--latest__633e57af8e0d.cdx.json.gz](./archive/linuxserver--latest__633e57af8e0d.cdx.json.gz) |

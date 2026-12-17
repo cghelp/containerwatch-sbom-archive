@@ -3,12 +3,12 @@
   "public_repo_url": "https://github.com/cghelp/containerwatch-sbom-archive",
   "totals": {
     "apps_count": 102,
-    "apps_with_sboms": 61,
-    "current_sboms": 580,
-    "archived_sboms": 216,
+    "apps_with_sboms": 80,
+    "current_sboms": 755,
+    "archived_sboms": 231,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 215,
+    "new_files_written": 190,
     "files_moved_to_archive": 0,
     "current_limit": 10
   },
@@ -33,8 +33,8 @@
       "slug": "alertmanager",
       "name": "Prometheus Alertmanager",
       "category": "Monitoring & Observability",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -73,8 +73,8 @@
       "slug": "beszel",
       "name": "Beszel",
       "category": "Monitoring & Observability",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -145,8 +145,8 @@
       "slug": "crowdsec",
       "name": "CrowdSec",
       "category": "Security & Identity",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -321,8 +321,8 @@
       "slug": "jaeger",
       "name": "Jaeger",
       "category": "Monitoring & Observability",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -345,7 +345,7 @@
       "slug": "jenkins",
       "name": "Jenkins",
       "category": "Developer Tools",
-      "current_count": 0,
+      "current_count": 5,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -353,16 +353,16 @@
       "slug": "kafka",
       "name": "Apache Kafka",
       "category": "Messaging & Streaming",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "keycloak",
       "name": "Keycloak",
       "category": "Security & Identity",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -377,7 +377,7 @@
       "slug": "loki",
       "name": "Grafana Loki",
       "category": "Monitoring & Observability",
-      "current_count": 0,
+      "current_count": 4,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -401,8 +401,8 @@
       "slug": "meilisearch",
       "name": "Meilisearch",
       "category": "Search & Analytics",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -425,8 +425,8 @@
       "slug": "mosquitto",
       "name": "Eclipse Mosquitto",
       "category": "Messaging & Streaming",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -449,8 +449,8 @@
       "slug": "nats",
       "name": "NATS",
       "category": "Messaging & Streaming",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -505,8 +505,8 @@
       "slug": "node-exporter",
       "name": "Prometheus Node Exporter",
       "category": "Monitoring & Observability",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -537,7 +537,7 @@
       "slug": "opensearch",
       "name": "OpenSearch",
       "category": "Search & Analytics",
-      "current_count": 0,
+      "current_count": 8,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -665,8 +665,8 @@
       "slug": "registry",
       "name": "Docker Registry (Distribution)",
       "category": "Container Management",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -689,7 +689,7 @@
       "slug": "sonarqube",
       "name": "SonarQube",
       "category": "Developer Tools",
-      "current_count": 0,
+      "current_count": 8,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -737,8 +737,8 @@
       "slug": "trivy",
       "name": "Aqua Trivy",
       "category": "Security & Identity",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -769,8 +769,8 @@
       "slug": "vault",
       "name": "HashiCorp Vault",
       "category": "Security & Identity",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -785,8 +785,8 @@
       "slug": "victoria-metrics",
       "name": "VictoriaMetrics",
       "category": "Monitoring & Observability",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -825,8 +825,8 @@
       "slug": "zitadel",
       "name": "ZITADEL",
       "category": "Security & Identity",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     }
   ]

@@ -7,7 +7,7 @@ Secrets management, encryption-as-a-service, and privileged access server.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T02:44:58+00:00
+- **Last Updated:** 2026-12-17T03:13:38+00:00
 
 ## VEX Exclusions
 
@@ -15,8 +15,21 @@ Per-container VEX statements for `HashiCorp Vault` live alongside these SBOMs in
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `18c03dcc5589` | alpine 3.24.4 | 1201 | 0 | 0C / 17H | 100.0 | [official--latest__18c03dcc5589.cdx.json.gz](./current/official--latest__18c03dcc5589.cdx.json.gz) |
+| official | `2.2.2` | `18c03dcc5589` | alpine 3.24.4 | 1201 | 0 | 0C / 17H | 100.0 | [official--2.2.2__18c03dcc5589.cdx.json.gz](./current/official--2.2.2__18c03dcc5589.cdx.json.gz) |
+| official | `2.2.1` | `2194d86d9ddb` | alpine 3.24.3 | 1201 | 1 | 1C / 20H | 100.0 | [official--2.2.1__2194d86d9ddb.cdx.json.gz](./current/official--2.2.1__2194d86d9ddb.cdx.json.gz) |
+| official | `2.2.0` | `3c1fcfca911b` | alpine 3.24.2 | 1200 | 1 | 1C / 25H | 100.0 | [official--2.2.0__3c1fcfca911b.cdx.json.gz](./current/official--2.2.0__3c1fcfca911b.cdx.json.gz) |
+| official | `2.1.2` | `1a8425c8957e` | alpine 3.24.2 | 1192 | 1 | 3C / 34H | 100.0 | [official--2.1.2__1a8425c8957e.cdx.json.gz](./current/official--2.1.2__1a8425c8957e.cdx.json.gz) |
+| official | `2.1.1` | `8af37ae9d45e` | alpine 3.24.1 | 1197 | 1 | 4C / 38H | 100.0 | [official--2.1.1__8af37ae9d45e.cdx.json.gz](./current/official--2.1.1__8af37ae9d45e.cdx.json.gz) |
+| official | `2.1.0` | `783103ba38c5` | alpine 3.24.1 | 1198 | 1 | 4C / 43H | 100.0 | [official--2.1.0__783103ba38c5.cdx.json.gz](./current/official--2.1.0__783103ba38c5.cdx.json.gz) |
+| official | `2.0.4` | `c18c9a276717` | alpine 3.24.1 | 1197 | 1 | 4C / 54H | 100.0 | [official--2.0.4__c18c9a276717.cdx.json.gz](./current/official--2.0.4__c18c9a276717.cdx.json.gz) |
+| official | `2.0.3` | `db6a5f787492` | alpine 3.24.1 | 1198 | 1 | 4C / 58H | 100.0 | [official--2.0.3__db6a5f787492.cdx.json.gz](./current/official--2.0.3__db6a5f787492.cdx.json.gz) |
+| official | `2.0.2` | `caaaf40018a6` | alpine 3.23.4 | 1197 | 1 | 4C / 62H | 100.0 | [official--2.0.2__caaaf40018a6.cdx.json.gz](./current/official--2.0.2__caaaf40018a6.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `2.0.1` | `211f9c1f5141` | alpine 3.23.4 | 1208 | 1 | 11C / 66H | 100.0 | [official--2.0.1__211f9c1f5141.cdx.json.gz](./archive/official--2.0.1__211f9c1f5141.cdx.json.gz) |

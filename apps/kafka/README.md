@@ -7,7 +7,7 @@ Distributed event streaming platform using KRaft consensus.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T02:44:58+00:00
+- **Last Updated:** 2026-12-17T03:13:38+00:00
 
 ## VEX Exclusions
 
@@ -15,8 +15,21 @@ Per-container VEX statements for `Apache Kafka` live alongside these SBOMs in [`
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `ccd1314e47ec` | alpine 3.23.4 | 1624 | 1 | 2C / 43H | 100.0 | [official--latest__ccd1314e47ec.cdx.json.gz](./current/official--latest__ccd1314e47ec.cdx.json.gz) |
+| official | `4.4.0` | `76af3d0116ab` | alpine 3.24.2 | 1522 | 1 | 1C / 20H | 100.0 | [official--4.4.0__76af3d0116ab.cdx.json.gz](./current/official--4.4.0__76af3d0116ab.cdx.json.gz) |
+| official | `4.3.2` | `8f325fc00143` | alpine 3.24.2 | 1590 | 1 | 1C / 18H | 100.0 | [official--4.3.2__8f325fc00143.cdx.json.gz](./current/official--4.3.2__8f325fc00143.cdx.json.gz) |
+| official | `4.3.1` | `ccd1314e47ec` | alpine 3.23.4 | 1624 | 1 | 2C / 43H | 100.0 | [official--4.3.1__ccd1314e47ec.cdx.json.gz](./current/official--4.3.1__ccd1314e47ec.cdx.json.gz) |
+| official | `4.3.0` | `d3a82bcfa7fe` | alpine 3.23.4 | 1624 | 1 | 2C / 47H | 100.0 | [official--4.3.0__d3a82bcfa7fe.cdx.json.gz](./current/official--4.3.0__d3a82bcfa7fe.cdx.json.gz) |
+| official | `4.2.2` | `daa39dc85acd` | alpine 3.24.2 | 1592 | 1 | 1C / 29H | 100.0 | [official--4.2.2__daa39dc85acd.cdx.json.gz](./current/official--4.2.2__daa39dc85acd.cdx.json.gz) |
+| official | `4.2.1` | `2d2f77837385` | alpine 3.23.4 | 1624 | 1 | 2C / 47H | 100.0 | [official--4.2.1__2d2f77837385.cdx.json.gz](./current/official--4.2.1__2d2f77837385.cdx.json.gz) |
+| official | `4.2.0` | `b5556544da1d` | alpine 3.23.3 | 1628 | 1 | 2C / 53H | 100.0 | [official--4.2.0__b5556544da1d.cdx.json.gz](./current/official--4.2.0__b5556544da1d.cdx.json.gz) |
+| official | `4.1.2` | `d50ab7b5df61` | alpine 3.23.3 | 1628 | 1 | 2C / 52H | 100.0 | [official--4.1.2__d50ab7b5df61.cdx.json.gz](./current/official--4.1.2__d50ab7b5df61.cdx.json.gz) |
+| official | `4.1.1` | `7240ff4534bd` | alpine 3.22.2 | 1617 | 1 | 3C / 62H | 100.0 | [official--4.1.1__7240ff4534bd.cdx.json.gz](./current/official--4.1.1__7240ff4534bd.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `4.1.0` | `bce21a1a5670` | alpine 3.22.1 | 1613 | 1 | 3C / 62H | 100.0 | [official--4.1.0__bce21a1a5670.cdx.json.gz](./archive/official--4.1.0__bce21a1a5670.cdx.json.gz) |

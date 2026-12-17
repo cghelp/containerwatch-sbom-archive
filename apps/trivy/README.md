@@ -7,7 +7,7 @@ Open-source vulnerability, misconfiguration, and SBOM security scanner.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T02:44:58+00:00
+- **Last Updated:** 2026-12-17T03:13:38+00:00
 
 ## VEX Exclusions
 
@@ -15,8 +15,21 @@ Per-container VEX statements for `Aqua Trivy` live alongside these SBOMs in [`ve
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `2549d88efbca` | alpine 3.24.4 | 683 | 0 | 0C / 5H | 45.3 | [official--latest__2549d88efbca.cdx.json.gz](./current/official--latest__2549d88efbca.cdx.json.gz) |
+| official | `0.77.0` | `2549d88efbca` | alpine 3.24.4 | 683 | 0 | 0C / 5H | 45.3 | [official--0.77.0__2549d88efbca.cdx.json.gz](./current/official--0.77.0__2549d88efbca.cdx.json.gz) |
+| official | `0.76.2` | `6fa071ef8daa` | alpine 3.24.3 | 685 | 0 | 1C / 13H | 100.0 | [official--0.76.2__6fa071ef8daa.cdx.json.gz](./current/official--0.76.2__6fa071ef8daa.cdx.json.gz) |
+| official | `0.76.1` | `2e6c00d711ab` | alpine 3.24.2 | 680 | 1 | 6C / 34H | 100.0 | [official--0.76.1__2e6c00d711ab.cdx.json.gz](./current/official--0.76.1__2e6c00d711ab.cdx.json.gz) |
+| official | `0.76.0` | `166061a4a15c` | alpine 3.24.2 | 683 | 1 | 6C / 35H | 100.0 | [official--0.76.0__166061a4a15c.cdx.json.gz](./current/official--0.76.0__166061a4a15c.cdx.json.gz) |
+| official | `0.75.0` | `9db099105405` | alpine 3.24.2 | 685 | 1 | 8C / 45H | 100.0 | [official--0.75.0__9db099105405.cdx.json.gz](./current/official--0.75.0__9db099105405.cdx.json.gz) |
+| official | `0.74.0` | `ee940acbf1f5` | alpine 3.24.1 | 681 | 1 | 9C / 54H | 100.0 | [official--0.74.0__ee940acbf1f5.cdx.json.gz](./current/official--0.74.0__ee940acbf1f5.cdx.json.gz) |
+| official | `0.73.0` | `4bbf3824d974` | alpine 3.24.1 | 681 | 1 | 9C / 62H | 100.0 | [official--0.73.0__4bbf3824d974.cdx.json.gz](./current/official--0.73.0__4bbf3824d974.cdx.json.gz) |
+| official | `0.72.0` | `c6e969c5662a` | alpine 3.24.1 | 703 | 1 | 12C / 75H | 100.0 | [official--0.72.0__c6e969c5662a.cdx.json.gz](./current/official--0.72.0__c6e969c5662a.cdx.json.gz) |
+| official | `0.71.2` | `db2ae74f8771` | alpine 3.24.1 | 702 | 1 | 12C / 78H | 100.0 | [official--0.71.2__db2ae74f8771.cdx.json.gz](./current/official--0.71.2__db2ae74f8771.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `0.71.1` | `b5d1b07e61c3` | alpine 3.23.4 | 728 | 1 | 12C / 82H | 100.0 | [official--0.71.1__b5d1b07e61c3.cdx.json.gz](./archive/official--0.71.1__b5d1b07e61c3.cdx.json.gz) |

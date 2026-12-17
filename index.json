@@ -3,13 +3,13 @@
   "public_repo_url": "https://github.com/cghelp/containerwatch-sbom-archive",
   "totals": {
     "apps_count": 102,
-    "apps_with_sboms": 40,
-    "current_sboms": 382,
-    "archived_sboms": 199,
+    "apps_with_sboms": 61,
+    "current_sboms": 580,
+    "archived_sboms": 216,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 0,
-    "files_moved_to_archive": 2,
+    "new_files_written": 215,
+    "files_moved_to_archive": 0,
     "current_limit": 10
   },
   "apps": [
@@ -41,8 +41,8 @@
       "slug": "alpine",
       "name": "Alpine Linux",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -89,8 +89,8 @@
       "slug": "busybox",
       "name": "BusyBox",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -105,8 +105,8 @@
       "slug": "clickhouse",
       "name": "ClickHouse",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -137,8 +137,8 @@
       "slug": "couchdb",
       "name": "Apache CouchDB",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -153,8 +153,8 @@
       "slug": "debian",
       "name": "Debian Slim",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -177,7 +177,7 @@
       "slug": "eclipse-temurin",
       "name": "Eclipse Temurin (Java)",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
+      "current_count": 4,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -249,8 +249,8 @@
       "slug": "golang",
       "name": "Go (Golang)",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -313,8 +313,8 @@
       "slug": "influxdb",
       "name": "InfluxDB",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -409,16 +409,16 @@
       "slug": "memcached",
       "name": "Memcached",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "mongo",
       "name": "MongoDB",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -433,8 +433,8 @@
       "slug": "mysql",
       "name": "MySQL",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -465,8 +465,8 @@
       "slug": "neo4j",
       "name": "Neo4j",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -497,8 +497,8 @@
       "slug": "node",
       "name": "Node.js",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -569,7 +569,7 @@
       "slug": "php",
       "name": "PHP",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
+      "current_count": 7,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -625,24 +625,24 @@
       "slug": "python",
       "name": "Python",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "qdrant",
       "name": "Qdrant",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "rabbitmq",
       "name": "RabbitMQ",
       "category": "Messaging & Streaming",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -673,8 +673,8 @@
       "slug": "rust",
       "name": "Rust",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -721,7 +721,7 @@
       "slug": "timescaledb",
       "name": "TimescaleDB",
       "category": "Databases",
-      "current_count": 0,
+      "current_count": 7,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -745,7 +745,7 @@
       "slug": "ubuntu",
       "name": "Ubuntu",
       "category": "Base Images & Runtimes",
-      "current_count": 0,
+      "current_count": 10,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -761,8 +761,8 @@
       "slug": "valkey",
       "name": "Valkey",
       "category": "Databases",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {

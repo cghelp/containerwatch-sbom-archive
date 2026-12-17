@@ -7,7 +7,7 @@ Official Rust compiler and Cargo Debian Slim builder images.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-15T04:45:14+00:00
+- **Last Updated:** 2026-12-17T02:44:58+00:00
 
 ## VEX Exclusions
 
@@ -15,8 +15,21 @@ Per-container VEX statements for `Rust` live alongside these SBOMs in [`vex.open
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| slim | `latest` | `0571742fdbe2` | debian 13.8 | 21376 | 1 | 15C / 65H | 100.0 | [slim--latest__0571742fdbe2.cdx.json.gz](./current/slim--latest__0571742fdbe2.cdx.json.gz) |
+| slim | `1.100.1-slim` | `6a8589f74775` | debian 13.8 | 5236 | 0 | 0C / 11H | 100.0 | [slim--1.100.1-slim__6a8589f74775.cdx.json.gz](./current/slim--1.100.1-slim__6a8589f74775.cdx.json.gz) |
+| slim | `1.100.0-slim` | `6014030547c3` | debian 13.8 | 5236 | 0 | 0C / 11H | 100.0 | [slim--1.100.0-slim__6014030547c3.cdx.json.gz](./current/slim--1.100.0-slim__6014030547c3.cdx.json.gz) |
+| slim | `1.99.1-slim` | `e97df055c54a` | debian 13.7 | 5236 | 0 | 0C / 11H | 100.0 | [slim--1.99.1-slim__e97df055c54a.cdx.json.gz](./current/slim--1.99.1-slim__e97df055c54a.cdx.json.gz) |
+| slim | `1.99.0-slim` | `458b145eb240` | debian 13.7 | 5238 | 0 | 0C / 12H | 100.0 | [slim--1.99.0-slim__458b145eb240.cdx.json.gz](./current/slim--1.99.0-slim__458b145eb240.cdx.json.gz) |
+| slim | `1.98.1-slim` | `fce83543909c` | debian 13.7 | 5238 | 0 | 0C / 16H | 100.0 | [slim--1.98.1-slim__fce83543909c.cdx.json.gz](./current/slim--1.98.1-slim__fce83543909c.cdx.json.gz) |
+| slim | `1.98.0-slim` | `90fd7674d9f6` | debian 13.6 | 5228 | 0 | 2C / 24H | 100.0 | [slim--1.98.0-slim__90fd7674d9f6.cdx.json.gz](./current/slim--1.98.0-slim__90fd7674d9f6.cdx.json.gz) |
+| slim | `1.97.1-slim` | `fc0648ac2962` | debian 13.6 | 5230 | 0 | 2C / 28H | 100.0 | [slim--1.97.1-slim__fc0648ac2962.cdx.json.gz](./current/slim--1.97.1-slim__fc0648ac2962.cdx.json.gz) |
+| slim | `1.97.0-slim` | `1ac626cf2baa` | debian 13.6 | 5230 | 0 | 2C / 28H | 100.0 | [slim--1.97.0-slim__1ac626cf2baa.cdx.json.gz](./current/slim--1.97.0-slim__1ac626cf2baa.cdx.json.gz) |
+| slim | `1.96.1-slim` | `d8f0d5c09580` | debian 13.5 | 5230 | 0 | 2C / 28H | 100.0 | [slim--1.96.1-slim__d8f0d5c09580.cdx.json.gz](./current/slim--1.96.1-slim__d8f0d5c09580.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| slim | `slim` | `6a8589f74775` | debian 13.8 | 5236 | 0 | 0C / 11H | 100.0 | [slim--slim__6a8589f74775.cdx.json.gz](./archive/slim--slim__6a8589f74775.cdx.json.gz) |

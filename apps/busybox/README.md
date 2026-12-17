@@ -7,7 +7,7 @@ Tiny multi-call binary UNIX utility container base image.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-15T04:45:14+00:00
+- **Last Updated:** 2026-12-17T02:44:58+00:00
 
 ## VEX Exclusions
 
@@ -15,8 +15,21 @@ Per-container VEX statements for `BusyBox` live alongside these SBOMs in [`vex.o
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| musl | `latest` | `60b3536cdae2` | busybox 1.38.0 | 2 | 0 | 0C / 0H | 3.6 | [musl--latest__60b3536cdae2.cdx.json.gz](./current/musl--latest__60b3536cdae2.cdx.json.gz) |
+| musl | `1.38.0-musl` | `8e1583798af9` | busybox 1.38.0 | 2 | 0 | 0C / 0H | 3.6 | [musl--1.38.0-musl__8e1583798af9.cdx.json.gz](./current/musl--1.38.0-musl__8e1583798af9.cdx.json.gz) |
+| musl | `1.37.0-musl` | `47e8a8e752c6` | busybox 1.37.0 | 2 | 0 | 0C / 0H | 1.7 | [musl--1.37.0-musl__47e8a8e752c6.cdx.json.gz](./current/musl--1.37.0-musl__47e8a8e752c6.cdx.json.gz) |
+| musl | `1.36.1-musl` | `cbf412bcf137` | busybox 1.36.1 | 2 | 0 | 1C / 0H | 21.0 | [musl--1.36.1-musl__cbf412bcf137.cdx.json.gz](./current/musl--1.36.1-musl__cbf412bcf137.cdx.json.gz) |
+| musl | `1.36.0-musl` | `77357250c9fb` | busybox 1.36.0 | 2 | 0 | 1C / 0H | 16.2 | [musl--1.36.0-musl__77357250c9fb.cdx.json.gz](./current/musl--1.36.0-musl__77357250c9fb.cdx.json.gz) |
+| musl | `1.35.0-musl` | `e0b2a0f0bbb2` | busybox 1.35.0 | 2 | 0 | 1C / 2H | 26.3 | [musl--1.35.0-musl__e0b2a0f0bbb2.cdx.json.gz](./current/musl--1.35.0-musl__e0b2a0f0bbb2.cdx.json.gz) |
+| musl | `1.34.1-musl` | `7117686bc45b` | busybox 1.34.1 | 2 | 0 | 1C / 1H | 21.3 | [musl--1.34.1-musl__7117686bc45b.cdx.json.gz](./current/musl--1.34.1-musl__7117686bc45b.cdx.json.gz) |
+| musl | `1.34.0-musl` | `592dc8a66f35` | busybox 1.34.0 | 2 | 0 | 1C / 1H | 21.3 | [musl--1.34.0-musl__592dc8a66f35.cdx.json.gz](./current/musl--1.34.0-musl__592dc8a66f35.cdx.json.gz) |
+| musl | `1.33.1-musl` | `9aaf9d876d65` | busybox 1.33.1 | 2 | 0 | 2C / 10H | 85.6 | [musl--1.33.1-musl__9aaf9d876d65.cdx.json.gz](./current/musl--1.33.1-musl__9aaf9d876d65.cdx.json.gz) |
+| musl | `1.33.0-musl` | `2f08575be53d` | busybox 1.33.0 | 2 | 0 | 2C / 9H | 79.4 | [musl--1.33.0-musl__2f08575be53d.cdx.json.gz](./current/musl--1.33.0-musl__2f08575be53d.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| musl | `musl` | `8e1583798af9` | busybox 1.38.0 | 2 | 0 | 0C / 0H | 3.6 | [musl--musl__8e1583798af9.cdx.json.gz](./archive/musl--musl__8e1583798af9.cdx.json.gz) |

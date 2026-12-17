@@ -7,7 +7,7 @@ Popular document-oriented NoSQL database server.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-15T04:45:14+00:00
+- **Last Updated:** 2026-12-17T02:44:58+00:00
 
 ## VEX Exclusions
 
@@ -15,8 +15,21 @@ Per-container VEX statements for `MongoDB` live alongside these SBOMs in [`vex.o
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `d1abe5d5fdd8` | ubuntu 26.04 | 6504 | 0 | 3C / 43H | 100.0 | [official--latest__d1abe5d5fdd8.cdx.json.gz](./current/official--latest__d1abe5d5fdd8.cdx.json.gz) |
+| official | `8` | `9c9c76530927` | ubuntu 24.04 | 3404 | 0 | 3C / 40H | 100.0 | [official--8__9c9c76530927.cdx.json.gz](./current/official--8__9c9c76530927.cdx.json.gz) |
+| official | `9.0.9` | `d1abe5d5fdd8` | ubuntu 26.04 | 6504 | 0 | 3C / 43H | 100.0 | [official--9.0.9__d1abe5d5fdd8.cdx.json.gz](./current/official--9.0.9__d1abe5d5fdd8.cdx.json.gz) |
+| official | `9.0.8` | `0c0ec178e3a3` | ubuntu 26.04 | 6504 | 0 | 3C / 48H | 100.0 | [official--9.0.8__0c0ec178e3a3.cdx.json.gz](./current/official--9.0.8__0c0ec178e3a3.cdx.json.gz) |
+| official | `9.0.4` | `ce91889f87a3` | ubuntu 26.04 | 6511 | 0 | 3C / 50H | 100.0 | [official--9.0.4__ce91889f87a3.cdx.json.gz](./current/official--9.0.4__ce91889f87a3.cdx.json.gz) |
+| official | `9.0.2` | `17148334f6b0` | ubuntu 24.04 | 3420 | 1 | 6C / 53H | 100.0 | [official--9.0.2__17148334f6b0.cdx.json.gz](./current/official--9.0.2__17148334f6b0.cdx.json.gz) |
+| official | `8.3.18` | `9c9c76530927` | ubuntu 24.04 | 3404 | 0 | 3C / 40H | 100.0 | [official--8.3.18__9c9c76530927.cdx.json.gz](./current/official--8.3.18__9c9c76530927.cdx.json.gz) |
+| official | `8.3.17` | `528a7717e782` | ubuntu 24.04 | 3404 | 0 | 3C / 46H | 100.0 | [official--8.3.17__528a7717e782.cdx.json.gz](./current/official--8.3.17__528a7717e782.cdx.json.gz) |
+| official | `8.3.13` | `03c33634f526` | ubuntu 24.04 | 3411 | 0 | 3C / 47H | 100.0 | [official--8.3.13__03c33634f526.cdx.json.gz](./current/official--8.3.13__03c33634f526.cdx.json.gz) |
+| official | `8.3.11` | `ebbd6224fb43` | ubuntu 24.04 | 3420 | 1 | 6C / 53H | 100.0 | [official--8.3.11__ebbd6224fb43.cdx.json.gz](./current/official--8.3.11__ebbd6224fb43.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `8.3.9` | `454138dc673c` | ubuntu 24.04 | 3428 | 1 | 7C / 63H | 100.0 | [official--8.3.9__454138dc673c.cdx.json.gz](./archive/official--8.3.9__454138dc673c.cdx.json.gz) |

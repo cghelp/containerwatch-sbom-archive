@@ -7,7 +7,7 @@ Open-source DevSecOps platform with Git repositories, CI/CD, and container regis
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T11:53:38+00:00
+- **Last Updated:** 2026-12-17T13:56:26+00:00
 
 ## VEX Exclusions
 
@@ -19,7 +19,17 @@ Per-container VEX statements for `GitLab CE` live alongside these SBOMs in [`vex
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `latest` | `daf143372954` | ubuntu 24.04 | 106454 | 0 | 9C / 82H | 100.0 | [official--latest__daf143372954.cdx.json.gz](./current/official--latest__daf143372954.cdx.json.gz) |
 | official | `19.6.4-ce.0` | `daf143372954` | ubuntu 24.04 | 106454 | 0 | 9C / 82H | 100.0 | [official--19.6.4-ce.0__daf143372954.cdx.json.gz](./current/official--19.6.4-ce.0__daf143372954.cdx.json.gz) |
+| official | `19.6.3-ce.0` | `2a5d18e243ee` | ubuntu 24.04 | 106452 | 0 | 9C / 84H | 100.0 | [official--19.6.3-ce.0__2a5d18e243ee.cdx.json.gz](./current/official--19.6.3-ce.0__2a5d18e243ee.cdx.json.gz) |
+| official | `19.6.2-ce.0` | `5629a7287ea1` | ubuntu 24.04 | 106437 | 0 | 9C / 95H | 100.0 | [official--19.6.2-ce.0__5629a7287ea1.cdx.json.gz](./current/official--19.6.2-ce.0__5629a7287ea1.cdx.json.gz) |
+| official | `19.6.1-ce.0` | `961f98f0ba6d` | ubuntu 24.04 | 106437 | 0 | 9C / 95H | 100.0 | [official--19.6.1-ce.0__961f98f0ba6d.cdx.json.gz](./current/official--19.6.1-ce.0__961f98f0ba6d.cdx.json.gz) |
+| official | `19.6.0-ce.0` | `24fcc180d65d` | ubuntu 24.04 | 106433 | 0 | 9C / 95H | 100.0 | [official--19.6.0-ce.0__24fcc180d65d.cdx.json.gz](./current/official--19.6.0-ce.0__24fcc180d65d.cdx.json.gz) |
+| official | `19.5.11-ce.0` | `e40b2811e78d` | ubuntu 24.04 | 109780 | 0 | 11C / 92H | 100.0 | [official--19.5.11-ce.0__e40b2811e78d.cdx.json.gz](./current/official--19.5.11-ce.0__e40b2811e78d.cdx.json.gz) |
+| official | `19.5.10-ce.0` | `2fb1f9a5d969` | ubuntu 24.04 | 109708 | 0 | 11C / 94H | 100.0 | [official--19.5.10-ce.0__2fb1f9a5d969.cdx.json.gz](./current/official--19.5.10-ce.0__2fb1f9a5d969.cdx.json.gz) |
+| official | `19.5.9-ce.0` | `401d34250d13` | ubuntu 24.04 | 109695 | 0 | 11C / 105H | 100.0 | [official--19.5.9-ce.0__401d34250d13.cdx.json.gz](./current/official--19.5.9-ce.0__401d34250d13.cdx.json.gz) |
+| official | `19.5.8-ce.0` | `037fc3c70a4d` | ubuntu 24.04 | 109693 | 0 | 11C / 105H | 100.0 | [official--19.5.8-ce.0__037fc3c70a4d.cdx.json.gz](./current/official--19.5.8-ce.0__037fc3c70a4d.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `19.5.6-ce.0` | `9a90d28ca58d` | ubuntu 24.04 | 109692 | 0 | 11C / 105H | 100.0 | [official--19.5.6-ce.0__9a90d28ca58d.cdx.json.gz](./archive/official--19.5.6-ce.0__9a90d28ca58d.cdx.json.gz) |

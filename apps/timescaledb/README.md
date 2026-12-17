@@ -7,7 +7,7 @@ Time-series SQL database extension packaged on PostgreSQL.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T11:53:38+00:00
+- **Last Updated:** 2026-12-17T13:56:26+00:00
 
 ## VEX Exclusions
 
@@ -25,9 +25,11 @@ Per-container VEX statements for `TimescaleDB` live alongside these SBOMs in [`v
 | pg16 | `2.31.0-pg16` | `7213df2b45cc` | alpine 3.23.6 | 2356 | 1 | 13C / 132H | 100.0 | [pg16--2.31.0-pg16__7213df2b45cc.cdx.json.gz](./current/pg16--2.31.0-pg16__7213df2b45cc.cdx.json.gz) |
 | pg16 | `2.30.3-pg16` | `5466c5012869` | alpine 3.24.4 | 2292 | 0 | 3C / 59H | 100.0 | [pg16--2.30.3-pg16__5466c5012869.cdx.json.gz](./current/pg16--2.30.3-pg16__5466c5012869.cdx.json.gz) |
 | pg16 | `2.30.2-pg16` | `8fc0911ce6c8` | alpine 3.23.6 | 2356 | 1 | 13C / 140H | 100.0 | [pg16--2.30.2-pg16__8fc0911ce6c8.cdx.json.gz](./current/pg16--2.30.2-pg16__8fc0911ce6c8.cdx.json.gz) |
+| pg16 | `2.30.1-pg16` | `44e04f223dbc` | alpine 3.23.5 | 2356 | 1 | 15C / 129H | 100.0 | [pg16--2.30.1-pg16__44e04f223dbc.cdx.json.gz](./current/pg16--2.30.1-pg16__44e04f223dbc.cdx.json.gz) |
 | pg16 | `2.30.0-pg16` | `0cd7d07a74ae` | alpine 3.23.5 | 2356 | 1 | 13C / 140H | 100.0 | [pg16--2.30.0-pg16__0cd7d07a74ae.cdx.json.gz](./current/pg16--2.30.0-pg16__0cd7d07a74ae.cdx.json.gz) |
-| pg16 | `latest-pg16` | `03fafdc4f61c` | alpine 3.24.4 | 2319 | 0 | 3C / 43H | 100.0 | [pg16--latest-pg16__03fafdc4f61c.cdx.json.gz](./current/pg16--latest-pg16__03fafdc4f61c.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| pg16 | `latest-pg16` | `03fafdc4f61c` | alpine 3.24.4 | 2319 | 0 | 3C / 43H | 100.0 | [pg16--latest-pg16__03fafdc4f61c.cdx.json.gz](./archive/pg16--latest-pg16__03fafdc4f61c.cdx.json.gz) |

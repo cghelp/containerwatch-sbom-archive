@@ -3,13 +3,13 @@
   "public_repo_url": "https://github.com/cghelp/containerwatch-sbom-archive",
   "totals": {
     "apps_count": 102,
-    "apps_with_sboms": 101,
-    "current_sboms": 945,
-    "archived_sboms": 278,
+    "apps_with_sboms": 102,
+    "current_sboms": 965,
+    "archived_sboms": 288,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 37,
-    "files_moved_to_archive": 37,
+    "new_files_written": 30,
+    "files_moved_to_archive": 8,
     "current_limit": 10
   },
   "apps": [
@@ -241,8 +241,8 @@
       "slug": "gitlab-ce",
       "name": "GitLab CE",
       "category": "Developer Tools",
-      "current_count": 2,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -298,15 +298,15 @@
       "name": "Immich",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 2,
       "vex_statement_count": 0
     },
     {
       "slug": "infisical",
       "name": "Infisical",
       "category": "Security & Identity",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -522,14 +522,14 @@
       "name": "Ollama",
       "category": "AI & LLMs",
       "current_count": 10,
-      "archived_count": 6,
+      "archived_count": 8,
       "vex_statement_count": 0
     },
     {
       "slug": "open-webui",
       "name": "Open WebUI",
       "category": "AI & LLMs",
-      "current_count": 8,
+      "current_count": 9,
       "archived_count": 2,
       "vex_statement_count": 0
     },
@@ -537,8 +537,8 @@
       "slug": "opensearch",
       "name": "OpenSearch",
       "category": "Search & Analytics",
-      "current_count": 9,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -562,7 +562,7 @@
       "name": "Paperless-ngx",
       "category": "Document Management",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 6,
       "vex_statement_count": 0
     },
     {
@@ -722,7 +722,7 @@
       "name": "TimescaleDB",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 0,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {

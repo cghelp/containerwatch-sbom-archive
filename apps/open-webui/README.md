@@ -7,7 +7,7 @@ Extensible self-hosted web interface for Ollama and OpenAI-compatible models.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T11:53:38+00:00
+- **Last Updated:** 2026-12-17T13:56:26+00:00
 
 ## VEX Exclusions
 
@@ -17,6 +17,7 @@ Per-container VEX statements for `Open WebUI` live alongside these SBOMs in [`ve
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `main` | `9c431e0029ce` | debian 13.8 | 11091 | 1 | 18C / 182H | 100.0 | [official--main__9c431e0029ce.cdx.json.gz](./current/official--main__9c431e0029ce.cdx.json.gz) |
 | official | `v0.1.125` | `b1e7dcf09910` | debian 12.5 | 6006 | 4 | 86C / 533H | 100.0 | [official--v0.1.125__b1e7dcf09910.cdx.json.gz](./current/official--v0.1.125__b1e7dcf09910.cdx.json.gz) |
 | official | `v0.1.124` | `9446723d934b` | debian 12.5 | 5952 | 4 | 76C / 511H | 100.0 | [official--v0.1.124__9446723d934b.cdx.json.gz](./current/official--v0.1.124__9446723d934b.cdx.json.gz) |
 | official | `v0.1.123` | `3bea88219347` | debian 12.5 | 5952 | 4 | 76C / 512H | 100.0 | [official--v0.1.123__3bea88219347.cdx.json.gz](./current/official--v0.1.123__3bea88219347.cdx.json.gz) |

@@ -7,7 +7,7 @@ High-performance columnar OLAP database for real-time analytics.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:13:38+00:00
+- **Last Updated:** 2026-12-17T03:54:54+00:00
 
 ## VEX Exclusions
 

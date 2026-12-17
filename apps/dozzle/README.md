@@ -7,7 +7,7 @@ Lightweight real-time web viewer for Docker container logs.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:13:38+00:00
+- **Last Updated:** 2026-12-17T03:54:54+00:00
 
 ## VEX Exclusions
 
@@ -15,7 +15,18 @@ Per-container VEX statements for `Dozzle` live alongside these SBOMs in [`vex.op
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `846d72f447d7` | - | 104 | 0 | 0C / 0H | 0.0 | [official--latest__846d72f447d7.cdx.json.gz](./current/official--latest__846d72f447d7.cdx.json.gz) |
+| official | `v11.6.3` | `846d72f447d7` | - | 104 | 0 | 0C / 0H | 0.0 | [official--v11.6.3__846d72f447d7.cdx.json.gz](./current/official--v11.6.3__846d72f447d7.cdx.json.gz) |
+| official | `v11.6.2` | `7f515dabac34` | - | 104 | 0 | 0C / 2H | 11.3 | [official--v11.6.2__7f515dabac34.cdx.json.gz](./current/official--v11.6.2__7f515dabac34.cdx.json.gz) |
+| official | `v11.6.1` | `c9d30e556b5f` | - | 104 | 0 | 0C / 4H | 24.5 | [official--v11.6.1__c9d30e556b5f.cdx.json.gz](./current/official--v11.6.1__c9d30e556b5f.cdx.json.gz) |
+| official | `v11.6.0` | `44b9803822b6` | - | 104 | 0 | 0C / 4H | 24.5 | [official--v11.6.0__44b9803822b6.cdx.json.gz](./current/official--v11.6.0__44b9803822b6.cdx.json.gz) |
+| official | `v11.5.0` | `8593ef30bbc4` | - | 104 | 0 | 0C / 4H | 24.5 | [official--v11.5.0__8593ef30bbc4.cdx.json.gz](./current/official--v11.5.0__8593ef30bbc4.cdx.json.gz) |
+| official | `v11.4.3` | `b3678f02393a` | - | 103 | 0 | 0C / 4H | 27.9 | [official--v11.4.3__b3678f02393a.cdx.json.gz](./current/official--v11.4.3__b3678f02393a.cdx.json.gz) |
+| official | `v11.4.2` | `79ffba14f68c` | - | 102 | 0 | 0C / 5H | 37.3 | [official--v11.4.2__79ffba14f68c.cdx.json.gz](./current/official--v11.4.2__79ffba14f68c.cdx.json.gz) |
+| official | `v11.4.1` | `7f6dfcced67d` | - | 101 | 0 | 0C / 5H | 37.3 | [official--v11.4.1__7f6dfcced67d.cdx.json.gz](./current/official--v11.4.1__7f6dfcced67d.cdx.json.gz) |
+| official | `v11.4.0` | `a507d5de5ea2` | - | 101 | 0 | 0C / 5H | 37.3 | [official--v11.4.0__a507d5de5ea2.cdx.json.gz](./current/official--v11.4.0__a507d5de5ea2.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 

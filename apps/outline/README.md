@@ -7,7 +7,7 @@ Fast, collaborative open-source team knowledge base and wiki.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:13:38+00:00
+- **Last Updated:** 2026-12-17T03:54:54+00:00
 
 ## VEX Exclusions
 
@@ -15,8 +15,21 @@ Per-container VEX statements for `Outline` live alongside these SBOMs in [`vex.o
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `d3b1499bcc0d` | debian 13.7 | 5852 | 0 | 1C / 67H | 100.0 | [official--latest__d3b1499bcc0d.cdx.json.gz](./current/official--latest__d3b1499bcc0d.cdx.json.gz) |
+| official | `1.13.0` | `d3b1499bcc0d` | debian 13.7 | 5852 | 0 | 1C / 67H | 100.0 | [official--1.13.0__d3b1499bcc0d.cdx.json.gz](./current/official--1.13.0__d3b1499bcc0d.cdx.json.gz) |
+| official | `1.12.0` | `5d506854fed4` | debian 13.7 | 5878 | 0 | 1C / 80H | 100.0 | [official--1.12.0__5d506854fed4.cdx.json.gz](./current/official--1.12.0__5d506854fed4.cdx.json.gz) |
+| official | `1.11.0` | `898e4e94aeeb` | debian 13.5 | 6181 | 1 | 9C / 114H | 100.0 | [official--1.11.0__898e4e94aeeb.cdx.json.gz](./current/official--1.11.0__898e4e94aeeb.cdx.json.gz) |
+| official | `1.10.1` | `a13179ccfdcf` | debian 13.5 | 6249 | 1 | 9C / 135H | 100.0 | [official--1.10.1__a13179ccfdcf.cdx.json.gz](./current/official--1.10.1__a13179ccfdcf.cdx.json.gz) |
+| official | `1.10.0` | `aade2a3fcf47` | debian 13.5 | 6253 | 1 | 9C / 146H | 100.0 | [official--1.10.0__aade2a3fcf47.cdx.json.gz](./current/official--1.10.0__aade2a3fcf47.cdx.json.gz) |
+| official | `1.9.2` | `4c38f483df96` | debian 13.5 | 6219 | 1 | 11C / 163H | 100.0 | [official--1.9.2__4c38f483df96.cdx.json.gz](./current/official--1.9.2__4c38f483df96.cdx.json.gz) |
+| official | `1.9.1` | `6c87b66dfc69` | debian 13.5 | 6215 | 1 | 11C / 163H | 100.0 | [official--1.9.1__6c87b66dfc69.cdx.json.gz](./current/official--1.9.1__6c87b66dfc69.cdx.json.gz) |
+| official | `1.9.0` | `d68bb89448ca` | debian 13.5 | 6217 | 1 | 11C / 164H | 100.0 | [official--1.9.0__d68bb89448ca.cdx.json.gz](./current/official--1.9.0__d68bb89448ca.cdx.json.gz) |
+| official | `1.8.1` | `b85e8bf3640f` | debian 12.14 | 6782 | 1 | 14C / 160H | 100.0 | [official--1.8.1__b85e8bf3640f.cdx.json.gz](./current/official--1.8.1__b85e8bf3640f.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `1.8.0` | `69c0e8c1128f` | debian 12.14 | 6782 | 1 | 14C / 160H | 100.0 | [official--1.8.0__69c0e8c1128f.cdx.json.gz](./archive/official--1.8.0__69c0e8c1128f.cdx.json.gz) |

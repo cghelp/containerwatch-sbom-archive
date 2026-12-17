@@ -7,7 +7,7 @@ Open-source media request and discovery manager for Jellyfin, Emby, and Plex.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:13:38+00:00
+- **Last Updated:** 2026-12-17T03:54:54+00:00
 
 ## VEX Exclusions
 
@@ -15,8 +15,21 @@ Per-container VEX statements for `Jellyseerr` live alongside these SBOMs in [`ve
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `34ff18623dc0` | alpine 3.24.2 | 5893 | 1 | 13C / 168H | 100.0 | [official--latest__34ff18623dc0.cdx.json.gz](./current/official--latest__34ff18623dc0.cdx.json.gz) |
+| official | `2.7.3` | `499fbe958fa4` | alpine 3.22.1 | 5925 | 1 | 20C / 195H | 100.0 | [official--2.7.3__499fbe958fa4.cdx.json.gz](./current/official--2.7.3__499fbe958fa4.cdx.json.gz) |
+| official | `2.7.2` | `c93519dfbfe0` | alpine 3.22.1 | 5939 | 1 | 20C / 195H | 100.0 | [official--2.7.2__c93519dfbfe0.cdx.json.gz](./current/official--2.7.2__c93519dfbfe0.cdx.json.gz) |
+| official | `2.7.1` | `ead69d23ebb6` | alpine 3.22.0 | 5939 | 1 | 20C / 195H | 100.0 | [official--2.7.1__ead69d23ebb6.cdx.json.gz](./current/official--2.7.1__ead69d23ebb6.cdx.json.gz) |
+| official | `2.7.0` | `e3b4cada3d47` | alpine 3.22.0 | 5923 | 1 | 20C / 196H | 100.0 | [official--2.7.0__e3b4cada3d47.cdx.json.gz](./current/official--2.7.0__e3b4cada3d47.cdx.json.gz) |
+| official | `2.6.0` | `c33a32585e68` | alpine 3.22.0 | 5915 | 1 | 20C / 196H | 100.0 | [official--2.6.0__c33a32585e68.cdx.json.gz](./current/official--2.6.0__c33a32585e68.cdx.json.gz) |
+| official | `2.5.2` | `cf84b74c32d3` | alpine 3.21.3 | 5901 | 1 | 20C / 165H | 100.0 | [official--2.5.2__cf84b74c32d3.cdx.json.gz](./current/official--2.5.2__cf84b74c32d3.cdx.json.gz) |
+| official | `2.5.1` | `0a4fcca59ced` | alpine 3.21.3 | 5896 | 2 | 21C / 165H | 100.0 | [official--2.5.1__0a4fcca59ced.cdx.json.gz](./current/official--2.5.1__0a4fcca59ced.cdx.json.gz) |
+| official | `2.5.0` | `5035abb24a0c` | alpine 3.21.3 | 5896 | 2 | 21C / 165H | 100.0 | [official--2.5.0__5035abb24a0c.cdx.json.gz](./current/official--2.5.0__5035abb24a0c.cdx.json.gz) |
+| official | `2.4.0` | `4f4f41d4537f` | alpine 3.21.3 | 5888 | 2 | 21C / 165H | 100.0 | [official--2.4.0__4f4f41d4537f.cdx.json.gz](./current/official--2.4.0__4f4f41d4537f.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `2.3.0` | `54dbb8d97c52` | alpine 3.21.2 | 5906 | 2 | 21C / 172H | 100.0 | [official--2.3.0__54dbb8d97c52.cdx.json.gz](./archive/official--2.3.0__54dbb8d97c52.cdx.json.gz) |

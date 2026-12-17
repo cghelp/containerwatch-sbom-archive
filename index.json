@@ -3,12 +3,12 @@
   "public_repo_url": "https://github.com/cghelp/containerwatch-sbom-archive",
   "totals": {
     "apps_count": 102,
-    "apps_with_sboms": 80,
-    "current_sboms": 755,
-    "archived_sboms": 231,
+    "apps_with_sboms": 100,
+    "current_sboms": 940,
+    "archived_sboms": 246,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 190,
+    "new_files_written": 200,
     "files_moved_to_archive": 0,
     "current_limit": 10
   },
@@ -17,8 +17,8 @@
       "slug": "activepieces",
       "name": "Activepieces",
       "category": "Automation & Workflows",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -49,8 +49,8 @@
       "slug": "audiobookshelf",
       "name": "Audiobookshelf",
       "category": "Media & Streaming",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -113,24 +113,24 @@
       "slug": "cloudflared",
       "name": "Cloudflare Tunnel (cloudflared)",
       "category": "Networking & VPN",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "code-server",
       "name": "code-server (VS Code)",
       "category": "Developer Tools",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "coredns",
       "name": "CoreDNS",
       "category": "Networking & DNS",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -161,15 +161,15 @@
       "slug": "dockge",
       "name": "Dockge",
       "category": "Container Management",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "dozzle",
       "name": "Dozzle",
       "category": "Container Management",
-      "current_count": 0,
+      "current_count": 10,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -193,7 +193,7 @@
       "slug": "envoy",
       "name": "Envoy Proxy",
       "category": "Networking & Reverse Proxy",
-      "current_count": 0,
+      "current_count": 4,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -201,8 +201,8 @@
       "slug": "filebrowser",
       "name": "File Browser",
       "category": "File Sync & Collaboration",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -265,8 +265,8 @@
       "slug": "haproxy",
       "name": "HAProxy",
       "category": "Networking & Reverse Proxy",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -281,16 +281,16 @@
       "slug": "homepage",
       "name": "Homepage",
       "category": "Container Management",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "httpd",
       "name": "Apache HTTP Server",
       "category": "Networking & Reverse Proxy",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -337,8 +337,8 @@
       "slug": "jellyseerr",
       "name": "Jellyseerr",
       "category": "Media & Streaming",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -369,8 +369,8 @@
       "slug": "komodo",
       "name": "Komodo",
       "category": "Container Management",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -457,7 +457,7 @@
       "slug": "navidrome",
       "name": "Navidrome",
       "category": "Media & Streaming",
-      "current_count": 0,
+      "current_count": 8,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -513,8 +513,8 @@
       "slug": "nodered",
       "name": "Node-RED",
       "category": "Automation & Workflows",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -545,8 +545,8 @@
       "slug": "outline",
       "name": "Outline",
       "category": "Productivity & Notes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -681,7 +681,7 @@
       "slug": "rustfs",
       "name": "RustFS",
       "category": "Storage & Backups",
-      "current_count": 0,
+      "current_count": 9,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -801,15 +801,15 @@
       "slug": "wikijs",
       "name": "Wiki.js",
       "category": "Productivity & Notes",
-      "current_count": 0,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
       "slug": "woodpecker",
       "name": "Woodpecker CI",
       "category": "Developer Tools",
-      "current_count": 0,
+      "current_count": 4,
       "archived_count": 0,
       "vex_statement_count": 0
     },

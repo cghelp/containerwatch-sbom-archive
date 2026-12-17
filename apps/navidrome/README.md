@@ -7,7 +7,7 @@ Lightweight modern open-source music server compatible with Subsonic/Airsonic.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T03:13:38+00:00
+- **Last Updated:** 2026-12-17T03:54:54+00:00
 
 ## VEX Exclusions
 
@@ -15,7 +15,16 @@ Per-container VEX statements for `Navidrome` live alongside these SBOMs in [`vex
 
 ## Current Releases (Latest 10)
 
-_No scanned SBOM releases exported yet for this application._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `318fc74c90d9` | alpine 3.22.8 | 1567 | 0 | 15C / 153H | 100.0 | [official--latest__318fc74c90d9.cdx.json.gz](./current/official--latest__318fc74c90d9.cdx.json.gz) |
+| official | `0.65.0` | `318fc74c90d9` | alpine 3.22.8 | 1567 | 0 | 15C / 153H | 100.0 | [official--0.65.0__318fc74c90d9.cdx.json.gz](./current/official--0.65.0__318fc74c90d9.cdx.json.gz) |
+| official | `0.64.2` | `59ce76e6e061` | alpine 3.22.6 | 1563 | 1 | 24C / 196H | 100.0 | [official--0.64.2__59ce76e6e061.cdx.json.gz](./current/official--0.64.2__59ce76e6e061.cdx.json.gz) |
+| official | `0.64.1` | `8fd149349738` | alpine 3.22.6 | 1563 | 1 | 24C / 197H | 100.0 | [official--0.64.1__8fd149349738.cdx.json.gz](./current/official--0.64.1__8fd149349738.cdx.json.gz) |
+| official | `0.64.0` | `1a64cbb2603c` | alpine 3.22.5 | 1563 | 1 | 26C / 204H | 100.0 | [official--0.64.0__1a64cbb2603c.cdx.json.gz](./current/official--0.64.0__1a64cbb2603c.cdx.json.gz) |
+| official | `0.63.2` | `38246ebb80d6` | alpine 3.20.10 | 1429 | 1 | 17C / 149H | 100.0 | [official--0.63.2__38246ebb80d6.cdx.json.gz](./current/official--0.63.2__38246ebb80d6.cdx.json.gz) |
+| official | `0.63.1` | `d6fa93725679` | alpine 3.20.10 | 1429 | 1 | 17C / 149H | 100.0 | [official--0.63.1__d6fa93725679.cdx.json.gz](./current/official--0.63.1__d6fa93725679.cdx.json.gz) |
+| official | `0.63.0` | `e9516258a935` | alpine 3.20.10 | 1429 | 1 | 17C / 149H | 100.0 | [official--0.63.0__e9516258a935.cdx.json.gz](./current/official--0.63.0__e9516258a935.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 

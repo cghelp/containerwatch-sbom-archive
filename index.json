@@ -5,11 +5,11 @@
     "apps_count": 102,
     "apps_with_sboms": 102,
     "current_sboms": 965,
-    "archived_sboms": 288,
+    "archived_sboms": 321,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 30,
-    "files_moved_to_archive": 8,
+    "new_files_written": 33,
+    "files_moved_to_archive": 35,
     "current_limit": 10
   },
   "apps": [
@@ -66,7 +66,7 @@
       "name": "Authentik",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 2,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -114,7 +114,7 @@
       "name": "Cloudflare Tunnel (cloudflared)",
       "category": "Networking & VPN",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -186,7 +186,7 @@
       "name": "Elasticsearch",
       "category": "Search & Analytics",
       "current_count": 10,
-      "archived_count": 8,
+      "archived_count": 9,
       "vex_statement_count": 0
     },
     {
@@ -226,7 +226,7 @@
       "name": "Ghost",
       "category": "Publishing & CMS",
       "current_count": 10,
-      "archived_count": 23,
+      "archived_count": 26,
       "vex_statement_count": 0
     },
     {
@@ -234,7 +234,7 @@
       "name": "Gitea",
       "category": "Developer Tools",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -242,7 +242,7 @@
       "name": "GitLab CE",
       "category": "Developer Tools",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -306,7 +306,7 @@
       "name": "Infisical",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -402,7 +402,7 @@
       "name": "Meilisearch",
       "category": "Search & Analytics",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -442,7 +442,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 37,
+      "archived_count": 42,
       "vex_statement_count": 0
     },
     {
@@ -474,7 +474,7 @@
       "name": "Nextcloud",
       "category": "File Sync & Collaboration",
       "current_count": 10,
-      "archived_count": 24,
+      "archived_count": 32,
       "vex_statement_count": 0
     },
     {
@@ -522,7 +522,7 @@
       "name": "Ollama",
       "category": "AI & LLMs",
       "current_count": 10,
-      "archived_count": 8,
+      "archived_count": 10,
       "vex_statement_count": 0
     },
     {
@@ -530,7 +530,7 @@
       "name": "Open WebUI",
       "category": "AI & LLMs",
       "current_count": 9,
-      "archived_count": 2,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {

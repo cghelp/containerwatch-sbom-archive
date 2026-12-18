@@ -7,7 +7,7 @@ Tiny multi-call binary UNIX utility container base image.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T13:56:26+00:00
+- **Last Updated:** 2026-12-18T11:45:20+00:00
 
 ## VEX Exclusions
 
@@ -17,8 +17,8 @@ Per-container VEX statements for `BusyBox` live alongside these SBOMs in [`vex.o
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| musl | `latest` | `60b3536cdae2` | busybox 1.38.0 | 2 | 0 | 0C / 2H | 11.2 | [musl--latest__60b3536cdae2.cdx.json.gz](./current/musl--latest__60b3536cdae2.cdx.json.gz) |
-| musl | `1.38.0-musl` | `8e1583798af9` | busybox 1.38.0 | 2 | 0 | 0C / 2H | 11.2 | [musl--1.38.0-musl__8e1583798af9.cdx.json.gz](./current/musl--1.38.0-musl__8e1583798af9.cdx.json.gz) |
+| musl | `latest` | `60b3536cdae2` | busybox 1.38.0 | 2 | 0 | 0C / 3H | 15.0 | [musl--latest__60b3536cdae2.cdx.json.gz](./current/musl--latest__60b3536cdae2.cdx.json.gz) |
+| musl | `1.38.0-musl` | `8e1583798af9` | busybox 1.38.0 | 2 | 0 | 0C / 3H | 15.0 | [musl--1.38.0-musl__8e1583798af9.cdx.json.gz](./current/musl--1.38.0-musl__8e1583798af9.cdx.json.gz) |
 | musl | `1.37.0-musl` | `47e8a8e752c6` | busybox 1.37.0 | 2 | 0 | 0C / 0H | 1.7 | [musl--1.37.0-musl__47e8a8e752c6.cdx.json.gz](./current/musl--1.37.0-musl__47e8a8e752c6.cdx.json.gz) |
 | musl | `1.36.1-musl` | `cbf412bcf137` | busybox 1.36.1 | 2 | 0 | 1C / 0H | 21.0 | [musl--1.36.1-musl__cbf412bcf137.cdx.json.gz](./current/musl--1.36.1-musl__cbf412bcf137.cdx.json.gz) |
 | musl | `1.36.0-musl` | `77357250c9fb` | busybox 1.36.0 | 2 | 0 | 1C / 0H | 16.2 | [musl--1.36.0-musl__77357250c9fb.cdx.json.gz](./current/musl--1.36.0-musl__77357250c9fb.cdx.json.gz) |
@@ -32,4 +32,4 @@ Per-container VEX statements for `BusyBox` live alongside these SBOMs in [`vex.o
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| musl | `musl` | `8e1583798af9` | busybox 1.38.0 | 2 | 0 | 0C / 2H | 11.2 | [musl--musl__8e1583798af9.cdx.json.gz](./archive/musl--musl__8e1583798af9.cdx.json.gz) |
+| musl | `musl` | `8e1583798af9` | busybox 1.38.0 | 2 | 0 | 0C / 3H | 15.0 | [musl--musl__8e1583798af9.cdx.json.gz](./archive/musl--musl__8e1583798af9.cdx.json.gz) |

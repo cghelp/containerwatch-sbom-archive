@@ -7,7 +7,7 @@ Run VS Code in the browser inside a self-hosted container (LinuxServer.io build)
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-17T13:56:26+00:00
+- **Last Updated:** 2026-12-18T11:45:20+00:00
 
 ## VEX Exclusions
 
@@ -17,21 +17,21 @@ Per-container VEX statements for `code-server (VS Code)` live alongside these SB
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `9a300a7ffcd4` | ubuntu 24.04 | 6898 | 0 | 2C / 31H | 100.0 | [linuxserver--latest__9a300a7ffcd4.cdx.json.gz](./current/linuxserver--latest__9a300a7ffcd4.cdx.json.gz) |
-| linuxserver | `4.151.0` | `9a300a7ffcd4` | ubuntu 24.04 | 6898 | 0 | 2C / 31H | 100.0 | [linuxserver--4.151.0__9a300a7ffcd4.cdx.json.gz](./current/linuxserver--4.151.0__9a300a7ffcd4.cdx.json.gz) |
-| linuxserver | `4.150.0` | `ba6816baa5b8` | ubuntu 24.04 | 6900 | 0 | 2C / 42H | 100.0 | [linuxserver--4.150.0__ba6816baa5b8.cdx.json.gz](./current/linuxserver--4.150.0__ba6816baa5b8.cdx.json.gz) |
-| linuxserver | `4.149.1` | `4f7d14935c25` | ubuntu 24.04 | 6914 | 0 | 2C / 43H | 100.0 | [linuxserver--4.149.1__4f7d14935c25.cdx.json.gz](./current/linuxserver--4.149.1__4f7d14935c25.cdx.json.gz) |
-| linuxserver | `4.149.0` | `958c145fa74e` | ubuntu 24.04 | 6914 | 0 | 2C / 51H | 100.0 | [linuxserver--4.149.0__958c145fa74e.cdx.json.gz](./current/linuxserver--4.149.0__958c145fa74e.cdx.json.gz) |
-| linuxserver | `4.146.0` | `582b2698a0f5` | ubuntu 24.04 | 6908 | 0 | 3C / 60H | 100.0 | [linuxserver--4.146.0__582b2698a0f5.cdx.json.gz](./current/linuxserver--4.146.0__582b2698a0f5.cdx.json.gz) |
-| linuxserver | `4.145.2` | `12f6eb1f23e5` | ubuntu 24.04 | 6916 | 0 | 3C / 81H | 100.0 | [linuxserver--4.145.2__12f6eb1f23e5.cdx.json.gz](./current/linuxserver--4.145.2__12f6eb1f23e5.cdx.json.gz) |
-| linuxserver | `4.145.0` | `23571a92d0a2` | ubuntu 24.04 | 6914 | 0 | 3C / 83H | 100.0 | [linuxserver--4.145.0__23571a92d0a2.cdx.json.gz](./current/linuxserver--4.145.0__23571a92d0a2.cdx.json.gz) |
-| linuxserver | `4.144.0` | `f92846122306` | ubuntu 24.04 | 6914 | 0 | 3C / 87H | 100.0 | [linuxserver--4.144.0__f92846122306.cdx.json.gz](./current/linuxserver--4.144.0__f92846122306.cdx.json.gz) |
-| linuxserver | `4.143.1` | `45c2e5c84024` | ubuntu 24.04 | 6916 | 1 | 4C / 93H | 100.0 | [linuxserver--4.143.1__45c2e5c84024.cdx.json.gz](./current/linuxserver--4.143.1__45c2e5c84024.cdx.json.gz) |
+| linuxserver | `latest` | `9a300a7ffcd4` | ubuntu 24.04 | 6898 | 0 | 3C / 35H | 100.0 | [linuxserver--latest__9a300a7ffcd4.cdx.json.gz](./current/linuxserver--latest__9a300a7ffcd4.cdx.json.gz) |
+| linuxserver | `4.151.0` | `9a300a7ffcd4` | ubuntu 24.04 | 6898 | 0 | 3C / 35H | 100.0 | [linuxserver--4.151.0__9a300a7ffcd4.cdx.json.gz](./current/linuxserver--4.151.0__9a300a7ffcd4.cdx.json.gz) |
+| linuxserver | `4.150.0` | `ba6816baa5b8` | ubuntu 24.04 | 6900 | 0 | 2C / 38H | 100.0 | [linuxserver--4.150.0__ba6816baa5b8.cdx.json.gz](./current/linuxserver--4.150.0__ba6816baa5b8.cdx.json.gz) |
+| linuxserver | `4.149.1` | `4f7d14935c25` | ubuntu 24.04 | 6914 | 0 | 2C / 39H | 100.0 | [linuxserver--4.149.1__4f7d14935c25.cdx.json.gz](./current/linuxserver--4.149.1__4f7d14935c25.cdx.json.gz) |
+| linuxserver | `4.149.0` | `958c145fa74e` | ubuntu 24.04 | 6914 | 0 | 2C / 45H | 100.0 | [linuxserver--4.149.0__958c145fa74e.cdx.json.gz](./current/linuxserver--4.149.0__958c145fa74e.cdx.json.gz) |
+| linuxserver | `4.146.0` | `582b2698a0f5` | ubuntu 24.04 | 6908 | 0 | 3C / 54H | 100.0 | [linuxserver--4.146.0__582b2698a0f5.cdx.json.gz](./current/linuxserver--4.146.0__582b2698a0f5.cdx.json.gz) |
+| linuxserver | `4.145.2` | `12f6eb1f23e5` | ubuntu 24.04 | 6916 | 0 | 3C / 71H | 100.0 | [linuxserver--4.145.2__12f6eb1f23e5.cdx.json.gz](./current/linuxserver--4.145.2__12f6eb1f23e5.cdx.json.gz) |
+| linuxserver | `4.145.0` | `23571a92d0a2` | ubuntu 24.04 | 6914 | 0 | 3C / 73H | 100.0 | [linuxserver--4.145.0__23571a92d0a2.cdx.json.gz](./current/linuxserver--4.145.0__23571a92d0a2.cdx.json.gz) |
+| linuxserver | `4.144.0` | `f92846122306` | ubuntu 24.04 | 6914 | 0 | 3C / 77H | 100.0 | [linuxserver--4.144.0__f92846122306.cdx.json.gz](./current/linuxserver--4.144.0__f92846122306.cdx.json.gz) |
+| linuxserver | `4.143.1` | `45c2e5c84024` | ubuntu 24.04 | 6916 | 1 | 4C / 83H | 100.0 | [linuxserver--4.143.1__45c2e5c84024.cdx.json.gz](./current/linuxserver--4.143.1__45c2e5c84024.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `4.141.1` | `0d9fa375c2d5` | ubuntu 24.04 | 6932 | 1 | 4C / 93H | 100.0 | [linuxserver--4.141.1__0d9fa375c2d5.cdx.json.gz](./archive/linuxserver--4.141.1__0d9fa375c2d5.cdx.json.gz) |
+| linuxserver | `4.141.1` | `0d9fa375c2d5` | ubuntu 24.04 | 6932 | 1 | 4C / 83H | 100.0 | [linuxserver--4.141.1__0d9fa375c2d5.cdx.json.gz](./archive/linuxserver--4.141.1__0d9fa375c2d5.cdx.json.gz) |
 | linuxserver | `4.141.0` | `28c712a4521d` | ubuntu 24.04 | 6933 | 1 | 4C / 86H | 100.0 | [linuxserver--4.141.0__28c712a4521d.cdx.json.gz](./archive/linuxserver--4.141.0__28c712a4521d.cdx.json.gz) |
-| linuxserver | `latest` | `ba6816baa5b8` | ubuntu 24.04 | 6900 | 0 | 2C / 42H | 100.0 | [linuxserver--latest__ba6816baa5b8.cdx.json.gz](./archive/linuxserver--latest__ba6816baa5b8.cdx.json.gz) |
+| linuxserver | `latest` | `ba6816baa5b8` | ubuntu 24.04 | 6900 | 0 | 2C / 38H | 100.0 | [linuxserver--latest__ba6816baa5b8.cdx.json.gz](./archive/linuxserver--latest__ba6816baa5b8.cdx.json.gz) |

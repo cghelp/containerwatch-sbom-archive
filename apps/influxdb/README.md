@@ -7,7 +7,7 @@ Open-source time-series database built for metrics, events, and IoT telemetry.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-18T11:45:20+00:00
+- **Last Updated:** 2026-12-19T11:22:46+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `InfluxDB` live alongside these SBOMs in [`vex.
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| alpine | `latest` | `c7e221886adf` | debian 12.15 | 3767 | 0 | 5C / 70H | 100.0 | [alpine--latest__c7e221886adf.cdx.json.gz](./current/alpine--latest__c7e221886adf.cdx.json.gz) |
+| alpine | `latest` | `0c5c7d24cbf6` | debian 12.15 | 3767 | 0 | 11C / 85H | 100.0 | [alpine--latest__0c5c7d24cbf6.cdx.json.gz](./current/alpine--latest__0c5c7d24cbf6.cdx.json.gz) |
 | alpine | `2-alpine` | `3909a94bf3f2` | alpine 3.23.8 | 1322 | 0 | 3C / 55H | 100.0 | [alpine--2-alpine__3909a94bf3f2.cdx.json.gz](./current/alpine--2-alpine__3909a94bf3f2.cdx.json.gz) |
 | alpine | `2.10.3-alpine` | `3909a94bf3f2` | alpine 3.23.8 | 1322 | 0 | 3C / 55H | 100.0 | [alpine--2.10.3-alpine__3909a94bf3f2.cdx.json.gz](./current/alpine--2.10.3-alpine__3909a94bf3f2.cdx.json.gz) |
 | alpine | `2.10.1-alpine` | `5fcd642b12df` | alpine 3.23.8 | 1322 | 0 | 3C / 55H | 100.0 | [alpine--2.10.1-alpine__5fcd642b12df.cdx.json.gz](./current/alpine--2.10.1-alpine__5fcd642b12df.cdx.json.gz) |
@@ -33,3 +33,4 @@ Per-container VEX statements for `InfluxDB` live alongside these SBOMs in [`vex.
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | alpine | `2.7.9-alpine` | `98372aea3611` | alpine 3.20.2 | 1334 | 1 | 32C / 128H | 100.0 | [alpine--2.7.9-alpine__98372aea3611.cdx.json.gz](./archive/alpine--2.7.9-alpine__98372aea3611.cdx.json.gz) |
+| alpine | `latest` | `c7e221886adf` | debian 12.15 | 3767 | 0 | 11C / 89H | 100.0 | [alpine--latest__c7e221886adf.cdx.json.gz](./archive/alpine--latest__c7e221886adf.cdx.json.gz) |

@@ -7,7 +7,7 @@ Official Rust compiler and Cargo Debian Slim builder images.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-19T11:22:46+00:00
+- **Last Updated:** 2026-12-20T11:25:51+00:00
 
 ## VEX Exclusions
 
@@ -23,10 +23,10 @@ Per-container VEX statements for `Rust` live alongside these SBOMs in [`vex.open
 | slim | `1.99.1-slim` | `e97df055c54a` | debian 13.7 | 5236 | 0 | 0C / 0H | 0.0 | [slim--1.99.1-slim__e97df055c54a.cdx.json.gz](./current/slim--1.99.1-slim__e97df055c54a.cdx.json.gz) |
 | slim | `1.99.0-slim` | `458b145eb240` | debian 13.7 | 5238 | 0 | 0C / 0H | 0.0 | [slim--1.99.0-slim__458b145eb240.cdx.json.gz](./current/slim--1.99.0-slim__458b145eb240.cdx.json.gz) |
 | slim | `1.98.1-slim` | `fce83543909c` | debian 13.7 | 5238 | 0 | 0C / 0H | 0.0 | [slim--1.98.1-slim__fce83543909c.cdx.json.gz](./current/slim--1.98.1-slim__fce83543909c.cdx.json.gz) |
-| slim | `1.98.0-slim` | `90fd7674d9f6` | debian 13.6 | 5228 | 0 | 10C / 59H | 100.0 | [slim--1.98.0-slim__90fd7674d9f6.cdx.json.gz](./current/slim--1.98.0-slim__90fd7674d9f6.cdx.json.gz) |
-| slim | `1.97.1-slim` | `fc0648ac2962` | debian 13.6 | 5230 | 0 | 10C / 63H | 100.0 | [slim--1.97.1-slim__fc0648ac2962.cdx.json.gz](./current/slim--1.97.1-slim__fc0648ac2962.cdx.json.gz) |
-| slim | `1.97.0-slim` | `1ac626cf2baa` | debian 13.6 | 5230 | 0 | 10C / 63H | 100.0 | [slim--1.97.0-slim__1ac626cf2baa.cdx.json.gz](./current/slim--1.97.0-slim__1ac626cf2baa.cdx.json.gz) |
-| slim | `1.96.1-slim` | `d8f0d5c09580` | debian 13.5 | 5230 | 0 | 10C / 63H | 100.0 | [slim--1.96.1-slim__d8f0d5c09580.cdx.json.gz](./current/slim--1.96.1-slim__d8f0d5c09580.cdx.json.gz) |
+| slim | `1.98.0-slim` | `90fd7674d9f6` | debian 13.6 | 5228 | 0 | 8C / 54H | 100.0 | [slim--1.98.0-slim__90fd7674d9f6.cdx.json.gz](./current/slim--1.98.0-slim__90fd7674d9f6.cdx.json.gz) |
+| slim | `1.97.1-slim` | `fc0648ac2962` | debian 13.6 | 5230 | 0 | 8C / 54H | 100.0 | [slim--1.97.1-slim__fc0648ac2962.cdx.json.gz](./current/slim--1.97.1-slim__fc0648ac2962.cdx.json.gz) |
+| slim | `1.97.0-slim` | `1ac626cf2baa` | debian 13.6 | 5230 | 0 | 8C / 54H | 100.0 | [slim--1.97.0-slim__1ac626cf2baa.cdx.json.gz](./current/slim--1.97.0-slim__1ac626cf2baa.cdx.json.gz) |
+| slim | `1.96.1-slim` | `d8f0d5c09580` | debian 13.5 | 5230 | 0 | 8C / 54H | 100.0 | [slim--1.96.1-slim__d8f0d5c09580.cdx.json.gz](./current/slim--1.96.1-slim__d8f0d5c09580.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 

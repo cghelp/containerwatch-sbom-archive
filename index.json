@@ -5,11 +5,11 @@
     "apps_count": 102,
     "apps_with_sboms": 102,
     "current_sboms": 966,
-    "archived_sboms": 356,
+    "archived_sboms": 367,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 36,
-    "files_moved_to_archive": 35,
+    "new_files_written": 11,
+    "files_moved_to_archive": 15,
     "current_limit": 10
   },
   "apps": [
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 8,
       "vex_statement_count": 0
     },
     {
@@ -122,7 +122,7 @@
       "name": "code-server (VS Code)",
       "category": "Developer Tools",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -170,7 +170,7 @@
       "name": "Dozzle",
       "category": "Container Management",
       "current_count": 10,
-      "archived_count": 0,
+      "archived_count": 2,
       "vex_statement_count": 0
     },
     {
@@ -274,7 +274,7 @@
       "name": "Home Assistant",
       "category": "Home Automation",
       "current_count": 10,
-      "archived_count": 7,
+      "archived_count": 9,
       "vex_statement_count": 0
     },
     {
@@ -522,7 +522,7 @@
       "name": "Ollama",
       "category": "AI & LLMs",
       "current_count": 10,
-      "archived_count": 10,
+      "archived_count": 12,
       "vex_statement_count": 0
     },
     {

@@ -7,7 +7,7 @@ Native graph database engine for connected data and Cypher queries.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-19T11:22:46+00:00
+- **Last Updated:** 2026-12-20T11:25:51+00:00
 
 ## VEX Exclusions
 
@@ -25,14 +25,14 @@ Per-container VEX statements for `Neo4j` live alongside these SBOMs in [`vex.ope
 | official | `5.26.32` | `544e5f3f1e92` | debian 13.7 | 5563 | 0 | 0C / 0H | 0.0 | [official--5.26.32__544e5f3f1e92.cdx.json.gz](./current/official--5.26.32__544e5f3f1e92.cdx.json.gz) |
 | official | `5.26.31` | `f66ce7f38d68` | debian 13.7 | 5565 | 0 | 0C / 0H | 0.0 | [official--5.26.31__f66ce7f38d68.cdx.json.gz](./current/official--5.26.31__f66ce7f38d68.cdx.json.gz) |
 | official | `5.26.30` | `3119115b370b` | debian 13.7 | 5563 | 0 | 0C / 0H | 0.0 | [official--5.26.30__3119115b370b.cdx.json.gz](./current/official--5.26.30__3119115b370b.cdx.json.gz) |
-| official | `5.26.29` | `f0d31a1add53` | debian 13.6 | 5553 | 0 | 11C / 77H | 100.0 | [official--5.26.29__f0d31a1add53.cdx.json.gz](./current/official--5.26.29__f0d31a1add53.cdx.json.gz) |
-| official | `5.26.28` | `77a7a788aa33` | debian 13.6 | 5557 | 0 | 11C / 85H | 100.0 | [official--5.26.28__77a7a788aa33.cdx.json.gz](./current/official--5.26.28__77a7a788aa33.cdx.json.gz) |
+| official | `5.26.29` | `f0d31a1add53` | debian 13.6 | 5553 | 0 | 9C / 71H | 100.0 | [official--5.26.29__f0d31a1add53.cdx.json.gz](./current/official--5.26.29__f0d31a1add53.cdx.json.gz) |
+| official | `5.26.28` | `77a7a788aa33` | debian 13.6 | 5557 | 0 | 9C / 81H | 100.0 | [official--5.26.28__77a7a788aa33.cdx.json.gz](./current/official--5.26.28__77a7a788aa33.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `5.26.35` | `56fba9f0bce6` | debian 13.8 | 5565 | 0 | 2C / 24H | 100.0 | [official--5.26.35__56fba9f0bce6.cdx.json.gz](./archive/official--5.26.35__56fba9f0bce6.cdx.json.gz) |
-| official | `5.26.27` | `41f6fec4080d` | debian 13.5 | 5557 | 0 | 11C / 87H | 100.0 | [official--5.26.27__41f6fec4080d.cdx.json.gz](./archive/official--5.26.27__41f6fec4080d.cdx.json.gz) |
+| official | `5.26.27` | `41f6fec4080d` | debian 13.5 | 5557 | 0 | 9C / 83H | 100.0 | [official--5.26.27__41f6fec4080d.cdx.json.gz](./archive/official--5.26.27__41f6fec4080d.cdx.json.gz) |
 | official | `latest` | `1d3f7f7ac5e7` | debian 13.8 | 5644 | 0 | 2C / 24H | 100.0 | [official--latest__1d3f7f7ac5e7.cdx.json.gz](./archive/official--latest__1d3f7f7ac5e7.cdx.json.gz) |
 | official | `5` | `56fba9f0bce6` | debian 13.8 | 5565 | 0 | 2C / 24H | 100.0 | [official--5__56fba9f0bce6.cdx.json.gz](./archive/official--5__56fba9f0bce6.cdx.json.gz) |

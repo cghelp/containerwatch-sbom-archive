@@ -7,7 +7,7 @@ Cloud-native application proxy and reverse proxy for Docker and Kubernetes workl
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-19T11:22:46+00:00
+- **Last Updated:** 2026-12-20T11:25:51+00:00
 
 ## VEX Exclusions
 
@@ -41,7 +41,7 @@ Per-container VEX statements for `Traefik Proxy` live alongside these SBOMs in [
 | official | `3.7.19` | `44b61e76a251` | alpine 3.24.4 | 1185 | 0 | 1C / 19H | 100.0 | [official--3.7.19__44b61e76a251.cdx.json.gz](./archive/official--3.7.19__44b61e76a251.cdx.json.gz) |
 | official | `v3.7.18` | `5a73655d3dc4` | alpine 3.24.4 | 1185 | 0 | 1C / 19H | 100.0 | [official--v3.7.18__5a73655d3dc4.cdx.json.gz](./archive/official--v3.7.18__5a73655d3dc4.cdx.json.gz) |
 | official | `3.7.18` | `5a73655d3dc4` | alpine 3.24.4 | 1185 | 0 | 1C / 19H | 100.0 | [official--3.7.18__5a73655d3dc4.cdx.json.gz](./archive/official--3.7.18__5a73655d3dc4.cdx.json.gz) |
-| official | `v2.11` | `afafef7c0b1c` | alpine 3.24.4 | 1204 | 0 | 2C / 27H | 100.0 | [official--v2.11__afafef7c0b1c.cdx.json.gz](./archive/official--v2.11__afafef7c0b1c.cdx.json.gz) |
 | official | `v2.11` | `4e875c01ba07` | alpine 3.24.4 | 1204 | 0 | 2C / 27H | 100.0 | [official--v2.11__4e875c01ba07.cdx.json.gz](./archive/official--v2.11__4e875c01ba07.cdx.json.gz) |
+| official | `v2.11` | `afafef7c0b1c` | alpine 3.24.4 | 1204 | 0 | 2C / 27H | 100.0 | [official--v2.11__afafef7c0b1c.cdx.json.gz](./archive/official--v2.11__afafef7c0b1c.cdx.json.gz) |
 | official | `latest` | `e1d45b296671` | alpine 3.24.4 | 1193 | 0 | 1C / 18H | 100.0 | [official--latest__e1d45b296671.cdx.json.gz](./archive/official--latest__e1d45b296671.cdx.json.gz) |
 | official | `latest` | `2e288bd466b2` | alpine 3.24.4 | 1193 | 0 | 1C / 19H | 100.0 | [official--latest__2e288bd466b2.cdx.json.gz](./archive/official--latest__2e288bd466b2.cdx.json.gz) |

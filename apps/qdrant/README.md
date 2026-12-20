@@ -7,7 +7,7 @@ High-performance vector similarity search engine written in Rust.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-19T11:22:46+00:00
+- **Last Updated:** 2026-12-20T11:25:51+00:00
 
 ## VEX Exclusions
 
@@ -24,12 +24,12 @@ Per-container VEX statements for `Qdrant` live alongside these SBOMs in [`vex.op
 | official | `v1.20.1` | `22c405234d01` | debian 13.7 | 2691 | 0 | 0C / 0H | 0.0 | [official--v1.20.1__22c405234d01.cdx.json.gz](./current/official--v1.20.1__22c405234d01.cdx.json.gz) |
 | official | `v1.20.0` | `2d1b0bfd0a96` | debian 13.7 | 2691 | 0 | 0C / 0H | 0.0 | [official--v1.20.0__2d1b0bfd0a96.cdx.json.gz](./current/official--v1.20.0__2d1b0bfd0a96.cdx.json.gz) |
 | official | `v1.19.2` | `0e8273b9130c` | debian 13.7 | 2693 | 0 | 0C / 0H | 0.0 | [official--v1.19.2__0e8273b9130c.cdx.json.gz](./current/official--v1.19.2__0e8273b9130c.cdx.json.gz) |
-| official | `v1.19.1` | `0699e7733a6f` | debian 13.6 | 2684 | 0 | 8C / 52H | 100.0 | [official--v1.19.1__0699e7733a6f.cdx.json.gz](./current/official--v1.19.1__0699e7733a6f.cdx.json.gz) |
-| official | `v1.19.0` | `6c0652f8d692` | debian 13.6 | 2684 | 0 | 10C / 63H | 100.0 | [official--v1.19.0__6c0652f8d692.cdx.json.gz](./current/official--v1.19.0__6c0652f8d692.cdx.json.gz) |
-| official | `v1.18.3` | `ecc81d662bb9` | debian 13.6 | 2684 | 0 | 10C / 63H | 100.0 | [official--v1.18.3__ecc81d662bb9.cdx.json.gz](./current/official--v1.18.3__ecc81d662bb9.cdx.json.gz) |
+| official | `v1.19.1` | `0699e7733a6f` | debian 13.6 | 2684 | 0 | 7C / 50H | 100.0 | [official--v1.19.1__0699e7733a6f.cdx.json.gz](./current/official--v1.19.1__0699e7733a6f.cdx.json.gz) |
+| official | `v1.19.0` | `6c0652f8d692` | debian 13.6 | 2684 | 0 | 8C / 54H | 100.0 | [official--v1.19.0__6c0652f8d692.cdx.json.gz](./current/official--v1.19.0__6c0652f8d692.cdx.json.gz) |
+| official | `v1.18.3` | `ecc81d662bb9` | debian 13.6 | 2684 | 0 | 8C / 54H | 100.0 | [official--v1.18.3__ecc81d662bb9.cdx.json.gz](./current/official--v1.18.3__ecc81d662bb9.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `v1.18.2` | `da65a06bc75e` | debian 13.5 | 2684 | 0 | 11C / 71H | 100.0 | [official--v1.18.2__da65a06bc75e.cdx.json.gz](./archive/official--v1.18.2__da65a06bc75e.cdx.json.gz) |
+| official | `v1.18.2` | `da65a06bc75e` | debian 13.5 | 2684 | 0 | 8C / 58H | 100.0 | [official--v1.18.2__da65a06bc75e.cdx.json.gz](./archive/official--v1.18.2__da65a06bc75e.cdx.json.gz) |

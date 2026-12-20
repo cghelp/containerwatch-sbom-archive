@@ -7,7 +7,7 @@ Network-wide ad blocking and local DNS sinkhole server.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-19T11:22:46+00:00
+- **Last Updated:** 2026-12-20T11:25:51+00:00
 
 ## VEX Exclusions
 
@@ -25,11 +25,11 @@ Per-container VEX statements for `Pi-hole` live alongside these SBOMs in [`vex.o
 | official | `2026.07.2` | `7c96327ecfb9` | alpine 3.24.1 | 1893 | 1 | 13C / 109H | 100.0 | [official--2026.07.2__7c96327ecfb9.cdx.json.gz](./current/official--2026.07.2__7c96327ecfb9.cdx.json.gz) |
 | official | `2026.07.1` | `4ed398159568` | alpine 3.24.1 | 1893 | 1 | 13C / 109H | 100.0 | [official--2026.07.1__4ed398159568.cdx.json.gz](./current/official--2026.07.1__4ed398159568.cdx.json.gz) |
 | official | `2026.07.0` | `06039fe9be1e` | alpine 3.24.1 | 1893 | 1 | 13C / 109H | 100.0 | [official--2026.07.0__06039fe9be1e.cdx.json.gz](./current/official--2026.07.0__06039fe9be1e.cdx.json.gz) |
-| official | `2026.06.0` | `1969825bde76` | alpine 3.23.4 | 1890 | 1 | 21C / 129H | 100.0 | [official--2026.06.0__1969825bde76.cdx.json.gz](./current/official--2026.06.0__1969825bde76.cdx.json.gz) |
-| official | `2026.05.0` | `441d3146d6b4` | alpine 3.23.4 | 1892 | 1 | 22C / 133H | 100.0 | [official--2026.05.0__441d3146d6b4.cdx.json.gz](./current/official--2026.05.0__441d3146d6b4.cdx.json.gz) |
+| official | `2026.06.0` | `1969825bde76` | alpine 3.23.4 | 1890 | 1 | 21C / 128H | 100.0 | [official--2026.06.0__1969825bde76.cdx.json.gz](./current/official--2026.06.0__1969825bde76.cdx.json.gz) |
+| official | `2026.05.0` | `441d3146d6b4` | alpine 3.23.4 | 1892 | 1 | 22C / 132H | 100.0 | [official--2026.05.0__441d3146d6b4.cdx.json.gz](./current/official--2026.05.0__441d3146d6b4.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `2026.04.1` | `712b39f1fdb5` | alpine 3.23.4 | 1892 | 1 | 22C / 134H | 100.0 | [official--2026.04.1__712b39f1fdb5.cdx.json.gz](./archive/official--2026.04.1__712b39f1fdb5.cdx.json.gz) |
+| official | `2026.04.1` | `712b39f1fdb5` | alpine 3.23.4 | 1892 | 1 | 22C / 133H | 100.0 | [official--2026.04.1__712b39f1fdb5.cdx.json.gz](./archive/official--2026.04.1__712b39f1fdb5.cdx.json.gz) |

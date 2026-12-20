@@ -7,7 +7,7 @@ Open-source identity provider supporting OIDC, SAML, LDAP, and SSO.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-19T11:22:46+00:00
+- **Last Updated:** 2026-12-20T11:25:51+00:00
 
 ## VEX Exclusions
 
@@ -24,9 +24,9 @@ Per-container VEX statements for `Authentik` live alongside these SBOMs in [`vex
 | official | `2026.8.5` | `6b924afb9705` | debian 13.7 | 4791 | 0 | 0C / 0H | 0.0 | [official--2026.8.5__6b924afb9705.cdx.json.gz](./current/official--2026.8.5__6b924afb9705.cdx.json.gz) |
 | official | `2026.8.4` | `26b13238a6ed` | debian 13.7 | 4785 | 0 | 0C / 0H | 0.0 | [official--2026.8.4__26b13238a6ed.cdx.json.gz](./current/official--2026.8.4__26b13238a6ed.cdx.json.gz) |
 | official | `2026.8.3` | `09782fe56675` | debian 13.7 | 4785 | 0 | 0C / 0H | 0.0 | [official--2026.8.3__09782fe56675.cdx.json.gz](./current/official--2026.8.3__09782fe56675.cdx.json.gz) |
-| official | `2026.8.2` | `c0ab98c3d26d` | debian 13.6 | 4776 | 1 | 14C / 147H | 100.0 | [official--2026.8.2__c0ab98c3d26d.cdx.json.gz](./current/official--2026.8.2__c0ab98c3d26d.cdx.json.gz) |
-| official | `2026.8.1` | `d670ebbf3082` | debian 13.6 | 4776 | 1 | 14C / 147H | 100.0 | [official--2026.8.1__d670ebbf3082.cdx.json.gz](./current/official--2026.8.1__d670ebbf3082.cdx.json.gz) |
-| official | `2026.8.0` | `5217eed4e86a` | debian 13.6 | 4776 | 1 | 16C / 158H | 100.0 | [official--2026.8.0__5217eed4e86a.cdx.json.gz](./current/official--2026.8.0__5217eed4e86a.cdx.json.gz) |
+| official | `2026.8.2` | `c0ab98c3d26d` | debian 13.6 | 4776 | 1 | 14C / 140H | 100.0 | [official--2026.8.2__c0ab98c3d26d.cdx.json.gz](./current/official--2026.8.2__c0ab98c3d26d.cdx.json.gz) |
+| official | `2026.8.1` | `d670ebbf3082` | debian 13.6 | 4776 | 1 | 14C / 140H | 100.0 | [official--2026.8.1__d670ebbf3082.cdx.json.gz](./current/official--2026.8.1__d670ebbf3082.cdx.json.gz) |
+| official | `2026.8.0` | `5217eed4e86a` | debian 13.6 | 4776 | 1 | 15C / 148H | 100.0 | [official--2026.8.0__5217eed4e86a.cdx.json.gz](./current/official--2026.8.0__5217eed4e86a.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 

@@ -7,7 +7,7 @@ Open-source DevSecOps platform with Git repositories, CI/CD, and container regis
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-19T11:22:46+00:00
+- **Last Updated:** 2026-12-20T11:25:51+00:00
 
 ## VEX Exclusions
 
@@ -17,8 +17,8 @@ Per-container VEX statements for `GitLab CE` live alongside these SBOMs in [`vex
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `b4271e412afa` | ubuntu 24.04 | 107382 | 0 | 8C / 71H | 100.0 | [official--latest__b4271e412afa.cdx.json.gz](./current/official--latest__b4271e412afa.cdx.json.gz) |
-| official | `19.7.0-ce.0` | `b4271e412afa` | ubuntu 24.04 | 107382 | 0 | 8C / 71H | 100.0 | [official--19.7.0-ce.0__b4271e412afa.cdx.json.gz](./current/official--19.7.0-ce.0__b4271e412afa.cdx.json.gz) |
+| official | `latest` | `b4271e412afa` | ubuntu 24.04 | 107382 | 0 | 9C / 83H | 100.0 | [official--latest__b4271e412afa.cdx.json.gz](./current/official--latest__b4271e412afa.cdx.json.gz) |
+| official | `19.7.0-ce.0` | `b4271e412afa` | ubuntu 24.04 | 107382 | 0 | 9C / 83H | 100.0 | [official--19.7.0-ce.0__b4271e412afa.cdx.json.gz](./current/official--19.7.0-ce.0__b4271e412afa.cdx.json.gz) |
 | official | `19.6.4-ce.0` | `daf143372954` | ubuntu 24.04 | 106454 | 0 | 9C / 87H | 100.0 | [official--19.6.4-ce.0__daf143372954.cdx.json.gz](./current/official--19.6.4-ce.0__daf143372954.cdx.json.gz) |
 | official | `19.6.3-ce.0` | `2a5d18e243ee` | ubuntu 24.04 | 106452 | 0 | 9C / 89H | 100.0 | [official--19.6.3-ce.0__2a5d18e243ee.cdx.json.gz](./current/official--19.6.3-ce.0__2a5d18e243ee.cdx.json.gz) |
 | official | `19.6.2-ce.0` | `5629a7287ea1` | ubuntu 24.04 | 106437 | 0 | 9C / 100H | 100.0 | [official--19.6.2-ce.0__5629a7287ea1.cdx.json.gz](./current/official--19.6.2-ce.0__5629a7287ea1.cdx.json.gz) |

@@ -7,7 +7,7 @@ High-performance columnar OLAP database for real-time analytics.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-20T11:25:51+00:00
+- **Last Updated:** 2026-12-21T13:00:38+00:00
 
 ## VEX Exclusions
 
@@ -17,26 +17,29 @@ Per-container VEX statements for `ClickHouse` live alongside these SBOMs in [`ve
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `affab2856146` | - | 0 | 0 | 0C / 0H | 0.0 | [official--latest__affab2856146.cdx.json.gz](./current/official--latest__affab2856146.cdx.json.gz) |
+| official | `latest` | `2f32b48525df` | - | 0 | 0 | 0C / 0H | 0.0 | [official--latest__2f32b48525df.cdx.json.gz](./current/official--latest__2f32b48525df.cdx.json.gz) |
+| official | `26.12.2` | `2f32b48525df` | - | 0 | 0 | 0C / 0H | 0.0 | [official--26.12.2__2f32b48525df.cdx.json.gz](./current/official--26.12.2__2f32b48525df.cdx.json.gz) |
 | official | `26.12.1` | `affab2856146` | - | 0 | 0 | 0C / 0H | 0.0 | [official--26.12.1__affab2856146.cdx.json.gz](./current/official--26.12.1__affab2856146.cdx.json.gz) |
-| official | `26.11.25` | `be390017488c` | ubuntu 22.04 | 4568 | 0 | 3C / 25H | 100.0 | [official--26.11.25__be390017488c.cdx.json.gz](./current/official--26.11.25__be390017488c.cdx.json.gz) |
-| official | `26.11.24` | `d52f07052da2` | ubuntu 22.04 | 4568 | 0 | 3C / 25H | 100.0 | [official--26.11.24__d52f07052da2.cdx.json.gz](./current/official--26.11.24__d52f07052da2.cdx.json.gz) |
-| official | `26.11.23` | `d4a5dd3f2af9` | ubuntu 22.04 | 4568 | 0 | 3C / 25H | 100.0 | [official--26.11.23__d4a5dd3f2af9.cdx.json.gz](./current/official--26.11.23__d4a5dd3f2af9.cdx.json.gz) |
-| official | `26.11.22` | `6fa2cab8caac` | ubuntu 22.04 | 4568 | 0 | 3C / 25H | 100.0 | [official--26.11.22__6fa2cab8caac.cdx.json.gz](./current/official--26.11.22__6fa2cab8caac.cdx.json.gz) |
-| official | `26.11.21` | `35b34b7cfb07` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--26.11.21__35b34b7cfb07.cdx.json.gz](./current/official--26.11.21__35b34b7cfb07.cdx.json.gz) |
-| official | `26.11.20` | `77d6bb084f58` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--26.11.20__77d6bb084f58.cdx.json.gz](./current/official--26.11.20__77d6bb084f58.cdx.json.gz) |
-| official | `26.11.19` | `f22bc995069e` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--26.11.19__f22bc995069e.cdx.json.gz](./current/official--26.11.19__f22bc995069e.cdx.json.gz) |
-| official | `26.11.18` | `9814823551af` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--26.11.18__9814823551af.cdx.json.gz](./current/official--26.11.18__9814823551af.cdx.json.gz) |
+| official | `26.11.26` | `f18a8bdb645f` | ubuntu 22.04 | 4568 | 0 | 3C / 22H | 100.0 | [official--26.11.26__f18a8bdb645f.cdx.json.gz](./current/official--26.11.26__f18a8bdb645f.cdx.json.gz) |
+| official | `26.11.25` | `be390017488c` | ubuntu 22.04 | 4568 | 0 | 3C / 22H | 100.0 | [official--26.11.25__be390017488c.cdx.json.gz](./current/official--26.11.25__be390017488c.cdx.json.gz) |
+| official | `26.11.24` | `d52f07052da2` | ubuntu 22.04 | 4568 | 0 | 3C / 22H | 100.0 | [official--26.11.24__d52f07052da2.cdx.json.gz](./current/official--26.11.24__d52f07052da2.cdx.json.gz) |
+| official | `26.11.23` | `d4a5dd3f2af9` | ubuntu 22.04 | 4568 | 0 | 3C / 22H | 100.0 | [official--26.11.23__d4a5dd3f2af9.cdx.json.gz](./current/official--26.11.23__d4a5dd3f2af9.cdx.json.gz) |
+| official | `26.11.22` | `6fa2cab8caac` | ubuntu 22.04 | 4568 | 0 | 3C / 22H | 100.0 | [official--26.11.22__6fa2cab8caac.cdx.json.gz](./current/official--26.11.22__6fa2cab8caac.cdx.json.gz) |
+| official | `26.11.21` | `35b34b7cfb07` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--26.11.21__35b34b7cfb07.cdx.json.gz](./current/official--26.11.21__35b34b7cfb07.cdx.json.gz) |
+| official | `26.11.20` | `77d6bb084f58` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--26.11.20__77d6bb084f58.cdx.json.gz](./current/official--26.11.20__77d6bb084f58.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `26.11.17` | `fcb96d75f45f` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--26.11.17__fcb96d75f45f.cdx.json.gz](./archive/official--26.11.17__fcb96d75f45f.cdx.json.gz) |
-| official | `26.11.16` | `262e17d74660` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--26.11.16__262e17d74660.cdx.json.gz](./archive/official--26.11.16__262e17d74660.cdx.json.gz) |
-| official | `26.10.35` | `d570403b2d2b` | ubuntu 22.04 | 4568 | 0 | 3C / 25H | 100.0 | [official--26.10.35__d570403b2d2b.cdx.json.gz](./archive/official--26.10.35__d570403b2d2b.cdx.json.gz) |
-| official | `26.10.34` | `4205803a58ed` | ubuntu 22.04 | 4568 | 0 | 3C / 25H | 100.0 | [official--26.10.34__4205803a58ed.cdx.json.gz](./archive/official--26.10.34__4205803a58ed.cdx.json.gz) |
-| official | `26.10.33` | `8b0131bb922c` | ubuntu 22.04 | 4568 | 0 | 3C / 25H | 100.0 | [official--26.10.33__8b0131bb922c.cdx.json.gz](./archive/official--26.10.33__8b0131bb922c.cdx.json.gz) |
-| official | `26.10.32` | `0aa65429050c` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--26.10.32__0aa65429050c.cdx.json.gz](./archive/official--26.10.32__0aa65429050c.cdx.json.gz) |
-| official | `26.10.31` | `a93815fb39ef` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--26.10.31__a93815fb39ef.cdx.json.gz](./archive/official--26.10.31__a93815fb39ef.cdx.json.gz) |
-| official | `latest` | `77d6bb084f58` | ubuntu 22.04 | 4568 | 0 | 3C / 43H | 100.0 | [official--latest__77d6bb084f58.cdx.json.gz](./archive/official--latest__77d6bb084f58.cdx.json.gz) |
+| official | `26.11.19` | `f22bc995069e` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--26.11.19__f22bc995069e.cdx.json.gz](./archive/official--26.11.19__f22bc995069e.cdx.json.gz) |
+| official | `26.11.18` | `9814823551af` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--26.11.18__9814823551af.cdx.json.gz](./archive/official--26.11.18__9814823551af.cdx.json.gz) |
+| official | `26.11.17` | `fcb96d75f45f` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--26.11.17__fcb96d75f45f.cdx.json.gz](./archive/official--26.11.17__fcb96d75f45f.cdx.json.gz) |
+| official | `26.11.16` | `262e17d74660` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--26.11.16__262e17d74660.cdx.json.gz](./archive/official--26.11.16__262e17d74660.cdx.json.gz) |
+| official | `26.10.35` | `d570403b2d2b` | ubuntu 22.04 | 4568 | 0 | 3C / 22H | 100.0 | [official--26.10.35__d570403b2d2b.cdx.json.gz](./archive/official--26.10.35__d570403b2d2b.cdx.json.gz) |
+| official | `26.10.34` | `4205803a58ed` | ubuntu 22.04 | 4568 | 0 | 3C / 22H | 100.0 | [official--26.10.34__4205803a58ed.cdx.json.gz](./archive/official--26.10.34__4205803a58ed.cdx.json.gz) |
+| official | `26.10.33` | `8b0131bb922c` | ubuntu 22.04 | 4568 | 0 | 3C / 22H | 100.0 | [official--26.10.33__8b0131bb922c.cdx.json.gz](./archive/official--26.10.33__8b0131bb922c.cdx.json.gz) |
+| official | `26.10.32` | `0aa65429050c` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--26.10.32__0aa65429050c.cdx.json.gz](./archive/official--26.10.32__0aa65429050c.cdx.json.gz) |
+| official | `26.10.31` | `a93815fb39ef` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--26.10.31__a93815fb39ef.cdx.json.gz](./archive/official--26.10.31__a93815fb39ef.cdx.json.gz) |
+| official | `latest` | `77d6bb084f58` | ubuntu 22.04 | 4568 | 0 | 3C / 36H | 100.0 | [official--latest__77d6bb084f58.cdx.json.gz](./archive/official--latest__77d6bb084f58.cdx.json.gz) |
+| official | `latest` | `affab2856146` | - | 0 | 0 | 0C / 0H | 0.0 | [official--latest__affab2856146.cdx.json.gz](./archive/official--latest__affab2856146.cdx.json.gz) |

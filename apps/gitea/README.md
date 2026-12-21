@@ -7,7 +7,7 @@ Painless self-hosted all-in-one Git service, package registry, and CI runner hos
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-20T11:25:51+00:00
+- **Last Updated:** 2026-12-21T13:00:38+00:00
 
 ## VEX Exclusions
 
@@ -18,7 +18,7 @@ Per-container VEX statements for `Gitea` live alongside these SBOMs in [`vex.ope
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `latest` | `8eb9c08f8a29` | alpine 3.24.4 | 939 | 0 | 0C / 3H | 22.1 | [official--latest__8eb9c08f8a29.cdx.json.gz](./current/official--latest__8eb9c08f8a29.cdx.json.gz) |
-| official | `1.22` | `dfc61e347c8b` | alpine 3.20.3 | 982 | 4 | 48C / 186H | 100.0 | [official--1.22__dfc61e347c8b.cdx.json.gz](./current/official--1.22__dfc61e347c8b.cdx.json.gz) |
+| official | `1.22` | `dfc61e347c8b` | alpine 3.20.3 | 982 | 4 | 48C / 188H | 100.0 | [official--1.22__dfc61e347c8b.cdx.json.gz](./current/official--1.22__dfc61e347c8b.cdx.json.gz) |
 | official | `28.5.0` | `8eb9c08f8a29` | alpine 3.24.4 | 939 | 0 | 0C / 3H | 22.1 | [official--28.5.0__8eb9c08f8a29.cdx.json.gz](./current/official--28.5.0__8eb9c08f8a29.cdx.json.gz) |
 | official | `28.4.0` | `1565a01ff935` | alpine 3.24.4 | 940 | 0 | 0C / 31H | 100.0 | [official--28.4.0__1565a01ff935.cdx.json.gz](./current/official--28.4.0__1565a01ff935.cdx.json.gz) |
 | official | `28.3.0` | `411af83e9be7` | alpine 3.24.3 | 940 | 2 | 2C / 38H | 100.0 | [official--28.3.0__411af83e9be7.cdx.json.gz](./current/official--28.3.0__411af83e9be7.cdx.json.gz) |
@@ -33,5 +33,5 @@ Per-container VEX statements for `Gitea` live alongside these SBOMs in [`vex.ope
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `1.27.1` | `b64126cf5c3f` | alpine 3.24.1 | 973 | 2 | 16C / 105H | 100.0 | [official--1.27.1__b64126cf5c3f.cdx.json.gz](./archive/official--1.27.1__b64126cf5c3f.cdx.json.gz) |
-| official | `1.27.0` | `7b58541345f5` | alpine 3.24.1 | 973 | 3 | 15C / 98H | 100.0 | [official--1.27.0__7b58541345f5.cdx.json.gz](./archive/official--1.27.0__7b58541345f5.cdx.json.gz) |
+| official | `1.27.0` | `7b58541345f5` | alpine 3.24.1 | 973 | 3 | 10C / 68H | 100.0 | [official--1.27.0__7b58541345f5.cdx.json.gz](./archive/official--1.27.0__7b58541345f5.cdx.json.gz) |
 | official | `latest` | `1565a01ff935` | alpine 3.24.4 | 940 | 0 | 0C / 31H | 100.0 | [official--latest__1565a01ff935.cdx.json.gz](./archive/official--latest__1565a01ff935.cdx.json.gz) |

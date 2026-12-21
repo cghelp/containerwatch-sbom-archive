@@ -5,10 +5,10 @@
     "apps_count": 102,
     "apps_with_sboms": 102,
     "current_sboms": 966,
-    "archived_sboms": 367,
+    "archived_sboms": 380,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 11,
+    "new_files_written": 13,
     "files_moved_to_archive": 15,
     "current_limit": 10
   },
@@ -50,7 +50,7 @@
       "name": "Audiobookshelf",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 8,
+      "archived_count": 11,
       "vex_statement_count": 0
     },
     {
@@ -362,7 +362,7 @@
       "name": "Keycloak",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -578,7 +578,7 @@
       "name": "Pi-hole",
       "category": "Networking & DNS",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -778,7 +778,7 @@
       "name": "Vaultwarden",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {

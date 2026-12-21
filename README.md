@@ -17,9 +17,9 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 
 - **Tracked Applications:** 102 (102 with exported SBOMs)
 - **Current SBOMs (`current/`):** 966
-- **Historical SBOMs (`archive/`):** 367
+- **Historical SBOMs (`archive/`):** 380
 - **Apps with Active VEX Statements:** 0
-- **Last Exported:** 2026-12-20T11:25:51+00:00
+- **Last Exported:** 2026-12-21T13:00:38+00:00
 
 ## Applications
 
@@ -29,14 +29,14 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [AdGuard Home](./apps/adguard-home/README.md) | Networking & DNS | 10 | 5 | [placeholder](./apps/adguard-home/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/adguard-home/) |
 | [Prometheus Alertmanager](./apps/alertmanager/README.md) | Monitoring & Observability | 10 | 1 | [placeholder](./apps/alertmanager/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/alertmanager/) |
 | [Alpine Linux](./apps/alpine/README.md) | Base Images & Runtimes | 10 | 1 | [placeholder](./apps/alpine/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/alpine/) |
-| [Audiobookshelf](./apps/audiobookshelf/README.md) | Media & Streaming | 10 | 1 | [placeholder](./apps/audiobookshelf/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/audiobookshelf/) |
+| [Audiobookshelf](./apps/audiobookshelf/README.md) | Media & Streaming | 10 | 3 | [placeholder](./apps/audiobookshelf/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/audiobookshelf/) |
 | [Authelia](./apps/authelia/README.md) | Security & Identity | 10 | 1 | [placeholder](./apps/authelia/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/authelia/) |
 | [Authentik](./apps/authentik/README.md) | Security & Identity | 10 | 3 | [placeholder](./apps/authentik/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/authentik/) |
 | [Beszel](./apps/beszel/README.md) | Monitoring & Observability | 10 | 1 | [placeholder](./apps/beszel/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/beszel/) |
 | [BookStack](./apps/bookstack/README.md) | Productivity & Notes | 10 | 5 | [placeholder](./apps/bookstack/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/bookstack/) |
 | [BusyBox](./apps/busybox/README.md) | Base Images & Runtimes | 10 | 1 | [placeholder](./apps/busybox/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/busybox/) |
 | [Caddy](./apps/caddy/README.md) | Networking & Reverse Proxy | 10 | 1 | [placeholder](./apps/caddy/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/caddy/) |
-| [ClickHouse](./apps/clickhouse/README.md) | Databases | 10 | 8 | [placeholder](./apps/clickhouse/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/clickhouse/) |
+| [ClickHouse](./apps/clickhouse/README.md) | Databases | 10 | 11 | [placeholder](./apps/clickhouse/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/clickhouse/) |
 | [Cloudflare Tunnel (cloudflared)](./apps/cloudflared/README.md) | Networking & VPN | 10 | 3 | [placeholder](./apps/cloudflared/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/cloudflared/) |
 | [code-server (VS Code)](./apps/code-server/README.md) | Developer Tools | 10 | 5 | [placeholder](./apps/code-server/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/code-server/) |
 | [CoreDNS](./apps/coredns/README.md) | Networking & DNS | 10 | 1 | [placeholder](./apps/coredns/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/coredns/) |
@@ -68,7 +68,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [Jellyseerr](./apps/jellyseerr/README.md) | Media & Streaming | 10 | 1 | [placeholder](./apps/jellyseerr/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/jellyseerr/) |
 | [Jenkins](./apps/jenkins/README.md) | Developer Tools | 5 | 0 | [placeholder](./apps/jenkins/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/jenkins/) |
 | [Apache Kafka](./apps/kafka/README.md) | Messaging & Streaming | 10 | 1 | [placeholder](./apps/kafka/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/kafka/) |
-| [Keycloak](./apps/keycloak/README.md) | Security & Identity | 10 | 1 | [placeholder](./apps/keycloak/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/keycloak/) |
+| [Keycloak](./apps/keycloak/README.md) | Security & Identity | 10 | 3 | [placeholder](./apps/keycloak/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/keycloak/) |
 | [Komodo](./apps/komodo/README.md) | Container Management | 10 | 1 | [placeholder](./apps/komodo/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/komodo/) |
 | [Grafana Loki](./apps/loki/README.md) | Monitoring & Observability | 4 | 0 | [placeholder](./apps/loki/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/loki/) |
 | [MariaDB](./apps/mariadb/README.md) | Databases | 10 | 4 | [placeholder](./apps/mariadb/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/mariadb/) |
@@ -95,7 +95,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [Overseerr](./apps/overseerr/README.md) | Media & Streaming | 1 | 0 | [placeholder](./apps/overseerr/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/overseerr/) |
 | [Paperless-ngx](./apps/paperless-ngx/README.md) | Document Management | 10 | 6 | [placeholder](./apps/paperless-ngx/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/paperless-ngx/) |
 | [PHP](./apps/php/README.md) | Base Images & Runtimes | 7 | 0 | [placeholder](./apps/php/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/php/) |
-| [Pi-hole](./apps/pihole/README.md) | Networking & DNS | 10 | 1 | [placeholder](./apps/pihole/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/pihole/) |
+| [Pi-hole](./apps/pihole/README.md) | Networking & DNS | 10 | 3 | [placeholder](./apps/pihole/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/pihole/) |
 | [Plex Media Server](./apps/plex/README.md) | Media & Streaming | 10 | 7 | [placeholder](./apps/plex/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/plex/) |
 | [Portainer CE](./apps/portainer/README.md) | Container Management | 10 | 9 | [placeholder](./apps/portainer/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/portainer/) |
 | [PostgreSQL](./apps/postgres/README.md) | Databases | 10 | 6 | [placeholder](./apps/postgres/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/postgres/) |
@@ -120,7 +120,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [Uptime Kuma](./apps/uptime-kuma/README.md) | Monitoring & Observability | 10 | 2 | [placeholder](./apps/uptime-kuma/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/uptime-kuma/) |
 | [Valkey](./apps/valkey/README.md) | Databases | 10 | 1 | [placeholder](./apps/valkey/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/valkey/) |
 | [HashiCorp Vault](./apps/vault/README.md) | Security & Identity | 10 | 1 | [placeholder](./apps/vault/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/vault/) |
-| [Vaultwarden](./apps/vaultwarden/README.md) | Security & Identity | 10 | 1 | [placeholder](./apps/vaultwarden/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/vaultwarden/) |
+| [Vaultwarden](./apps/vaultwarden/README.md) | Security & Identity | 10 | 5 | [placeholder](./apps/vaultwarden/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/vaultwarden/) |
 | [VictoriaMetrics](./apps/victoria-metrics/README.md) | Monitoring & Observability | 10 | 1 | [placeholder](./apps/victoria-metrics/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/victoria-metrics/) |
 | [wg-easy (WireGuard)](./apps/wg-easy/README.md) | Networking & VPN | 10 | 1 | [placeholder](./apps/wg-easy/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/wg-easy/) |
 | [Wiki.js](./apps/wikijs/README.md) | Productivity & Notes | 10 | 1 | [placeholder](./apps/wikijs/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/wikijs/) |

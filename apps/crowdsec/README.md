@@ -7,7 +7,7 @@ Collaborative behavior-based intrusion prevention and threat intelligence engine
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-21T13:00:38+00:00
+- **Last Updated:** 2026-12-22T13:00:55+00:00
 
 ## VEX Exclusions
 
@@ -26,10 +26,10 @@ Per-container VEX statements for `CrowdSec` live alongside these SBOMs in [`vex.
 | official | `v1.7.7` | `e1c2bec3ee47` | alpine 3.21.6 | 1641 | 0 | 20C / 91H | 100.0 | [official--v1.7.7__e1c2bec3ee47.cdx.json.gz](./current/official--v1.7.7__e1c2bec3ee47.cdx.json.gz) |
 | official | `v1.7.6` | `59d77a57d600` | alpine 3.21.5 | 1641 | 0 | 22C / 97H | 100.0 | [official--v1.7.6__59d77a57d600.cdx.json.gz](./current/official--v1.7.6__59d77a57d600.cdx.json.gz) |
 | official | `v1.7.4` | `fff4b101f8a3` | alpine 3.21.5 | 1639 | 0 | 22C / 98H | 100.0 | [official--v1.7.4__fff4b101f8a3.cdx.json.gz](./current/official--v1.7.4__fff4b101f8a3.cdx.json.gz) |
-| official | `v1.7.3` | `9bc1a69b1db5` | alpine 3.21.5 | 1627 | 0 | 22C / 102H | 100.0 | [official--v1.7.3__9bc1a69b1db5.cdx.json.gz](./current/official--v1.7.3__9bc1a69b1db5.cdx.json.gz) |
+| official | `v1.7.3` | `9bc1a69b1db5` | alpine 3.21.5 | 1627 | 0 | 22C / 103H | 100.0 | [official--v1.7.3__9bc1a69b1db5.cdx.json.gz](./current/official--v1.7.3__9bc1a69b1db5.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `v1.7.2` | `9636e97f0876` | alpine 3.21.5 | 1627 | 0 | 22C / 102H | 100.0 | [official--v1.7.2__9636e97f0876.cdx.json.gz](./archive/official--v1.7.2__9636e97f0876.cdx.json.gz) |
+| official | `v1.7.2` | `9636e97f0876` | alpine 3.21.5 | 1627 | 0 | 22C / 103H | 100.0 | [official--v1.7.2__9636e97f0876.cdx.json.gz](./archive/official--v1.7.2__9636e97f0876.cdx.json.gz) |

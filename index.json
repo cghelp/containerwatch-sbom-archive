@@ -4,12 +4,12 @@
   "totals": {
     "apps_count": 102,
     "apps_with_sboms": 102,
-    "current_sboms": 966,
-    "archived_sboms": 380,
+    "current_sboms": 967,
+    "archived_sboms": 410,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 13,
-    "files_moved_to_archive": 15,
+    "new_files_written": 31,
+    "files_moved_to_archive": 33,
     "current_limit": 10
   },
   "apps": [
@@ -26,7 +26,7 @@
       "name": "AdGuard Home",
       "category": "Networking & DNS",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 7,
       "vex_statement_count": 0
     },
     {
@@ -82,7 +82,7 @@
       "name": "BookStack",
       "category": "Productivity & Notes",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 6,
       "vex_statement_count": 0
     },
     {
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 11,
+      "archived_count": 14,
       "vex_statement_count": 0
     },
     {
@@ -258,7 +258,7 @@
       "name": "Grafana",
       "category": "Monitoring & Observability",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 9,
       "vex_statement_count": 0
     },
     {
@@ -298,7 +298,7 @@
       "name": "Immich",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 4,
       "vex_statement_count": 0
     },
     {
@@ -377,7 +377,7 @@
       "slug": "loki",
       "name": "Grafana Loki",
       "category": "Monitoring & Observability",
-      "current_count": 4,
+      "current_count": 5,
       "archived_count": 0,
       "vex_statement_count": 0
     },
@@ -434,7 +434,7 @@
       "name": "MySQL",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -442,7 +442,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 42,
+      "archived_count": 44,
       "vex_statement_count": 0
     },
     {
@@ -562,7 +562,7 @@
       "name": "Paperless-ngx",
       "category": "Document Management",
       "current_count": 10,
-      "archived_count": 6,
+      "archived_count": 8,
       "vex_statement_count": 0
     },
     {
@@ -586,7 +586,7 @@
       "name": "Plex Media Server",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 7,
+      "archived_count": 10,
       "vex_statement_count": 0
     },
     {
@@ -618,7 +618,7 @@
       "name": "Prowlarr",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 4,
       "vex_statement_count": 0
     },
     {
@@ -762,7 +762,7 @@
       "name": "Valkey",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -770,7 +770,7 @@
       "name": "HashiCorp Vault",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -826,7 +826,7 @@
       "name": "ZITADEL",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 2,
       "vex_statement_count": 0
     }
   ]

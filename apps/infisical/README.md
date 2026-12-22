@@ -7,7 +7,7 @@ Open-source secret management platform for syncing environment secrets.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-21T13:00:38+00:00
+- **Last Updated:** 2026-12-22T13:00:55+00:00
 
 ## VEX Exclusions
 
@@ -17,21 +17,21 @@ Per-container VEX statements for `Infisical` live alongside these SBOMs in [`vex
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `ae50f2375ad3` | debian 13.8 | 8681 | 1 | 6C / 88H | 100.0 | [official--latest__ae50f2375ad3.cdx.json.gz](./current/official--latest__ae50f2375ad3.cdx.json.gz) |
-| official | `v0.167.29` | `ae50f2375ad3` | debian 13.8 | 8681 | 1 | 6C / 88H | 100.0 | [official--v0.167.29__ae50f2375ad3.cdx.json.gz](./current/official--v0.167.29__ae50f2375ad3.cdx.json.gz) |
-| official | `v0.167.28` | `2049794c82c5` | debian 13.7 | 8681 | 1 | 6C / 113H | 100.0 | [official--v0.167.28__2049794c82c5.cdx.json.gz](./current/official--v0.167.28__2049794c82c5.cdx.json.gz) |
-| official | `v0.167.27` | `64cc624f2fac` | debian 13.7 | 8681 | 1 | 6C / 113H | 100.0 | [official--v0.167.27__64cc624f2fac.cdx.json.gz](./current/official--v0.167.27__64cc624f2fac.cdx.json.gz) |
-| official | `v0.167.26` | `08f2732b913d` | debian 13.7 | 8681 | 1 | 7C / 115H | 100.0 | [official--v0.167.26__08f2732b913d.cdx.json.gz](./current/official--v0.167.26__08f2732b913d.cdx.json.gz) |
-| official | `v0.167.25` | `7ef5ec615eee` | debian 13.7 | 8681 | 1 | 7C / 115H | 100.0 | [official--v0.167.25__7ef5ec615eee.cdx.json.gz](./current/official--v0.167.25__7ef5ec615eee.cdx.json.gz) |
-| official | `v0.167.24` | `c48cd1d2e451` | debian 13.7 | 8681 | 1 | 7C / 115H | 100.0 | [official--v0.167.24__c48cd1d2e451.cdx.json.gz](./current/official--v0.167.24__c48cd1d2e451.cdx.json.gz) |
-| official | `v0.167.23` | `58bde0cc8953` | debian 13.7 | 8681 | 1 | 7C / 115H | 100.0 | [official--v0.167.23__58bde0cc8953.cdx.json.gz](./current/official--v0.167.23__58bde0cc8953.cdx.json.gz) |
-| official | `v0.167.22` | `c7b2c43df4e2` | debian 13.7 | 8681 | 1 | 7C / 115H | 100.0 | [official--v0.167.22__c7b2c43df4e2.cdx.json.gz](./current/official--v0.167.22__c7b2c43df4e2.cdx.json.gz) |
-| official | `v0.167.21` | `c9877b7672aa` | debian 13.7 | 8681 | 1 | 7C / 115H | 100.0 | [official--v0.167.21__c9877b7672aa.cdx.json.gz](./current/official--v0.167.21__c9877b7672aa.cdx.json.gz) |
+| official | `latest` | `ae50f2375ad3` | debian 13.8 | 8681 | 1 | 14C / 119H | 100.0 | [official--latest__ae50f2375ad3.cdx.json.gz](./current/official--latest__ae50f2375ad3.cdx.json.gz) |
+| official | `v0.167.29` | `ae50f2375ad3` | debian 13.8 | 8681 | 1 | 14C / 119H | 100.0 | [official--v0.167.29__ae50f2375ad3.cdx.json.gz](./current/official--v0.167.29__ae50f2375ad3.cdx.json.gz) |
+| official | `v0.167.28` | `2049794c82c5` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.28__2049794c82c5.cdx.json.gz](./current/official--v0.167.28__2049794c82c5.cdx.json.gz) |
+| official | `v0.167.27` | `64cc624f2fac` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.27__64cc624f2fac.cdx.json.gz](./current/official--v0.167.27__64cc624f2fac.cdx.json.gz) |
+| official | `v0.167.26` | `08f2732b913d` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.26__08f2732b913d.cdx.json.gz](./current/official--v0.167.26__08f2732b913d.cdx.json.gz) |
+| official | `v0.167.25` | `7ef5ec615eee` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.25__7ef5ec615eee.cdx.json.gz](./current/official--v0.167.25__7ef5ec615eee.cdx.json.gz) |
+| official | `v0.167.24` | `c48cd1d2e451` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.24__c48cd1d2e451.cdx.json.gz](./current/official--v0.167.24__c48cd1d2e451.cdx.json.gz) |
+| official | `v0.167.23` | `58bde0cc8953` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.23__58bde0cc8953.cdx.json.gz](./current/official--v0.167.23__58bde0cc8953.cdx.json.gz) |
+| official | `v0.167.22` | `c7b2c43df4e2` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.22__c7b2c43df4e2.cdx.json.gz](./current/official--v0.167.22__c7b2c43df4e2.cdx.json.gz) |
+| official | `v0.167.21` | `c9877b7672aa` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.21__c9877b7672aa.cdx.json.gz](./current/official--v0.167.21__c9877b7672aa.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `v0.167.20` | `15bd1b652959` | debian 13.7 | 8681 | 1 | 7C / 115H | 100.0 | [official--v0.167.20__15bd1b652959.cdx.json.gz](./archive/official--v0.167.20__15bd1b652959.cdx.json.gz) |
+| official | `v0.167.20` | `15bd1b652959` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--v0.167.20__15bd1b652959.cdx.json.gz](./archive/official--v0.167.20__15bd1b652959.cdx.json.gz) |
 | official | `v0.167.19` | `8f173e639ab2` | debian 13.7 | 8681 | 1 | 7C / 115H | 100.0 | [official--v0.167.19__8f173e639ab2.cdx.json.gz](./archive/official--v0.167.19__8f173e639ab2.cdx.json.gz) |
-| official | `latest` | `2049794c82c5` | debian 13.7 | 8681 | 1 | 6C / 113H | 100.0 | [official--latest__2049794c82c5.cdx.json.gz](./archive/official--latest__2049794c82c5.cdx.json.gz) |
+| official | `latest` | `2049794c82c5` | debian 13.7 | 8681 | 0 | 0C / 0H | 0.0 | [official--latest__2049794c82c5.cdx.json.gz](./archive/official--latest__2049794c82c5.cdx.json.gz) |

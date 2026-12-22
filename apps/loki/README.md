@@ -7,7 +7,7 @@ Horizontally scalable, Prometheus-inspired log aggregation system.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-21T13:00:38+00:00
+- **Last Updated:** 2026-12-22T13:00:55+00:00
 
 ## VEX Exclusions
 
@@ -19,8 +19,9 @@ Per-container VEX statements for `Grafana Loki` live alongside these SBOMs in [`
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `latest` | `a553c31d41eb` | debian 13.8 | 1316 | 0 | 0C / 3H | 23.6 | [official--latest__a553c31d41eb.cdx.json.gz](./current/official--latest__a553c31d41eb.cdx.json.gz) |
 | official | `3.7.11` | `a553c31d41eb` | debian 13.8 | 1316 | 0 | 0C / 3H | 23.6 | [official--3.7.11__a553c31d41eb.cdx.json.gz](./current/official--3.7.11__a553c31d41eb.cdx.json.gz) |
+| official | `3.6.24` | `19f3260915dd` | debian 13.8 | 1318 | 0 | 0C / 3H | 22.6 | [official--3.6.24__19f3260915dd.cdx.json.gz](./current/official--3.6.24__19f3260915dd.cdx.json.gz) |
 | official | `3.6.23` | `06ba0a867cb6` | debian 13.8 | 1318 | 0 | 0C / 4H | 29.1 | [official--3.6.23__06ba0a867cb6.cdx.json.gz](./current/official--3.6.23__06ba0a867cb6.cdx.json.gz) |
-| official | `3.6.22` | `e0ad37e08174` | debian 13.7 | 1318 | 0 | 0C / 4H | 29.1 | [official--3.6.22__e0ad37e08174.cdx.json.gz](./current/official--3.6.22__e0ad37e08174.cdx.json.gz) |
+| official | `3.6.22` | `e0ad37e08174` | debian 13.7 | 1318 | 0 | 0C / 0H | 0.0 | [official--3.6.22__e0ad37e08174.cdx.json.gz](./current/official--3.6.22__e0ad37e08174.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 

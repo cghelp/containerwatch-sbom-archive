@@ -7,7 +7,7 @@ Official PHP-FPM Alpine runtime images for web applications.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-21T13:00:38+00:00
+- **Last Updated:** 2026-12-22T13:00:55+00:00
 
 ## VEX Exclusions
 
@@ -17,13 +17,13 @@ Per-container VEX statements for `PHP` live alongside these SBOMs in [`vex.openv
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| fpm-alpine | `8.6.0-fpm-alpine` | `176d9aa76256` | alpine 3.25.1 | 324 | 0 | 0C / 4H | 31.6 | [fpm-alpine--8.6.0-fpm-alpine__176d9aa76256.cdx.json.gz](./current/fpm-alpine--8.6.0-fpm-alpine__176d9aa76256.cdx.json.gz) |
-| fpm-alpine | `8.5.13-fpm-alpine` | `ebb8e8201fcc` | alpine 3.25.1 | 336 | 0 | 0C / 4H | 31.6 | [fpm-alpine--8.5.13-fpm-alpine__ebb8e8201fcc.cdx.json.gz](./current/fpm-alpine--8.5.13-fpm-alpine__ebb8e8201fcc.cdx.json.gz) |
-| fpm-alpine | `8.4.28-fpm-alpine` | `8a40d770a956` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 31.6 | [fpm-alpine--8.4.28-fpm-alpine__8a40d770a956.cdx.json.gz](./current/fpm-alpine--8.4.28-fpm-alpine__8a40d770a956.cdx.json.gz) |
-| fpm-alpine | `8.4-fpm-alpine` | `8a40d770a956` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 31.6 | [fpm-alpine--8.4-fpm-alpine__8a40d770a956.cdx.json.gz](./current/fpm-alpine--8.4-fpm-alpine__8a40d770a956.cdx.json.gz) |
-| fpm-alpine | `8.3.37-fpm-alpine` | `3c9d9bd197c3` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 31.6 | [fpm-alpine--8.3.37-fpm-alpine__3c9d9bd197c3.cdx.json.gz](./current/fpm-alpine--8.3.37-fpm-alpine__3c9d9bd197c3.cdx.json.gz) |
-| fpm-alpine | `8.3-fpm-alpine` | `3c9d9bd197c3` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 31.6 | [fpm-alpine--8.3-fpm-alpine__3c9d9bd197c3.cdx.json.gz](./current/fpm-alpine--8.3-fpm-alpine__3c9d9bd197c3.cdx.json.gz) |
-| fpm-alpine | `8.2.36-fpm-alpine` | `5775edd82ead` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 31.6 | [fpm-alpine--8.2.36-fpm-alpine__5775edd82ead.cdx.json.gz](./current/fpm-alpine--8.2.36-fpm-alpine__5775edd82ead.cdx.json.gz) |
+| fpm-alpine | `8.6.0-fpm-alpine` | `176d9aa76256` | alpine 3.25.1 | 324 | 0 | 0C / 4H | 32.8 | [fpm-alpine--8.6.0-fpm-alpine__176d9aa76256.cdx.json.gz](./current/fpm-alpine--8.6.0-fpm-alpine__176d9aa76256.cdx.json.gz) |
+| fpm-alpine | `8.5.13-fpm-alpine` | `ebb8e8201fcc` | alpine 3.25.1 | 336 | 0 | 0C / 4H | 32.8 | [fpm-alpine--8.5.13-fpm-alpine__ebb8e8201fcc.cdx.json.gz](./current/fpm-alpine--8.5.13-fpm-alpine__ebb8e8201fcc.cdx.json.gz) |
+| fpm-alpine | `8.4.28-fpm-alpine` | `8a40d770a956` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 32.8 | [fpm-alpine--8.4.28-fpm-alpine__8a40d770a956.cdx.json.gz](./current/fpm-alpine--8.4.28-fpm-alpine__8a40d770a956.cdx.json.gz) |
+| fpm-alpine | `8.4-fpm-alpine` | `8a40d770a956` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 32.8 | [fpm-alpine--8.4-fpm-alpine__8a40d770a956.cdx.json.gz](./current/fpm-alpine--8.4-fpm-alpine__8a40d770a956.cdx.json.gz) |
+| fpm-alpine | `8.3.37-fpm-alpine` | `3c9d9bd197c3` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 32.8 | [fpm-alpine--8.3.37-fpm-alpine__3c9d9bd197c3.cdx.json.gz](./current/fpm-alpine--8.3.37-fpm-alpine__3c9d9bd197c3.cdx.json.gz) |
+| fpm-alpine | `8.3-fpm-alpine` | `3c9d9bd197c3` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 32.8 | [fpm-alpine--8.3-fpm-alpine__3c9d9bd197c3.cdx.json.gz](./current/fpm-alpine--8.3-fpm-alpine__3c9d9bd197c3.cdx.json.gz) |
+| fpm-alpine | `8.2.36-fpm-alpine` | `5775edd82ead` | alpine 3.25.1 | 338 | 0 | 0C / 4H | 32.8 | [fpm-alpine--8.2.36-fpm-alpine__5775edd82ead.cdx.json.gz](./current/fpm-alpine--8.2.36-fpm-alpine__5775edd82ead.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 

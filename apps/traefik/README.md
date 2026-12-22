@@ -7,7 +7,7 @@ Cloud-native application proxy and reverse proxy for Docker and Kubernetes workl
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-21T13:00:38+00:00
+- **Last Updated:** 2026-12-22T13:00:55+00:00
 
 ## VEX Exclusions
 
@@ -18,7 +18,7 @@ Per-container VEX statements for `Traefik Proxy` live alongside these SBOMs in [
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `latest` | `46854f008e3e` | alpine 3.25.0 | 1193 | 0 | 0C / 5H | 33.5 | [official--latest__46854f008e3e.cdx.json.gz](./current/official--latest__46854f008e3e.cdx.json.gz) |
-| official | `v3.2` | `684cb01614fc` | alpine 3.21.2 | 1178 | 1 | 35C / 115H | 100.0 | [official--v3.2__684cb01614fc.cdx.json.gz](./current/official--v3.2__684cb01614fc.cdx.json.gz) |
+| official | `v3.2` | `684cb01614fc` | alpine 3.21.2 | 1178 | 1 | 36C / 116H | 100.0 | [official--v3.2__684cb01614fc.cdx.json.gz](./current/official--v3.2__684cb01614fc.cdx.json.gz) |
 | official | `v2.11` | `1001bec39ba9` | alpine 3.25.0 | 1204 | 0 | 1C / 14H | 99.3 | [official--v2.11__1001bec39ba9.cdx.json.gz](./current/official--v2.11__1001bec39ba9.cdx.json.gz) |
 | official | `v3.8.2` | `46854f008e3e` | alpine 3.25.0 | 1193 | 0 | 0C / 5H | 33.5 | [official--v3.8.2__46854f008e3e.cdx.json.gz](./current/official--v3.8.2__46854f008e3e.cdx.json.gz) |
 | official | `3.8.2` | `46854f008e3e` | alpine 3.25.0 | 1193 | 0 | 0C / 5H | 33.5 | [official--3.8.2__46854f008e3e.cdx.json.gz](./current/official--3.8.2__46854f008e3e.cdx.json.gz) |

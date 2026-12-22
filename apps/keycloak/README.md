@@ -7,7 +7,7 @@ Enterprise open-source identity and access management (OIDC, SAML, OAuth2).
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-21T13:00:38+00:00
+- **Last Updated:** 2026-12-22T13:00:55+00:00
 
 ## VEX Exclusions
 
@@ -17,21 +17,21 @@ Per-container VEX statements for `Keycloak` live alongside these SBOMs in [`vex.
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `7cc5baee4890` | rhel 9.9 | 4570 | 0 | 1C / 2H | 56.0 | [official--latest__7cc5baee4890.cdx.json.gz](./current/official--latest__7cc5baee4890.cdx.json.gz) |
-| official | `26.8.4` | `7cc5baee4890` | rhel 9.9 | 4570 | 0 | 1C / 2H | 56.0 | [official--26.8.4__7cc5baee4890.cdx.json.gz](./current/official--26.8.4__7cc5baee4890.cdx.json.gz) |
-| official | `26.8.3` | `95de2c5998d1` | rhel 9.9 | 4570 | 0 | 1C / 2H | 56.0 | [official--26.8.3__95de2c5998d1.cdx.json.gz](./current/official--26.8.3__95de2c5998d1.cdx.json.gz) |
-| official | `26.8.2` | `0b4b4b816b16` | rhel 9.9 | 4570 | 0 | 1C / 3H | 67.3 | [official--26.8.2__0b4b4b816b16.cdx.json.gz](./current/official--26.8.2__0b4b4b816b16.cdx.json.gz) |
-| official | `26.8.1` | `de6ed510b59c` | rhel 9.8 | 4576 | 0 | 1C / 14H | 100.0 | [official--26.8.1__de6ed510b59c.cdx.json.gz](./current/official--26.8.1__de6ed510b59c.cdx.json.gz) |
-| official | `26.8.0` | `ad1b0f0fa4bb` | rhel 9.8 | 4604 | 0 | 1C / 19H | 100.0 | [official--26.8.0__ad1b0f0fa4bb.cdx.json.gz](./current/official--26.8.0__ad1b0f0fa4bb.cdx.json.gz) |
-| official | `26.7.5` | `6529db34610c` | rhel 9.8 | 4574 | 0 | 1C / 19H | 100.0 | [official--26.7.5__6529db34610c.cdx.json.gz](./current/official--26.7.5__6529db34610c.cdx.json.gz) |
-| official | `26.7.4` | `3d911baa186f` | rhel 9.8 | 4578 | 0 | 2C / 24H | 100.0 | [official--26.7.4__3d911baa186f.cdx.json.gz](./current/official--26.7.4__3d911baa186f.cdx.json.gz) |
-| official | `26.7.3` | `e03b95891c21` | rhel 9.8 | 4578 | 0 | 2C / 24H | 100.0 | [official--26.7.3__e03b95891c21.cdx.json.gz](./current/official--26.7.3__e03b95891c21.cdx.json.gz) |
-| official | `26.7.2` | `c2a17fe407e8` | rhel 9.8 | 4578 | 0 | 2C / 24H | 100.0 | [official--26.7.2__c2a17fe407e8.cdx.json.gz](./current/official--26.7.2__c2a17fe407e8.cdx.json.gz) |
+| official | `latest` | `7cc5baee4890` | rhel 9.9 | 4570 | 0 | 1C / 4H | 64.0 | [official--latest__7cc5baee4890.cdx.json.gz](./current/official--latest__7cc5baee4890.cdx.json.gz) |
+| official | `26.8.4` | `7cc5baee4890` | rhel 9.9 | 4570 | 0 | 1C / 4H | 64.0 | [official--26.8.4__7cc5baee4890.cdx.json.gz](./current/official--26.8.4__7cc5baee4890.cdx.json.gz) |
+| official | `26.8.3` | `95de2c5998d1` | rhel 9.9 | 4570 | 0 | 1C / 5H | 70.5 | [official--26.8.3__95de2c5998d1.cdx.json.gz](./current/official--26.8.3__95de2c5998d1.cdx.json.gz) |
+| official | `26.8.2` | `0b4b4b816b16` | rhel 9.9 | 4570 | 0 | 1C / 6H | 81.8 | [official--26.8.2__0b4b4b816b16.cdx.json.gz](./current/official--26.8.2__0b4b4b816b16.cdx.json.gz) |
+| official | `26.8.1` | `de6ed510b59c` | rhel 9.8 | 4576 | 0 | 1C / 18H | 100.0 | [official--26.8.1__de6ed510b59c.cdx.json.gz](./current/official--26.8.1__de6ed510b59c.cdx.json.gz) |
+| official | `26.8.0` | `ad1b0f0fa4bb` | rhel 9.8 | 4604 | 0 | 1C / 23H | 100.0 | [official--26.8.0__ad1b0f0fa4bb.cdx.json.gz](./current/official--26.8.0__ad1b0f0fa4bb.cdx.json.gz) |
+| official | `26.7.5` | `6529db34610c` | rhel 9.8 | 4574 | 0 | 1C / 23H | 100.0 | [official--26.7.5__6529db34610c.cdx.json.gz](./current/official--26.7.5__6529db34610c.cdx.json.gz) |
+| official | `26.7.4` | `3d911baa186f` | rhel 9.8 | 4578 | 0 | 2C / 28H | 100.0 | [official--26.7.4__3d911baa186f.cdx.json.gz](./current/official--26.7.4__3d911baa186f.cdx.json.gz) |
+| official | `26.7.3` | `e03b95891c21` | rhel 9.8 | 4578 | 0 | 2C / 28H | 100.0 | [official--26.7.3__e03b95891c21.cdx.json.gz](./current/official--26.7.3__e03b95891c21.cdx.json.gz) |
+| official | `26.7.2` | `c2a17fe407e8` | rhel 9.8 | 4578 | 0 | 2C / 28H | 100.0 | [official--26.7.2__c2a17fe407e8.cdx.json.gz](./current/official--26.7.2__c2a17fe407e8.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `26.7.1` | `7523ccfbd950` | rhel 9.8 | 4574 | 0 | 2C / 36H | 100.0 | [official--26.7.1__7523ccfbd950.cdx.json.gz](./archive/official--26.7.1__7523ccfbd950.cdx.json.gz) |
+| official | `26.7.1` | `7523ccfbd950` | rhel 9.8 | 4574 | 0 | 2C / 40H | 100.0 | [official--26.7.1__7523ccfbd950.cdx.json.gz](./archive/official--26.7.1__7523ccfbd950.cdx.json.gz) |
 | official | `26.7.0` | `26939e1318d6` | rhel 9.8 | 4574 | 0 | 2C / 36H | 100.0 | [official--26.7.0__26939e1318d6.cdx.json.gz](./archive/official--26.7.0__26939e1318d6.cdx.json.gz) |
-| official | `latest` | `95de2c5998d1` | rhel 9.9 | 4570 | 0 | 1C / 2H | 56.0 | [official--latest__95de2c5998d1.cdx.json.gz](./archive/official--latest__95de2c5998d1.cdx.json.gz) |
+| official | `latest` | `95de2c5998d1` | rhel 9.9 | 4570 | 0 | 1C / 5H | 70.5 | [official--latest__95de2c5998d1.cdx.json.gz](./archive/official--latest__95de2c5998d1.cdx.json.gz) |

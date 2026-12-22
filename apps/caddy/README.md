@@ -7,7 +7,7 @@ Fast, extensible web server and reverse proxy with automatic HTTPS.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-21T13:00:38+00:00
+- **Last Updated:** 2026-12-22T13:00:55+00:00
 
 ## VEX Exclusions
 
@@ -32,4 +32,4 @@ Per-container VEX statements for `Caddy` live alongside these SBOMs in [`vex.ope
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `2.11.4-alpine` | `040e9f7480b8` | alpine 3.23.6 | 404 | 1 | 11C / 71H | 100.0 | [official--2.11.4-alpine__040e9f7480b8.cdx.json.gz](./archive/official--2.11.4-alpine__040e9f7480b8.cdx.json.gz) |
+| official | `2.11.4-alpine` | `040e9f7480b8` | alpine 3.23.6 | 404 | 1 | 12C / 71H | 100.0 | [official--2.11.4-alpine__040e9f7480b8.cdx.json.gz](./archive/official--2.11.4-alpine__040e9f7480b8.cdx.json.gz) |

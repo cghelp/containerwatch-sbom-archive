@@ -7,7 +7,7 @@ Lightweight modern open-source music server compatible with Subsonic/Airsonic.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-22T13:00:55+00:00
+- **Last Updated:** 2026-12-23T20:09:36+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,8 @@ Per-container VEX statements for `Navidrome` live alongside these SBOMs in [`vex
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `318fc74c90d9` | alpine 3.22.8 | 1567 | 0 | 15C / 157H | 100.0 | [official--latest__318fc74c90d9.cdx.json.gz](./current/official--latest__318fc74c90d9.cdx.json.gz) |
+| official | `latest` | `a8be146ef3f8` | alpine 3.22.8 | 1560 | 0 | 15C / 148H | 100.0 | [official--latest__a8be146ef3f8.cdx.json.gz](./current/official--latest__a8be146ef3f8.cdx.json.gz) |
+| official | `0.66.0` | `a8be146ef3f8` | alpine 3.22.8 | 1560 | 0 | 15C / 148H | 100.0 | [official--0.66.0__a8be146ef3f8.cdx.json.gz](./current/official--0.66.0__a8be146ef3f8.cdx.json.gz) |
 | official | `0.65.0` | `318fc74c90d9` | alpine 3.22.8 | 1567 | 0 | 15C / 157H | 100.0 | [official--0.65.0__318fc74c90d9.cdx.json.gz](./current/official--0.65.0__318fc74c90d9.cdx.json.gz) |
 | official | `0.64.2` | `59ce76e6e061` | alpine 3.22.6 | 1563 | 1 | 24C / 200H | 100.0 | [official--0.64.2__59ce76e6e061.cdx.json.gz](./current/official--0.64.2__59ce76e6e061.cdx.json.gz) |
 | official | `0.64.1` | `8fd149349738` | alpine 3.22.6 | 1563 | 1 | 24C / 201H | 100.0 | [official--0.64.1__8fd149349738.cdx.json.gz](./current/official--0.64.1__8fd149349738.cdx.json.gz) |
@@ -28,4 +29,6 @@ Per-container VEX statements for `Navidrome` live alongside these SBOMs in [`vex
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
-_No historical releases archived yet. Once more than 10 releases or superseded mutable tags accumulate, older SBOMs are automatically preserved here forever._
+| Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
+| --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `latest` | `318fc74c90d9` | alpine 3.22.8 | 1567 | 0 | 15C / 157H | 100.0 | [official--latest__318fc74c90d9.cdx.json.gz](./archive/official--latest__318fc74c90d9.cdx.json.gz) |

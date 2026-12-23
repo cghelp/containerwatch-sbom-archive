@@ -7,7 +7,7 @@ Organized self-hosted wiki and documentation platform (LinuxServer.io build).
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-22T13:00:55+00:00
+- **Last Updated:** 2026-12-23T20:09:36+00:00
 
 ## VEX Exclusions
 
@@ -34,7 +34,7 @@ Per-container VEX statements for `BookStack` live alongside these SBOMs in [`vex
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | linuxserver | `26.09.3` | `42ac1628b0a4` | alpine 3.24.4 | 1943 | 0 | 2C / 12H | 100.0 | [linuxserver--26.09.3__42ac1628b0a4.cdx.json.gz](./archive/linuxserver--26.09.3__42ac1628b0a4.cdx.json.gz) |
 | linuxserver | `26.05.4` | `8d58dbce0249` | alpine 3.24.1 | 1994 | 3 | 36C / 99H | 100.0 | [linuxserver--26.05.4__8d58dbce0249.cdx.json.gz](./archive/linuxserver--26.05.4__8d58dbce0249.cdx.json.gz) |
+| linuxserver | `latest` | `8c93aa2937d4` | alpine 3.24.4 | 1941 | 0 | 0C / 5H | 40.1 | [linuxserver--latest__8c93aa2937d4.cdx.json.gz](./archive/linuxserver--latest__8c93aa2937d4.cdx.json.gz) |
+| linuxserver | `latest` | `14c983f4406c` | alpine 3.24.4 | 1941 | 0 | 2C / 8H | 100.0 | [linuxserver--latest__14c983f4406c.cdx.json.gz](./archive/linuxserver--latest__14c983f4406c.cdx.json.gz) |
 | linuxserver | `latest` | `633e57af8e0d` | alpine 3.24.4 | 1940 | 0 | 3C / 10H | 100.0 | [linuxserver--latest__633e57af8e0d.cdx.json.gz](./archive/linuxserver--latest__633e57af8e0d.cdx.json.gz) |
 | linuxserver | `latest` | `42ac1628b0a4` | alpine 3.24.4 | 1943 | 0 | 2C / 12H | 100.0 | [linuxserver--latest__42ac1628b0a4.cdx.json.gz](./archive/linuxserver--latest__42ac1628b0a4.cdx.json.gz) |
-| linuxserver | `latest` | `14c983f4406c` | alpine 3.24.4 | 1941 | 0 | 2C / 7H | 100.0 | [linuxserver--latest__14c983f4406c.cdx.json.gz](./archive/linuxserver--latest__14c983f4406c.cdx.json.gz) |
-| linuxserver | `latest` | `8c93aa2937d4` | alpine 3.24.4 | 1941 | 0 | 1C / 4H | 45.9 | [linuxserver--latest__8c93aa2937d4.cdx.json.gz](./archive/linuxserver--latest__8c93aa2937d4.cdx.json.gz) |

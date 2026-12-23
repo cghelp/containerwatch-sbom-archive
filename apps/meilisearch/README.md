@@ -7,7 +7,7 @@ Lightning-fast typo-tolerant full-text search engine written in Rust.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-22T13:00:55+00:00
+- **Last Updated:** 2026-12-23T20:09:36+00:00
 
 ## VEX Exclusions
 
@@ -33,5 +33,5 @@ Per-container VEX statements for `Meilisearch` live alongside these SBOMs in [`v
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `v1.55.1` | `85b69ab33454` | alpine 3.22.7 | 122 | 0 | 10C / 40H | 100.0 | [official--v1.55.1__85b69ab33454.cdx.json.gz](./archive/official--v1.55.1__85b69ab33454.cdx.json.gz) |
-| official | `v1.55.0` | `cad32322d743` | alpine 3.22.6 | 122 | 1 | 3C / 24H | 100.0 | [official--v1.55.0__cad32322d743.cdx.json.gz](./archive/official--v1.55.0__cad32322d743.cdx.json.gz) |
+| official | `v1.55.0` | `cad32322d743` | alpine 3.22.6 | 122 | 1 | 12C / 47H | 100.0 | [official--v1.55.0__cad32322d743.cdx.json.gz](./archive/official--v1.55.0__cad32322d743.cdx.json.gz) |
 | official | `latest` | `413542086286` | alpine 3.22.8 | 122 | 0 | 9C / 31H | 100.0 | [official--latest__413542086286.cdx.json.gz](./archive/official--latest__413542086286.cdx.json.gz) |

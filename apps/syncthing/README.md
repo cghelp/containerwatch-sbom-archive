@@ -7,7 +7,7 @@ Continuous peer-to-peer decentralized file synchronization tool.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-22T13:00:55+00:00
+- **Last Updated:** 2026-12-23T20:09:36+00:00
 
 ## VEX Exclusions
 
@@ -17,8 +17,8 @@ Per-container VEX statements for `Syncthing` live alongside these SBOMs in [`vex
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `a250857548bf` | alpine 3.25.0 | 921 | 0 | 0C / 7H | 61.3 | [official--latest__a250857548bf.cdx.json.gz](./current/official--latest__a250857548bf.cdx.json.gz) |
-| official | `2.2.0` | `a250857548bf` | alpine 3.25.0 | 921 | 0 | 0C / 7H | 61.3 | [official--2.2.0__a250857548bf.cdx.json.gz](./current/official--2.2.0__a250857548bf.cdx.json.gz) |
+| official | `latest` | `a250857548bf` | alpine 3.25.0 | 921 | 0 | 0C / 15H | 92.7 | [official--latest__a250857548bf.cdx.json.gz](./current/official--latest__a250857548bf.cdx.json.gz) |
+| official | `2.2.0` | `a250857548bf` | alpine 3.25.0 | 921 | 0 | 0C / 15H | 92.7 | [official--2.2.0__a250857548bf.cdx.json.gz](./current/official--2.2.0__a250857548bf.cdx.json.gz) |
 | official | `2.1.7` | `c28e86f5173b` | alpine 3.24.2 | 921 | 1 | 9C / 42H | 100.0 | [official--2.1.7__c28e86f5173b.cdx.json.gz](./current/official--2.1.7__c28e86f5173b.cdx.json.gz) |
 | official | `2.1.6` | `92e9a8bf5590` | alpine 3.24.2 | 916 | 1 | 11C / 53H | 100.0 | [official--2.1.6__92e9a8bf5590.cdx.json.gz](./current/official--2.1.6__92e9a8bf5590.cdx.json.gz) |
 | official | `2.1.5` | `84dcf202b089` | alpine 3.24.1 | 914 | 1 | 13C / 60H | 100.0 | [official--2.1.5__84dcf202b089.cdx.json.gz](./current/official--2.1.5__84dcf202b089.cdx.json.gz) |
@@ -33,5 +33,5 @@ Per-container VEX statements for `Syncthing` live alongside these SBOMs in [`vex
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `2.0.16` | `dc80aea826fe` | alpine 3.23.3 | 951 | 1 | 31C / 119H | 100.0 | [official--2.0.16__dc80aea826fe.cdx.json.gz](./archive/official--2.0.16__dc80aea826fe.cdx.json.gz) |
-| official | `2.0.15` | `f7e45beb583a` | alpine 3.23.3 | 951 | 1 | 17C / 75H | 100.0 | [official--2.0.15__f7e45beb583a.cdx.json.gz](./archive/official--2.0.15__f7e45beb583a.cdx.json.gz) |
+| official | `2.0.15` | `f7e45beb583a` | alpine 3.23.3 | 951 | 1 | 26C / 98H | 100.0 | [official--2.0.15__f7e45beb583a.cdx.json.gz](./archive/official--2.0.15__f7e45beb583a.cdx.json.gz) |
 | official | `latest` | `c28e86f5173b` | alpine 3.24.2 | 921 | 1 | 9C / 42H | 100.0 | [official--latest__c28e86f5173b.cdx.json.gz](./archive/official--latest__c28e86f5173b.cdx.json.gz) |

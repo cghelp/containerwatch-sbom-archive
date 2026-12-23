@@ -7,7 +7,7 @@ Official Go toolchain and Alpine builder base images.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-22T13:00:55+00:00
+- **Last Updated:** 2026-12-23T20:09:36+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `Go (Golang)` live alongside these SBOMs in [`v
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| alpine | `latest` | `187ee4553ae5` | debian 13.8 | 13901 | 1 | 12C / 69H | 100.0 | [alpine--latest__187ee4553ae5.cdx.json.gz](./current/alpine--latest__187ee4553ae5.cdx.json.gz) |
+| alpine | `latest` | `187ee4553ae5` | debian 13.8 | 13901 | 1 | 13C / 79H | 100.0 | [alpine--latest__187ee4553ae5.cdx.json.gz](./current/alpine--latest__187ee4553ae5.cdx.json.gz) |
 | alpine | `alpine` | `bb0124fdd772` | alpine 3.25.1 | 250 | 0 | 0C / 3H | 22.3 | [alpine--alpine__bb0124fdd772.cdx.json.gz](./current/alpine--alpine__bb0124fdd772.cdx.json.gz) |
 | alpine | `1.27.5-alpine` | `bb0124fdd772` | alpine 3.25.1 | 250 | 0 | 0C / 3H | 22.3 | [alpine--1.27.5-alpine__bb0124fdd772.cdx.json.gz](./current/alpine--1.27.5-alpine__bb0124fdd772.cdx.json.gz) |
 | alpine | `1.27.4-alpine` | `ea30e25680a5` | alpine 3.24.4 | 250 | 0 | 1C / 18H | 100.0 | [alpine--1.27.4-alpine__ea30e25680a5.cdx.json.gz](./current/alpine--1.27.4-alpine__ea30e25680a5.cdx.json.gz) |
@@ -33,4 +33,4 @@ Per-container VEX statements for `Go (Golang)` live alongside these SBOMs in [`v
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | alpine | `1.26.10-alpine` | `2173d702003b` | alpine 3.24.4 | 250 | 0 | 1C / 25H | 100.0 | [alpine--1.26.10-alpine__2173d702003b.cdx.json.gz](./archive/alpine--1.26.10-alpine__2173d702003b.cdx.json.gz) |
-| alpine | `latest` | `6fe2543c0b54` | debian 13.8 | 13877 | 1 | 6C / 54H | 100.0 | [alpine--latest__6fe2543c0b54.cdx.json.gz](./archive/alpine--latest__6fe2543c0b54.cdx.json.gz) |
+| alpine | `latest` | `6fe2543c0b54` | debian 13.8 | 13877 | 1 | 13C / 89H | 100.0 | [alpine--latest__6fe2543c0b54.cdx.json.gz](./archive/alpine--latest__6fe2543c0b54.cdx.json.gz) |

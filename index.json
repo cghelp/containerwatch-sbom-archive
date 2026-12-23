@@ -4,12 +4,12 @@
   "totals": {
     "apps_count": 102,
     "apps_with_sboms": 102,
-    "current_sboms": 967,
-    "archived_sboms": 410,
+    "current_sboms": 968,
+    "archived_sboms": 433,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 31,
-    "files_moved_to_archive": 33,
+    "new_files_written": 24,
+    "files_moved_to_archive": 27,
     "current_limit": 10
   },
   "apps": [
@@ -50,7 +50,7 @@
       "name": "Audiobookshelf",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 14,
+      "archived_count": 19,
       "vex_statement_count": 0
     },
     {
@@ -170,7 +170,7 @@
       "name": "Dozzle",
       "category": "Container Management",
       "current_count": 10,
-      "archived_count": 2,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -282,7 +282,7 @@
       "name": "Homepage",
       "category": "Container Management",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -306,7 +306,7 @@
       "name": "Infisical",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 6,
       "vex_statement_count": 0
     },
     {
@@ -330,7 +330,7 @@
       "name": "Jellyfin",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 6,
       "vex_statement_count": 0
     },
     {
@@ -362,7 +362,7 @@
       "name": "Keycloak",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -442,7 +442,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 44,
+      "archived_count": 47,
       "vex_statement_count": 0
     },
     {
@@ -457,8 +457,8 @@
       "slug": "navidrome",
       "name": "Navidrome",
       "category": "Media & Streaming",
-      "current_count": 8,
-      "archived_count": 0,
+      "current_count": 9,
+      "archived_count": 1,
       "vex_statement_count": 0
     },
     {
@@ -826,7 +826,7 @@
       "name": "ZITADEL",
       "category": "Security & Identity",
       "current_count": 10,
-      "archived_count": 2,
+      "archived_count": 3,
       "vex_statement_count": 0
     }
   ]

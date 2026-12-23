@@ -7,7 +7,7 @@ Lightweight container management UI for Docker, Swarm, and Kubernetes.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-22T13:00:55+00:00
+- **Last Updated:** 2026-12-23T20:09:36+00:00
 
 ## VEX Exclusions
 
@@ -32,12 +32,12 @@ Per-container VEX statements for `Portainer CE` live alongside these SBOMs in [`
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
+| official | `2.45.2` | `0dff57819c64` | - | 313 | 0 | 3C / 25H | 100.0 | [official--2.45.2__0dff57819c64.cdx.json.gz](./archive/official--2.45.2__0dff57819c64.cdx.json.gz) |
 | official | `2.45.2-alpine` | `631a1b0cfa90` | alpine 3.24.2 | 408 | 0 | 4C / 45H | 100.0 | [official--2.45.2-alpine__631a1b0cfa90.cdx.json.gz](./archive/official--2.45.2-alpine__631a1b0cfa90.cdx.json.gz) |
-| official | `2.45.2` | `0dff57819c64` | - | 313 | 0 | 2C / 24H | 100.0 | [official--2.45.2__0dff57819c64.cdx.json.gz](./archive/official--2.45.2__0dff57819c64.cdx.json.gz) |
-| official | `2.45.1-alpine` | `90e250a68377` | alpine 3.24.1 | 408 | 0 | 3C / 35H | 100.0 | [official--2.45.1-alpine__90e250a68377.cdx.json.gz](./archive/official--2.45.1-alpine__90e250a68377.cdx.json.gz) |
-| official | `2.45.1` | `93f35e85d013` | - | 313 | 0 | 2C / 24H | 100.0 | [official--2.45.1__93f35e85d013.cdx.json.gz](./archive/official--2.45.1__93f35e85d013.cdx.json.gz) |
-| official | `2.45.0-alpine` | `27eca3596301` | alpine 3.24.1 | 408 | 0 | 3C / 44H | 100.0 | [official--2.45.0-alpine__27eca3596301.cdx.json.gz](./archive/official--2.45.0-alpine__27eca3596301.cdx.json.gz) |
+| official | `2.45.1-alpine` | `90e250a68377` | alpine 3.24.1 | 408 | 0 | 4C / 46H | 100.0 | [official--2.45.1-alpine__90e250a68377.cdx.json.gz](./archive/official--2.45.1-alpine__90e250a68377.cdx.json.gz) |
+| official | `2.45.1` | `93f35e85d013` | - | 313 | 0 | 3C / 25H | 100.0 | [official--2.45.1__93f35e85d013.cdx.json.gz](./archive/official--2.45.1__93f35e85d013.cdx.json.gz) |
+| official | `2.45.0-alpine` | `27eca3596301` | alpine 3.24.1 | 408 | 0 | 4C / 55H | 100.0 | [official--2.45.0-alpine__27eca3596301.cdx.json.gz](./archive/official--2.45.0-alpine__27eca3596301.cdx.json.gz) |
+| official | `latest` | `3cf45f528722` | - | 314 | 0 | 0C / 12H | 77.3 | [official--latest__3cf45f528722.cdx.json.gz](./archive/official--latest__3cf45f528722.cdx.json.gz) |
 | official | `latest` | `0896b627101b` | - | 313 | 0 | 1C / 16H | 100.0 | [official--latest__0896b627101b.cdx.json.gz](./archive/official--latest__0896b627101b.cdx.json.gz) |
 | official | `alpine` | `a57b485e781e` | alpine 3.24.4 | 408 | 0 | 2C / 30H | 100.0 | [official--alpine__a57b485e781e.cdx.json.gz](./archive/official--alpine__a57b485e781e.cdx.json.gz) |
-| official | `latest` | `3cf45f528722` | - | 314 | 0 | 0C / 12H | 77.3 | [official--latest__3cf45f528722.cdx.json.gz](./archive/official--latest__3cf45f528722.cdx.json.gz) |
 | official | `alpine` | `13fb836e0372` | alpine 3.25.0 | 409 | 0 | 0C / 15H | 96.0 | [official--alpine__13fb836e0372.cdx.json.gz](./archive/official--alpine__13fb836e0372.cdx.json.gz) |

@@ -7,7 +7,7 @@ Official CPython slim Linux runtime base images.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-22T13:00:55+00:00
+- **Last Updated:** 2026-12-23T20:09:36+00:00
 
 ## VEX Exclusions
 
@@ -32,4 +32,4 @@ Per-container VEX statements for `Python` live alongside these SBOMs in [`vex.op
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| slim | `3.12-slim` | `4a68d3169325` | debian 13.8 | 2754 | 0 | 2C / 35H | 100.0 | [slim--3.12-slim__4a68d3169325.cdx.json.gz](./archive/slim--3.12-slim__4a68d3169325.cdx.json.gz) |
+| slim | `3.12-slim` | `4a68d3169325` | debian 13.8 | 2754 | 0 | 2C / 33H | 100.0 | [slim--3.12-slim__4a68d3169325.cdx.json.gz](./archive/slim--3.12-slim__4a68d3169325.cdx.json.gz) |

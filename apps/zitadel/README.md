@@ -7,7 +7,7 @@ Cloud-native identity infrastructure with passkeys, OIDC, and multi-tenancy.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-22T13:00:55+00:00
+- **Last Updated:** 2026-12-23T20:09:36+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `ZITADEL` live alongside these SBOMs in [`vex.o
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `3725c57f2785` | - | 238 | 0 | 2C / 16H | 100.0 | [official--latest__3725c57f2785.cdx.json.gz](./current/official--latest__3725c57f2785.cdx.json.gz) |
+| official | `latest` | `c174ba6b5a2a` | - | 238 | 0 | 2C / 16H | 100.0 | [official--latest__c174ba6b5a2a.cdx.json.gz](./current/official--latest__c174ba6b5a2a.cdx.json.gz) |
 | official | `v2.54.3` | `cfd004977051` | - | 182 | 0 | 17C / 73H | 100.0 | [official--v2.54.3__cfd004977051.cdx.json.gz](./current/official--v2.54.3__cfd004977051.cdx.json.gz) |
 | official | `v2.54.2` | `fd03fe1352d5` | - | 182 | 0 | 17C / 73H | 100.0 | [official--v2.54.2__fd03fe1352d5.cdx.json.gz](./current/official--v2.54.2__fd03fe1352d5.cdx.json.gz) |
 | official | `v2.54.1` | `8887bdd8d11f` | - | 182 | 0 | 18C / 73H | 100.0 | [official--v2.54.1__8887bdd8d11f.cdx.json.gz](./current/official--v2.54.1__8887bdd8d11f.cdx.json.gz) |
@@ -33,4 +33,5 @@ Per-container VEX statements for `ZITADEL` live alongside these SBOMs in [`vex.o
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `v2.53.2` | `0db9213fd411` | - | 182 | 0 | 18C / 73H | 100.0 | [official--v2.53.2__0db9213fd411.cdx.json.gz](./archive/official--v2.53.2__0db9213fd411.cdx.json.gz) |
-| official | `latest` | `c892966b9fe6` | - | 238 | 0 | 1C / 16H | 100.0 | [official--latest__c892966b9fe6.cdx.json.gz](./archive/official--latest__c892966b9fe6.cdx.json.gz) |
+| official | `latest` | `c892966b9fe6` | - | 238 | 0 | 2C / 16H | 100.0 | [official--latest__c892966b9fe6.cdx.json.gz](./archive/official--latest__c892966b9fe6.cdx.json.gz) |
+| official | `latest` | `3725c57f2785` | - | 238 | 0 | 2C / 16H | 100.0 | [official--latest__3725c57f2785.cdx.json.gz](./archive/official--latest__3725c57f2785.cdx.json.gz) |

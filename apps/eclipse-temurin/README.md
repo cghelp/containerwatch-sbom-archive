@@ -7,7 +7,7 @@ Official Adoptium OpenJDK JRE Alpine runtime base images.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-23T20:09:36+00:00
+- **Last Updated:** 2026-12-24T12:54:28+00:00
 
 ## VEX Exclusions
 
@@ -18,9 +18,9 @@ Per-container VEX statements for `Eclipse Temurin (Java)` live alongside these S
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | jre-alpine | `27.0.1.1_4-jre-alpine` | `e9b4a6016596` | alpine 3.24.4 | 1177 | 0 | 1C / 10H | 84.3 | [jre-alpine--27.0.1.1_4-jre-alpine__e9b4a6016596.cdx.json.gz](./current/jre-alpine--27.0.1.1_4-jre-alpine__e9b4a6016596.cdx.json.gz) |
-| jre-alpine | `11.0.33.1_1-jre-alpine` | `dae94ed2b9d2` | alpine 3.24.4 | 1312 | 0 | 1C / 14H | 100.0 | [jre-alpine--11.0.33.1_1-jre-alpine__dae94ed2b9d2.cdx.json.gz](./current/jre-alpine--11.0.33.1_1-jre-alpine__dae94ed2b9d2.cdx.json.gz) |
-| jre-alpine | `21-jre-alpine` | `c788d7d9ddc1` | alpine 3.24.4 | 1295 | 0 | 1C / 14H | 100.0 | [jre-alpine--21-jre-alpine__c788d7d9ddc1.cdx.json.gz](./current/jre-alpine--21-jre-alpine__c788d7d9ddc1.cdx.json.gz) |
-| jre-alpine | `17-jre-alpine` | `0e5c2d4d9946` | alpine 3.24.4 | 1293 | 0 | 1C / 14H | 100.0 | [jre-alpine--17-jre-alpine__0e5c2d4d9946.cdx.json.gz](./current/jre-alpine--17-jre-alpine__0e5c2d4d9946.cdx.json.gz) |
+| jre-alpine | `11.0.33.1_1-jre-alpine` | `dae94ed2b9d2` | alpine 3.24.4 | 1312 | 0 | 1C / 16H | 100.0 | [jre-alpine--11.0.33.1_1-jre-alpine__dae94ed2b9d2.cdx.json.gz](./current/jre-alpine--11.0.33.1_1-jre-alpine__dae94ed2b9d2.cdx.json.gz) |
+| jre-alpine | `21-jre-alpine` | `c788d7d9ddc1` | alpine 3.24.4 | 1295 | 0 | 1C / 16H | 100.0 | [jre-alpine--21-jre-alpine__c788d7d9ddc1.cdx.json.gz](./current/jre-alpine--21-jre-alpine__c788d7d9ddc1.cdx.json.gz) |
+| jre-alpine | `17-jre-alpine` | `0e5c2d4d9946` | alpine 3.24.4 | 1293 | 0 | 1C / 16H | 100.0 | [jre-alpine--17-jre-alpine__0e5c2d4d9946.cdx.json.gz](./current/jre-alpine--17-jre-alpine__0e5c2d4d9946.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 

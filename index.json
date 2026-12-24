@@ -4,12 +4,12 @@
   "totals": {
     "apps_count": 102,
     "apps_with_sboms": 102,
-    "current_sboms": 968,
-    "archived_sboms": 433,
+    "current_sboms": 971,
+    "archived_sboms": 477,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 24,
-    "files_moved_to_archive": 27,
+    "new_files_written": 47,
+    "files_moved_to_archive": 45,
     "current_limit": 10
   },
   "apps": [
@@ -442,7 +442,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 47,
+      "archived_count": 50,
       "vex_statement_count": 0
     },
     {
@@ -482,7 +482,7 @@
       "name": "NGINX",
       "category": "Networking & Reverse Proxy",
       "current_count": 10,
-      "archived_count": 6,
+      "archived_count": 7,
       "vex_statement_count": 0
     },
     {
@@ -498,7 +498,7 @@
       "name": "Node.js",
       "category": "Base Images & Runtimes",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 2,
       "vex_statement_count": 0
     },
     {
@@ -546,7 +546,7 @@
       "name": "Outline",
       "category": "Productivity & Notes",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 4,
       "vex_statement_count": 0
     },
     {
@@ -569,8 +569,8 @@
       "slug": "php",
       "name": "PHP",
       "category": "Base Images & Runtimes",
-      "current_count": 7,
-      "archived_count": 0,
+      "current_count": 10,
+      "archived_count": 4,
       "vex_statement_count": 0
     },
     {
@@ -602,7 +602,7 @@
       "name": "PostgreSQL",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 6,
+      "archived_count": 11,
       "vex_statement_count": 0
     },
     {
@@ -626,7 +626,7 @@
       "name": "Python",
       "category": "Base Images & Runtimes",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {
@@ -634,7 +634,7 @@
       "name": "Qdrant",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -658,7 +658,7 @@
       "name": "Redis",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 12,
+      "archived_count": 15,
       "vex_statement_count": 0
     },
     {
@@ -666,7 +666,7 @@
       "name": "Docker Registry (Distribution)",
       "category": "Container Management",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -674,7 +674,7 @@
       "name": "Rust",
       "category": "Base Images & Runtimes",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 4,
       "vex_statement_count": 0
     },
     {
@@ -706,7 +706,7 @@
       "name": "Stirling PDF",
       "category": "Document Management",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 7,
       "vex_statement_count": 0
     },
     {
@@ -730,7 +730,7 @@
       "name": "Traefik Proxy",
       "category": "Networking & Reverse Proxy",
       "current_count": 10,
-      "archived_count": 13,
+      "archived_count": 19,
       "vex_statement_count": 0
     },
     {
@@ -786,7 +786,7 @@
       "name": "VictoriaMetrics",
       "category": "Monitoring & Observability",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -818,7 +818,7 @@
       "name": "WordPress",
       "category": "Publishing & CMS",
       "current_count": 6,
-      "archived_count": 3,
+      "archived_count": 6,
       "vex_statement_count": 0
     },
     {

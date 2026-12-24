@@ -7,7 +7,7 @@ Lightweight open-source MQTT broker for IoT and Home Assistant stacks.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-23T20:09:36+00:00
+- **Last Updated:** 2026-12-24T12:54:28+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `Eclipse Mosquitto` live alongside these SBOMs 
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `339bc867f81a` | alpine 3.24.4 | 903 | 0 | 0C / 21H | 100.0 | [official--latest__339bc867f81a.cdx.json.gz](./current/official--latest__339bc867f81a.cdx.json.gz) |
+| official | `latest` | `339bc867f81a` | alpine 3.24.4 | 903 | 0 | 0C / 23H | 100.0 | [official--latest__339bc867f81a.cdx.json.gz](./current/official--latest__339bc867f81a.cdx.json.gz) |
 | official | `2.0.23` | `c33ca2d1b3d0` | alpine 3.24.4 | 827 | 0 | 1C / 17H | 100.0 | [official--2.0.23__c33ca2d1b3d0.cdx.json.gz](./current/official--2.0.23__c33ca2d1b3d0.cdx.json.gz) |
 | official | `2.0.22` | `8c7d1b58606b` | alpine 3.23.8 | 827 | 0 | 1C / 17H | 100.0 | [official--2.0.22__8c7d1b58606b.cdx.json.gz](./current/official--2.0.22__8c7d1b58606b.cdx.json.gz) |
 | official | `2.0.21` | `78dcae7eaf78` | alpine 3.21.3 | 857 | 0 | 8C / 24H | 100.0 | [official--2.0.21__78dcae7eaf78.cdx.json.gz](./current/official--2.0.21__78dcae7eaf78.cdx.json.gz) |

@@ -7,7 +7,7 @@ Open-source high-performance key-value datastore forked from Redis.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-23T20:09:36+00:00
+- **Last Updated:** 2026-12-24T12:54:28+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `Valkey` live alongside these SBOMs in [`vex.op
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| alpine | `latest` | `22f273e7b88e` | debian 13.8 | 2522 | 0 | 2C / 21H | 100.0 | [alpine--latest__22f273e7b88e.cdx.json.gz](./current/alpine--latest__22f273e7b88e.cdx.json.gz) |
+| alpine | `latest` | `22f273e7b88e` | debian 13.8 | 2522 | 0 | 0C / 0H | 0.0 | [alpine--latest__22f273e7b88e.cdx.json.gz](./current/alpine--latest__22f273e7b88e.cdx.json.gz) |
 | alpine | `8-alpine` | `91c8d3eb563d` | alpine 3.25.1 | 715 | 0 | 0C / 0H | 0.0 | [alpine--8-alpine__91c8d3eb563d.cdx.json.gz](./current/alpine--8-alpine__91c8d3eb563d.cdx.json.gz) |
 | alpine | `9.2.2-alpine` | `15a8c5f03d7c` | alpine 3.25.1 | 715 | 0 | 0C / 0H | 0.0 | [alpine--9.2.2-alpine__15a8c5f03d7c.cdx.json.gz](./current/alpine--9.2.2-alpine__15a8c5f03d7c.cdx.json.gz) |
 | alpine | `9.2.1-alpine` | `f43ada56cecf` | alpine 3.24.4 | 715 | 0 | 1C / 5H | 49.8 | [alpine--9.2.1-alpine__f43ada56cecf.cdx.json.gz](./current/alpine--9.2.1-alpine__f43ada56cecf.cdx.json.gz) |

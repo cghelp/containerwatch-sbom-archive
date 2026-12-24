@@ -7,7 +7,7 @@ Extensible open-source CI/CD automation server (LTS builds).
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-23T20:09:36+00:00
+- **Last Updated:** 2026-12-24T12:54:28+00:00
 
 ## VEX Exclusions
 

@@ -7,7 +7,7 @@ High-performance distributed memory object caching daemon.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-23T20:09:36+00:00
+- **Last Updated:** 2026-12-24T12:54:28+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `Memcached` live alongside these SBOMs in [`vex
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| alpine | `latest` | `ffae7f8a1a94` | debian 13.8 | 2538 | 0 | 2C / 22H | 100.0 | [alpine--latest__ffae7f8a1a94.cdx.json.gz](./current/alpine--latest__ffae7f8a1a94.cdx.json.gz) |
+| alpine | `latest` | `ffae7f8a1a94` | debian 13.8 | 2538 | 0 | 0C / 0H | 0.0 | [alpine--latest__ffae7f8a1a94.cdx.json.gz](./current/alpine--latest__ffae7f8a1a94.cdx.json.gz) |
 | alpine | `alpine` | `b1b75797dad9` | alpine 3.25.1 | 112 | 0 | 0C / 3H | 22.3 | [alpine--alpine__b1b75797dad9.cdx.json.gz](./current/alpine--alpine__b1b75797dad9.cdx.json.gz) |
 | alpine | `1.6.47-alpine` | `b1b75797dad9` | alpine 3.25.1 | 112 | 0 | 0C / 3H | 22.3 | [alpine--1.6.47-alpine__b1b75797dad9.cdx.json.gz](./current/alpine--1.6.47-alpine__b1b75797dad9.cdx.json.gz) |
 | alpine | `1.6.46-alpine` | `4c944bcaa0bb` | alpine 3.25.0 | 112 | 0 | 0C / 4H | 27.9 | [alpine--1.6.46-alpine__4c944bcaa0bb.cdx.json.gz](./current/alpine--1.6.46-alpine__4c944bcaa0bb.cdx.json.gz) |

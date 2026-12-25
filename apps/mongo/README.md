@@ -7,7 +7,7 @@ Popular document-oriented NoSQL database server.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-24T12:54:28+00:00
+- **Last Updated:** 2026-12-25T12:30:41+00:00
 
 ## VEX Exclusions
 
@@ -17,19 +17,19 @@ Per-container VEX statements for `MongoDB` live alongside these SBOMs in [`vex.o
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `d1abe5d5fdd8` | ubuntu 26.04 | 6504 | 0 | 5C / 64H | 100.0 | [official--latest__d1abe5d5fdd8.cdx.json.gz](./current/official--latest__d1abe5d5fdd8.cdx.json.gz) |
-| official | `8` | `9c9c76530927` | ubuntu 24.04 | 3404 | 0 | 6C / 51H | 100.0 | [official--8__9c9c76530927.cdx.json.gz](./current/official--8__9c9c76530927.cdx.json.gz) |
-| official | `9.0.9` | `d1abe5d5fdd8` | ubuntu 26.04 | 6504 | 0 | 5C / 64H | 100.0 | [official--9.0.9__d1abe5d5fdd8.cdx.json.gz](./current/official--9.0.9__d1abe5d5fdd8.cdx.json.gz) |
-| official | `9.0.8` | `0c0ec178e3a3` | ubuntu 26.04 | 6504 | 0 | 5C / 73H | 100.0 | [official--9.0.8__0c0ec178e3a3.cdx.json.gz](./current/official--9.0.8__0c0ec178e3a3.cdx.json.gz) |
-| official | `9.0.4` | `ce91889f87a3` | ubuntu 26.04 | 6511 | 0 | 5C / 89H | 100.0 | [official--9.0.4__ce91889f87a3.cdx.json.gz](./current/official--9.0.4__ce91889f87a3.cdx.json.gz) |
-| official | `9.0.2` | `17148334f6b0` | ubuntu 24.04 | 3420 | 1 | 9C / 81H | 100.0 | [official--9.0.2__17148334f6b0.cdx.json.gz](./current/official--9.0.2__17148334f6b0.cdx.json.gz) |
-| official | `8.3.18` | `9c9c76530927` | ubuntu 24.04 | 3404 | 0 | 6C / 51H | 100.0 | [official--8.3.18__9c9c76530927.cdx.json.gz](./current/official--8.3.18__9c9c76530927.cdx.json.gz) |
-| official | `8.3.17` | `528a7717e782` | ubuntu 24.04 | 3404 | 0 | 6C / 58H | 100.0 | [official--8.3.17__528a7717e782.cdx.json.gz](./current/official--8.3.17__528a7717e782.cdx.json.gz) |
-| official | `8.3.13` | `03c33634f526` | ubuntu 24.04 | 3411 | 0 | 6C / 73H | 100.0 | [official--8.3.13__03c33634f526.cdx.json.gz](./current/official--8.3.13__03c33634f526.cdx.json.gz) |
-| official | `8.3.11` | `ebbd6224fb43` | ubuntu 24.04 | 3420 | 1 | 9C / 81H | 100.0 | [official--8.3.11__ebbd6224fb43.cdx.json.gz](./current/official--8.3.11__ebbd6224fb43.cdx.json.gz) |
+| official | `latest` | `d1abe5d5fdd8` | ubuntu 26.04 | 6504 | 0 | 3C / 49H | 100.0 | [official--latest__d1abe5d5fdd8.cdx.json.gz](./current/official--latest__d1abe5d5fdd8.cdx.json.gz) |
+| official | `8` | `9c9c76530927` | ubuntu 24.04 | 3404 | 0 | 3C / 46H | 100.0 | [official--8__9c9c76530927.cdx.json.gz](./current/official--8__9c9c76530927.cdx.json.gz) |
+| official | `9.0.9` | `d1abe5d5fdd8` | ubuntu 26.04 | 6504 | 0 | 3C / 49H | 100.0 | [official--9.0.9__d1abe5d5fdd8.cdx.json.gz](./current/official--9.0.9__d1abe5d5fdd8.cdx.json.gz) |
+| official | `9.0.8` | `0c0ec178e3a3` | ubuntu 26.04 | 6504 | 0 | 3C / 53H | 100.0 | [official--9.0.8__0c0ec178e3a3.cdx.json.gz](./current/official--9.0.8__0c0ec178e3a3.cdx.json.gz) |
+| official | `9.0.4` | `ce91889f87a3` | ubuntu 26.04 | 6511 | 0 | 3C / 68H | 100.0 | [official--9.0.4__ce91889f87a3.cdx.json.gz](./current/official--9.0.4__ce91889f87a3.cdx.json.gz) |
+| official | `9.0.2` | `17148334f6b0` | ubuntu 24.04 | 3420 | 1 | 4C / 65H | 100.0 | [official--9.0.2__17148334f6b0.cdx.json.gz](./current/official--9.0.2__17148334f6b0.cdx.json.gz) |
+| official | `8.3.18` | `9c9c76530927` | ubuntu 24.04 | 3404 | 0 | 3C / 46H | 100.0 | [official--8.3.18__9c9c76530927.cdx.json.gz](./current/official--8.3.18__9c9c76530927.cdx.json.gz) |
+| official | `8.3.17` | `528a7717e782` | ubuntu 24.04 | 3404 | 0 | 3C / 50H | 100.0 | [official--8.3.17__528a7717e782.cdx.json.gz](./current/official--8.3.17__528a7717e782.cdx.json.gz) |
+| official | `8.3.13` | `03c33634f526` | ubuntu 24.04 | 3411 | 0 | 3C / 64H | 100.0 | [official--8.3.13__03c33634f526.cdx.json.gz](./current/official--8.3.13__03c33634f526.cdx.json.gz) |
+| official | `8.3.11` | `ebbd6224fb43` | ubuntu 24.04 | 3420 | 1 | 4C / 65H | 100.0 | [official--8.3.11__ebbd6224fb43.cdx.json.gz](./current/official--8.3.11__ebbd6224fb43.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `8.3.9` | `454138dc673c` | ubuntu 24.04 | 3428 | 1 | 10C / 92H | 100.0 | [official--8.3.9__454138dc673c.cdx.json.gz](./archive/official--8.3.9__454138dc673c.cdx.json.gz) |
+| official | `8.3.9` | `454138dc673c` | ubuntu 24.04 | 3428 | 1 | 4C / 72H | 100.0 | [official--8.3.9__454138dc673c.cdx.json.gz](./archive/official--8.3.9__454138dc673c.cdx.json.gz) |

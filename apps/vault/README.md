@@ -7,7 +7,7 @@ Secrets management, encryption-as-a-service, and privileged access server.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-24T12:54:28+00:00
+- **Last Updated:** 2026-12-25T12:30:41+00:00
 
 ## VEX Exclusions
 
@@ -33,5 +33,5 @@ Per-container VEX statements for `HashiCorp Vault` live alongside these SBOMs in
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `2.0.2` | `caaaf40018a6` | alpine 3.23.4 | 1197 | 1 | 8C / 77H | 100.0 | [official--2.0.2__caaaf40018a6.cdx.json.gz](./archive/official--2.0.2__caaaf40018a6.cdx.json.gz) |
-| official | `2.0.1` | `211f9c1f5141` | alpine 3.23.4 | 1208 | 1 | 12C / 71H | 100.0 | [official--2.0.1__211f9c1f5141.cdx.json.gz](./archive/official--2.0.1__211f9c1f5141.cdx.json.gz) |
+| official | `2.0.1` | `211f9c1f5141` | alpine 3.23.4 | 1208 | 1 | 12C / 63H | 100.0 | [official--2.0.1__211f9c1f5141.cdx.json.gz](./archive/official--2.0.1__211f9c1f5141.cdx.json.gz) |
 | official | `latest` | `18c03dcc5589` | alpine 3.24.4 | 1201 | 0 | 0C / 26H | 100.0 | [official--latest__18c03dcc5589.cdx.json.gz](./archive/official--latest__18c03dcc5589.cdx.json.gz) |

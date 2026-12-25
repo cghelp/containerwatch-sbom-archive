@@ -5,11 +5,11 @@
     "apps_count": 102,
     "apps_with_sboms": 102,
     "current_sboms": 971,
-    "archived_sboms": 477,
+    "archived_sboms": 489,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 47,
-    "files_moved_to_archive": 45,
+    "new_files_written": 12,
+    "files_moved_to_archive": 16,
     "current_limit": 10
   },
   "apps": [
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 19,
+      "archived_count": 24,
       "vex_statement_count": 0
     },
     {
@@ -226,7 +226,7 @@
       "name": "Ghost",
       "category": "Publishing & CMS",
       "current_count": 10,
-      "archived_count": 29,
+      "archived_count": 32,
       "vex_statement_count": 0
     },
     {
@@ -354,7 +354,7 @@
       "name": "Apache Kafka",
       "category": "Messaging & Streaming",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 2,
       "vex_statement_count": 0
     },
     {
@@ -522,7 +522,7 @@
       "name": "Ollama",
       "category": "AI & LLMs",
       "current_count": 10,
-      "archived_count": 12,
+      "archived_count": 14,
       "vex_statement_count": 0
     },
     {
@@ -650,7 +650,7 @@
       "name": "Radarr",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 3,
+      "archived_count": 4,
       "vex_statement_count": 0
     },
     {

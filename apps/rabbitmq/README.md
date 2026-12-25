@@ -7,7 +7,7 @@ Reliable open-source AMQP message broker with management UI.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-24T12:54:28+00:00
+- **Last Updated:** 2026-12-25T12:30:41+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `RabbitMQ` live alongside these SBOMs in [`vex.
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| management-alpine | `latest` | `a09aa27ff427` | ubuntu 26.04 | 6043 | 0 | 5C / 51H | 100.0 | [management-alpine--latest__a09aa27ff427.cdx.json.gz](./current/management-alpine--latest__a09aa27ff427.cdx.json.gz) |
+| management-alpine | `latest` | `a09aa27ff427` | ubuntu 26.04 | 6043 | 0 | 3C / 42H | 100.0 | [management-alpine--latest__a09aa27ff427.cdx.json.gz](./current/management-alpine--latest__a09aa27ff427.cdx.json.gz) |
 | management-alpine | `4.4.2-management-alpine` | `a76915b5d588` | alpine 3.25.1 | 827 | 0 | 0C / 3H | 22.3 | [management-alpine--4.4.2-management-alpine__a76915b5d588.cdx.json.gz](./current/management-alpine--4.4.2-management-alpine__a76915b5d588.cdx.json.gz) |
 | management-alpine | `4.4.1-management-alpine` | `97c0cbb265e7` | alpine 3.25.0 | 827 | 0 | 0C / 3H | 22.3 | [management-alpine--4.4.1-management-alpine__97c0cbb265e7.cdx.json.gz](./current/management-alpine--4.4.1-management-alpine__97c0cbb265e7.cdx.json.gz) |
 | management-alpine | `4.4.0-management-alpine` | `598b474e2511` | alpine 3.24.4 | 826 | 0 | 2C / 15H | 100.0 | [management-alpine--4.4.0-management-alpine__598b474e2511.cdx.json.gz](./current/management-alpine--4.4.0-management-alpine__598b474e2511.cdx.json.gz) |

@@ -7,7 +7,7 @@ Network-wide ad blocking and local DNS sinkhole server.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-25T12:30:41+00:00
+- **Last Updated:** 2026-12-26T12:13:12+00:00
 
 ## VEX Exclusions
 
@@ -33,5 +33,5 @@ Per-container VEX statements for `Pi-hole` live alongside these SBOMs in [`vex.o
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `2026.05.0` | `441d3146d6b4` | alpine 3.23.4 | 1892 | 1 | 23C / 144H | 100.0 | [official--2026.05.0__441d3146d6b4.cdx.json.gz](./archive/official--2026.05.0__441d3146d6b4.cdx.json.gz) |
-| official | `2026.04.1` | `712b39f1fdb5` | alpine 3.23.4 | 1892 | 1 | 11C / 88H | 100.0 | [official--2026.04.1__712b39f1fdb5.cdx.json.gz](./archive/official--2026.04.1__712b39f1fdb5.cdx.json.gz) |
+| official | `2026.04.1` | `712b39f1fdb5` | alpine 3.23.4 | 1892 | 1 | 17C / 124H | 100.0 | [official--2026.04.1__712b39f1fdb5.cdx.json.gz](./archive/official--2026.04.1__712b39f1fdb5.cdx.json.gz) |
 | official | `latest` | `52762e162016` | alpine 3.24.3 | 1882 | 0 | 2C / 39H | 100.0 | [official--latest__52762e162016.cdx.json.gz](./archive/official--latest__52762e162016.cdx.json.gz) |

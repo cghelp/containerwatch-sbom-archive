@@ -7,7 +7,7 @@ Fast, cost-effective monitoring solution and time-series database.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-25T12:30:41+00:00
+- **Last Updated:** 2026-12-26T12:13:12+00:00
 
 ## VEX Exclusions
 
@@ -33,5 +33,5 @@ Per-container VEX statements for `VictoriaMetrics` live alongside these SBOMs in
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `v1.151.0` | `fe3c311a3f1c` | alpine 3.24.1 | 117 | 0 | 5C / 41H | 100.0 | [official--v1.151.0__fe3c311a3f1c.cdx.json.gz](./archive/official--v1.151.0__fe3c311a3f1c.cdx.json.gz) |
-| official | `v1.150.0` | `aea44b421244` | alpine 3.24.1 | 117 | 0 | 3C / 27H | 100.0 | [official--v1.150.0__aea44b421244.cdx.json.gz](./archive/official--v1.150.0__aea44b421244.cdx.json.gz) |
+| official | `v1.150.0` | `aea44b421244` | alpine 3.24.1 | 117 | 0 | 3C / 32H | 100.0 | [official--v1.150.0__aea44b421244.cdx.json.gz](./archive/official--v1.150.0__aea44b421244.cdx.json.gz) |
 | official | `latest` | `91d2db57e6bd` | alpine 3.25.0 | 117 | 0 | 0C / 7H | 47.9 | [official--latest__91d2db57e6bd.cdx.json.gz](./archive/official--latest__91d2db57e6bd.cdx.json.gz) |

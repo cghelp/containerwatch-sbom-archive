@@ -5,11 +5,11 @@
     "apps_count": 102,
     "apps_with_sboms": 102,
     "current_sboms": 971,
-    "archived_sboms": 489,
+    "archived_sboms": 495,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 12,
-    "files_moved_to_archive": 16,
+    "new_files_written": 6,
+    "files_moved_to_archive": 10,
     "current_limit": 10
   },
   "apps": [
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 24,
+      "archived_count": 27,
       "vex_statement_count": 0
     },
     {
@@ -170,7 +170,7 @@
       "name": "Dozzle",
       "category": "Container Management",
       "current_count": 10,
-      "archived_count": 5,
+      "archived_count": 7,
       "vex_statement_count": 0
     },
     {
@@ -698,7 +698,7 @@
       "name": "Sonarr",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 4,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {

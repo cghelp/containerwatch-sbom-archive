@@ -7,7 +7,7 @@ Widely deployed open-source relational database management system.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-26T12:13:12+00:00
+- **Last Updated:** 2026-12-27T12:13:03+00:00
 
 ## VEX Exclusions
 
@@ -32,8 +32,8 @@ Per-container VEX statements for `MySQL` live alongside these SBOMs in [`vex.ope
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `26.10.0` | `62cd5fc0d972` | ol 9.9 | 8006 | 0 | 5C / 47H | 100.0 | [official--26.10.0__62cd5fc0d972.cdx.json.gz](./archive/official--26.10.0__62cd5fc0d972.cdx.json.gz) |
+| official | `26.10.0` | `62cd5fc0d972` | ol 9.9 | 8006 | 0 | 5C / 45H | 100.0 | [official--26.10.0__62cd5fc0d972.cdx.json.gz](./archive/official--26.10.0__62cd5fc0d972.cdx.json.gz) |
 | official | `9.7.4` | `835e0f9229bc` | ol 9.9 | 24775 | 0 | 7C / 48H | 100.0 | [official--9.7.4__835e0f9229bc.cdx.json.gz](./archive/official--9.7.4__835e0f9229bc.cdx.json.gz) |
 | official | `9.4.0` | `a04a60356334` | ol 9.6 | 25667 | 1 | 11C / 96H | 100.0 | [official--9.4.0__a04a60356334.cdx.json.gz](./archive/official--9.4.0__a04a60356334.cdx.json.gz) |
 | official | `8.4` | `539c92df902f` | ol 9.9 | 23142 | 0 | 7C / 48H | 100.0 | [official--8.4__539c92df902f.cdx.json.gz](./archive/official--8.4__539c92df902f.cdx.json.gz) |
-| official | `latest` | `62cd5fc0d972` | ol 9.9 | 8006 | 0 | 5C / 47H | 100.0 | [official--latest__62cd5fc0d972.cdx.json.gz](./archive/official--latest__62cd5fc0d972.cdx.json.gz) |
+| official | `latest` | `62cd5fc0d972` | ol 9.9 | 8006 | 0 | 5C / 45H | 100.0 | [official--latest__62cd5fc0d972.cdx.json.gz](./archive/official--latest__62cd5fc0d972.cdx.json.gz) |

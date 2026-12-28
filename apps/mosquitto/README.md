@@ -7,7 +7,7 @@ Lightweight open-source MQTT broker for IoT and Home Assistant stacks.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-27T12:13:03+00:00
+- **Last Updated:** 2026-12-28T14:29:13+00:00
 
 ## VEX Exclusions
 

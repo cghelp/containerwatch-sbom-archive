@@ -17,9 +17,9 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 
 - **Tracked Applications:** 102 (102 with exported SBOMs)
 - **Current SBOMs (`current/`):** 971
-- **Historical SBOMs (`archive/`):** 503
+- **Historical SBOMs (`archive/`):** 506
 - **Apps with Active VEX Statements:** 0
-- **Last Exported:** 2026-12-27T12:13:03+00:00
+- **Last Exported:** 2026-12-28T14:29:13+00:00
 
 ## Applications
 
@@ -36,7 +36,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [BookStack](./apps/bookstack/README.md) | Productivity & Notes | 10 | 6 | [placeholder](./apps/bookstack/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/bookstack/) |
 | [BusyBox](./apps/busybox/README.md) | Base Images & Runtimes | 10 | 1 | [placeholder](./apps/busybox/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/busybox/) |
 | [Caddy](./apps/caddy/README.md) | Networking & Reverse Proxy | 10 | 1 | [placeholder](./apps/caddy/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/caddy/) |
-| [ClickHouse](./apps/clickhouse/README.md) | Databases | 10 | 29 | [placeholder](./apps/clickhouse/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/clickhouse/) |
+| [ClickHouse](./apps/clickhouse/README.md) | Databases | 10 | 31 | [placeholder](./apps/clickhouse/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/clickhouse/) |
 | [Cloudflare Tunnel (cloudflared)](./apps/cloudflared/README.md) | Networking & VPN | 10 | 3 | [placeholder](./apps/cloudflared/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/cloudflared/) |
 | [code-server (VS Code)](./apps/code-server/README.md) | Developer Tools | 10 | 7 | [placeholder](./apps/code-server/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/code-server/) |
 | [CoreDNS](./apps/coredns/README.md) | Networking & DNS | 10 | 1 | [placeholder](./apps/coredns/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/coredns/) |
@@ -104,7 +104,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [Python](./apps/python/README.md) | Base Images & Runtimes | 10 | 5 | [placeholder](./apps/python/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/python/) |
 | [Qdrant](./apps/qdrant/README.md) | Databases | 10 | 3 | [placeholder](./apps/qdrant/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/qdrant/) |
 | [RabbitMQ](./apps/rabbitmq/README.md) | Messaging & Streaming | 10 | 1 | [placeholder](./apps/rabbitmq/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/rabbitmq/) |
-| [Radarr](./apps/radarr/README.md) | Media & Streaming | 10 | 4 | [placeholder](./apps/radarr/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/radarr/) |
+| [Radarr](./apps/radarr/README.md) | Media & Streaming | 10 | 5 | [placeholder](./apps/radarr/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/radarr/) |
 | [Redis](./apps/redis/README.md) | Databases | 10 | 15 | [placeholder](./apps/redis/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/redis/) |
 | [Docker Registry (Distribution)](./apps/registry/README.md) | Container Management | 10 | 3 | [placeholder](./apps/registry/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/registry/) |
 | [Rust](./apps/rust/README.md) | Base Images & Runtimes | 10 | 4 | [placeholder](./apps/rust/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/rust/) |

@@ -7,7 +7,7 @@ Time-series metrics collection, alerting toolkit, and monitoring system.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-27T12:13:03+00:00
+- **Last Updated:** 2026-12-28T14:29:13+00:00
 
 ## VEX Exclusions
 
@@ -33,6 +33,6 @@ Per-container VEX statements for `Prometheus` live alongside these SBOMs in [`ve
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `v3.13.2` | `1147c9284172` | busybox 1.38.0 | 435 | 0 | 2C / 31H | 100.0 | [official--v3.13.2__1147c9284172.cdx.json.gz](./archive/official--v3.13.2__1147c9284172.cdx.json.gz) |
-| official | `v3.13.1` | `bd2dcadfb0d1` | busybox 1.38.0 | 435 | 0 | 2C / 33H | 100.0 | [official--v3.13.1__bd2dcadfb0d1.cdx.json.gz](./archive/official--v3.13.1__bd2dcadfb0d1.cdx.json.gz) |
-| official | `v3.13.0` | `0e698e35e50d` | busybox 1.38.0 | 435 | 0 | 2C / 34H | 100.0 | [official--v3.13.0__0e698e35e50d.cdx.json.gz](./archive/official--v3.13.0__0e698e35e50d.cdx.json.gz) |
+| official | `v3.13.1` | `bd2dcadfb0d1` | busybox 1.38.0 | 435 | 0 | 2C / 30H | 100.0 | [official--v3.13.1__bd2dcadfb0d1.cdx.json.gz](./archive/official--v3.13.1__bd2dcadfb0d1.cdx.json.gz) |
+| official | `v3.13.0` | `0e698e35e50d` | busybox 1.38.0 | 435 | 0 | 2C / 31H | 100.0 | [official--v3.13.0__0e698e35e50d.cdx.json.gz](./archive/official--v3.13.0__0e698e35e50d.cdx.json.gz) |
 | official | `latest` | `89c1a644817e` | busybox 1.38.0 | 445 | 0 | 0C / 8H | 50.1 | [official--latest__89c1a644817e.cdx.json.gz](./archive/official--latest__89c1a644817e.cdx.json.gz) |

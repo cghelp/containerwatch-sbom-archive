@@ -7,7 +7,7 @@ Movie collection manager for Usenet and BitTorrent users.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-27T12:13:03+00:00
+- **Last Updated:** 2026-12-28T14:29:13+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `Radarr` live alongside these SBOMs in [`vex.op
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| linuxserver | `latest` | `ae236db5ccc0` | alpine 3.24.4 | 2017 | 0 | 0C / 21H | 100.0 | [linuxserver--latest__ae236db5ccc0.cdx.json.gz](./current/linuxserver--latest__ae236db5ccc0.cdx.json.gz) |
+| linuxserver | `latest` | `3b3f67be4ea9` | alpine 3.24.4 | 2017 | 0 | 0C / 21H | 100.0 | [linuxserver--latest__3b3f67be4ea9.cdx.json.gz](./current/linuxserver--latest__3b3f67be4ea9.cdx.json.gz) |
 | linuxserver | `0.0.5444` | `e3cb1b396c5a` | ubuntu 20.04 | 5410 | 2 | 13C / 97H | 100.0 | [linuxserver--0.0.5444__e3cb1b396c5a.cdx.json.gz](./current/linuxserver--0.0.5444__e3cb1b396c5a.cdx.json.gz) |
 | linuxserver | `0.0.5437` | `e747dcb29700` | ubuntu 20.04 | 5410 | 2 | 13C / 97H | 100.0 | [linuxserver--0.0.5437__e747dcb29700.cdx.json.gz](./current/linuxserver--0.0.5437__e747dcb29700.cdx.json.gz) |
 | linuxserver | `0.0.5426` | `bf40efd443d2` | ubuntu 20.04 | 5437 | 2 | 13C / 97H | 100.0 | [linuxserver--0.0.5426__bf40efd443d2.cdx.json.gz](./current/linuxserver--0.0.5426__bf40efd443d2.cdx.json.gz) |
@@ -33,6 +33,7 @@ Per-container VEX statements for `Radarr` live alongside these SBOMs in [`vex.op
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | linuxserver | `0.0.5379` | `50d39438f68d` | ubuntu 20.04 | 5275 | 2 | 13C / 96H | 100.0 | [linuxserver--0.0.5379__50d39438f68d.cdx.json.gz](./archive/linuxserver--0.0.5379__50d39438f68d.cdx.json.gz) |
-| linuxserver | `latest` | `751d7e70b06f` | alpine 3.24.4 | 2017 | 0 | 1C / 19H | 100.0 | [linuxserver--latest__751d7e70b06f.cdx.json.gz](./archive/linuxserver--latest__751d7e70b06f.cdx.json.gz) |
-| linuxserver | `latest` | `36ca305c28b9` | alpine 3.24.4 | 2017 | 0 | 1C / 16H | 100.0 | [linuxserver--latest__36ca305c28b9.cdx.json.gz](./archive/linuxserver--latest__36ca305c28b9.cdx.json.gz) |
+| linuxserver | `latest` | `ae236db5ccc0` | alpine 3.24.4 | 2017 | 0 | 0C / 7H | 72.0 | [linuxserver--latest__ae236db5ccc0.cdx.json.gz](./archive/linuxserver--latest__ae236db5ccc0.cdx.json.gz) |
+| linuxserver | `latest` | `751d7e70b06f` | alpine 3.24.4 | 2017 | 0 | 1C / 15H | 100.0 | [linuxserver--latest__751d7e70b06f.cdx.json.gz](./archive/linuxserver--latest__751d7e70b06f.cdx.json.gz) |
+| linuxserver | `latest` | `36ca305c28b9` | alpine 3.24.4 | 2017 | 0 | 1C / 12H | 100.0 | [linuxserver--latest__36ca305c28b9.cdx.json.gz](./archive/linuxserver--latest__36ca305c28b9.cdx.json.gz) |
 | linuxserver | `latest` | `ee90f529885f` | alpine 3.24.4 | 2017 | 0 | 1C / 19H | 100.0 | [linuxserver--latest__ee90f529885f.cdx.json.gz](./archive/linuxserver--latest__ee90f529885f.cdx.json.gz) |

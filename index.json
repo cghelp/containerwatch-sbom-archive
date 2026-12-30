@@ -5,11 +5,11 @@
     "apps_count": 102,
     "apps_with_sboms": 102,
     "current_sboms": 971,
-    "archived_sboms": 529,
+    "archived_sboms": 537,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 23,
-    "files_moved_to_archive": 25,
+    "new_files_written": 8,
+    "files_moved_to_archive": 12,
     "current_limit": 10
   },
   "apps": [
@@ -74,7 +74,7 @@
       "name": "Beszel",
       "category": "Monitoring & Observability",
       "current_count": 10,
-      "archived_count": 1,
+      "archived_count": 3,
       "vex_statement_count": 0
     },
     {
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 33,
+      "archived_count": 35,
       "vex_statement_count": 0
     },
     {
@@ -442,7 +442,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 50,
+      "archived_count": 53,
       "vex_statement_count": 0
     },
     {
@@ -618,7 +618,7 @@
       "name": "Prowlarr",
       "category": "Media & Streaming",
       "current_count": 10,
-      "archived_count": 4,
+      "archived_count": 5,
       "vex_statement_count": 0
     },
     {

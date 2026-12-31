@@ -7,7 +7,7 @@ Open-source vulnerability, misconfiguration, and SBOM security scanner.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-30T13:00:06+00:00
+- **Last Updated:** 2026-12-31T13:39:46+00:00
 
 ## VEX Exclusions
 

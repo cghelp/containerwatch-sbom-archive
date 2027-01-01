@@ -17,9 +17,9 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 
 - **Tracked Applications:** 102 (102 with exported SBOMs)
 - **Current SBOMs (`current/`):** 971
-- **Historical SBOMs (`archive/`):** 544
+- **Historical SBOMs (`archive/`):** 547
 - **Apps with Active VEX Statements:** 0
-- **Last Exported:** 2026-12-31T13:39:46+00:00
+- **Last Exported:** 2027-01-01T13:54:10+00:00
 
 ## Applications
 
@@ -36,7 +36,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [BookStack](./apps/bookstack/README.md) | Productivity & Notes | 10 | 7 | [placeholder](./apps/bookstack/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/bookstack/) |
 | [BusyBox](./apps/busybox/README.md) | Base Images & Runtimes | 10 | 1 | [placeholder](./apps/busybox/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/busybox/) |
 | [Caddy](./apps/caddy/README.md) | Networking & Reverse Proxy | 10 | 1 | [placeholder](./apps/caddy/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/caddy/) |
-| [ClickHouse](./apps/clickhouse/README.md) | Databases | 10 | 37 | [placeholder](./apps/clickhouse/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/clickhouse/) |
+| [ClickHouse](./apps/clickhouse/README.md) | Databases | 10 | 39 | [placeholder](./apps/clickhouse/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/clickhouse/) |
 | [Cloudflare Tunnel (cloudflared)](./apps/cloudflared/README.md) | Networking & VPN | 10 | 3 | [placeholder](./apps/cloudflared/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/cloudflared/) |
 | [code-server (VS Code)](./apps/code-server/README.md) | Developer Tools | 10 | 7 | [placeholder](./apps/code-server/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/code-server/) |
 | [CoreDNS](./apps/coredns/README.md) | Networking & DNS | 10 | 1 | [placeholder](./apps/coredns/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/coredns/) |
@@ -78,7 +78,7 @@ Public historical CycloneDX SBOM repository for **[SBOM Pulse](https://sbompulse
 | [MongoDB](./apps/mongo/README.md) | Databases | 10 | 1 | [placeholder](./apps/mongo/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/mongo/) |
 | [Eclipse Mosquitto](./apps/mosquitto/README.md) | Messaging & Streaming | 10 | 1 | [placeholder](./apps/mosquitto/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/mosquitto/) |
 | [MySQL](./apps/mysql/README.md) | Databases | 10 | 5 | [placeholder](./apps/mysql/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/mysql/) |
-| [n8n](./apps/n8n/README.md) | Automation & Workflows | 10 | 58 | [placeholder](./apps/n8n/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/n8n/) |
+| [n8n](./apps/n8n/README.md) | Automation & Workflows | 10 | 59 | [placeholder](./apps/n8n/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/n8n/) |
 | [NATS](./apps/nats/README.md) | Messaging & Streaming | 10 | 1 | [placeholder](./apps/nats/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/nats/) |
 | [Navidrome](./apps/navidrome/README.md) | Media & Streaming | 9 | 1 | [placeholder](./apps/navidrome/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/navidrome/) |
 | [Neo4j](./apps/neo4j/README.md) | Databases | 10 | 4 | [placeholder](./apps/neo4j/vex.openvex.json) | [CVE Report](https://sbompulse.dev/apps/neo4j/) |

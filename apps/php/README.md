@@ -7,7 +7,7 @@ Official PHP-FPM Alpine runtime images for web applications.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-31T13:39:46+00:00
+- **Last Updated:** 2027-01-01T13:54:10+00:00
 
 ## VEX Exclusions
 
@@ -35,4 +35,4 @@ Per-container VEX statements for `PHP` live alongside these SBOMs in [`vex.openv
 | fpm-alpine | `8.4-fpm-alpine` | `8a40d770a956` | alpine 3.25.1 | 338 | 0 | 5C / 11H | 100.0 | [fpm-alpine--8.4-fpm-alpine__8a40d770a956.cdx.json.gz](./archive/fpm-alpine--8.4-fpm-alpine__8a40d770a956.cdx.json.gz) |
 | fpm-alpine | `8.3-fpm-alpine` | `3c9d9bd197c3` | alpine 3.25.1 | 338 | 0 | 5C / 11H | 100.0 | [fpm-alpine--8.3-fpm-alpine__3c9d9bd197c3.cdx.json.gz](./archive/fpm-alpine--8.3-fpm-alpine__3c9d9bd197c3.cdx.json.gz) |
 | fpm-alpine | `8.2.37-fpm-alpine` | `51ce01115e86` | alpine 3.25.1 | 338 | 0 | 0C / 7H | 62.6 | [fpm-alpine--8.2.37-fpm-alpine__51ce01115e86.cdx.json.gz](./archive/fpm-alpine--8.2.37-fpm-alpine__51ce01115e86.cdx.json.gz) |
-| fpm-alpine | `8.2.36-fpm-alpine` | `5775edd82ead` | alpine 3.25.1 | 338 | 0 | 5C / 11H | 100.0 | [fpm-alpine--8.2.36-fpm-alpine__5775edd82ead.cdx.json.gz](./archive/fpm-alpine--8.2.36-fpm-alpine__5775edd82ead.cdx.json.gz) |
+| fpm-alpine | `8.2.36-fpm-alpine` | `5775edd82ead` | alpine 3.25.1 | 338 | 0 | 5C / 9H | 100.0 | [fpm-alpine--8.2.36-fpm-alpine__5775edd82ead.cdx.json.gz](./archive/fpm-alpine--8.2.36-fpm-alpine__5775edd82ead.cdx.json.gz) |

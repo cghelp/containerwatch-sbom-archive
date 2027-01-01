@@ -7,7 +7,7 @@ Official JavaScript runtime base images (Alpine LTS and Current releases).
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-31T13:39:46+00:00
+- **Last Updated:** 2027-01-01T13:54:10+00:00
 
 ## VEX Exclusions
 
@@ -18,7 +18,7 @@ Per-container VEX statements for `Node.js` live alongside these SBOMs in [`vex.o
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | alpine | `22-alpine` | `b68355f52e69` | alpine 3.25.1 | 499 | 0 | 1C / 39H | 100.0 | [alpine--22-alpine__b68355f52e69.cdx.json.gz](./current/alpine--22-alpine__b68355f52e69.cdx.json.gz) |
-| alpine | `20-alpine` | `afdf98210b07` | alpine 3.23.4 | 509 | 1 | 4C / 76H | 100.0 | [alpine--20-alpine__afdf98210b07.cdx.json.gz](./current/alpine--20-alpine__afdf98210b07.cdx.json.gz) |
+| alpine | `20-alpine` | `afdf98210b07` | alpine 3.23.4 | 509 | 1 | 7C / 86H | 100.0 | [alpine--20-alpine__afdf98210b07.cdx.json.gz](./current/alpine--20-alpine__afdf98210b07.cdx.json.gz) |
 | alpine | `26.15.1-alpine` | `01355dab2998` | alpine 3.25.1 | 391 | 0 | 0C / 28H | 100.0 | [alpine--26.15.1-alpine__01355dab2998.cdx.json.gz](./current/alpine--26.15.1-alpine__01355dab2998.cdx.json.gz) |
 | alpine | `26.15.0-alpine` | `25b52ad77df4` | alpine 3.25.1 | 391 | 0 | 1C / 28H | 100.0 | [alpine--26.15.0-alpine__25b52ad77df4.cdx.json.gz](./current/alpine--26.15.0-alpine__25b52ad77df4.cdx.json.gz) |
 | alpine | `26.14.0-alpine` | `25872ce423ce` | alpine 3.25.0 | 391 | 0 | 1C / 32H | 100.0 | [alpine--26.14.0-alpine__25872ce423ce.cdx.json.gz](./current/alpine--26.14.0-alpine__25872ce423ce.cdx.json.gz) |
@@ -33,4 +33,4 @@ Per-container VEX statements for `Node.js` live alongside these SBOMs in [`vex.o
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | alpine | `26.10.0-alpine` | `b341ca66519d` | alpine 3.24.2 | 389 | 1 | 3C / 66H | 100.0 | [alpine--26.10.0-alpine__b341ca66519d.cdx.json.gz](./archive/alpine--26.10.0-alpine__b341ca66519d.cdx.json.gz) |
-| alpine | `24.24.0-alpine` | `315dfd2667ee` | alpine 3.25.1 | 395 | 0 | 0C / 28H | 100.0 | [alpine--24.24.0-alpine__315dfd2667ee.cdx.json.gz](./archive/alpine--24.24.0-alpine__315dfd2667ee.cdx.json.gz) |
+| alpine | `24.24.0-alpine` | `315dfd2667ee` | alpine 3.25.1 | 395 | 0 | 0C / 27H | 100.0 | [alpine--24.24.0-alpine__315dfd2667ee.cdx.json.gz](./archive/alpine--24.24.0-alpine__315dfd2667ee.cdx.json.gz) |

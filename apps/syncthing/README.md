@@ -7,7 +7,7 @@ Continuous peer-to-peer decentralized file synchronization tool.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2026-12-31T13:39:46+00:00
+- **Last Updated:** 2027-01-01T13:54:10+00:00
 
 ## VEX Exclusions
 
@@ -33,5 +33,5 @@ Per-container VEX statements for `Syncthing` live alongside these SBOMs in [`vex
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `2.0.16` | `dc80aea826fe` | alpine 3.23.3 | 951 | 1 | 31C / 132H | 100.0 | [official--2.0.16__dc80aea826fe.cdx.json.gz](./archive/official--2.0.16__dc80aea826fe.cdx.json.gz) |
-| official | `2.0.15` | `f7e45beb583a` | alpine 3.23.3 | 951 | 1 | 24C / 107H | 100.0 | [official--2.0.15__f7e45beb583a.cdx.json.gz](./archive/official--2.0.15__f7e45beb583a.cdx.json.gz) |
+| official | `2.0.15` | `f7e45beb583a` | alpine 3.23.3 | 951 | 1 | 18C / 80H | 100.0 | [official--2.0.15__f7e45beb583a.cdx.json.gz](./archive/official--2.0.15__f7e45beb583a.cdx.json.gz) |
 | official | `latest` | `c28e86f5173b` | alpine 3.24.2 | 921 | 1 | 9C / 57H | 100.0 | [official--latest__c28e86f5173b.cdx.json.gz](./archive/official--latest__c28e86f5173b.cdx.json.gz) |

@@ -5,11 +5,11 @@
     "apps_count": 102,
     "apps_with_sboms": 102,
     "current_sboms": 971,
-    "archived_sboms": 544,
+    "archived_sboms": 547,
     "vex_placeholders_created": 0,
     "apps_with_vex": 0,
-    "new_files_written": 7,
-    "files_moved_to_archive": 9,
+    "new_files_written": 3,
+    "files_moved_to_archive": 5,
     "current_limit": 10
   },
   "apps": [
@@ -106,7 +106,7 @@
       "name": "ClickHouse",
       "category": "Databases",
       "current_count": 10,
-      "archived_count": 37,
+      "archived_count": 39,
       "vex_statement_count": 0
     },
     {
@@ -442,7 +442,7 @@
       "name": "n8n",
       "category": "Automation & Workflows",
       "current_count": 10,
-      "archived_count": 58,
+      "archived_count": 59,
       "vex_statement_count": 0
     },
     {

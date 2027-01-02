@@ -7,7 +7,7 @@ High-performance self-hosted photo and video management solution.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2027-01-01T13:54:10+00:00
+- **Last Updated:** 2027-01-02T12:45:10+00:00
 
 ## VEX Exclusions
 
@@ -17,7 +17,7 @@ Per-container VEX statements for `Immich` live alongside these SBOMs in [`vex.op
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `release` | `beddd332b338` | debian 13.8 | 8472 | 0 | 4C / 109H | 100.0 | [official--release__beddd332b338.cdx.json.gz](./current/official--release__beddd332b338.cdx.json.gz) |
+| official | `release` | `beddd332b338` | debian 13.8 | 8472 | 0 | 13C / 141H | 100.0 | [official--release__beddd332b338.cdx.json.gz](./current/official--release__beddd332b338.cdx.json.gz) |
 | official | `v1.130.3` | `748106ac44b5` | debian | 10009 | 5 | 74C / 535H | 100.0 | [official--v1.130.3__748106ac44b5.cdx.json.gz](./current/official--v1.130.3__748106ac44b5.cdx.json.gz) |
 | official | `v1.130.2` | `f03db5cd704c` | debian | 10009 | 5 | 74C / 535H | 100.0 | [official--v1.130.2__f03db5cd704c.cdx.json.gz](./current/official--v1.130.2__f03db5cd704c.cdx.json.gz) |
 | official | `v1.130.1` | `459e94b043f2` | debian | 10009 | 5 | 74C / 535H | 100.0 | [official--v1.130.1__459e94b043f2.cdx.json.gz](./current/official--v1.130.1__459e94b043f2.cdx.json.gz) |
@@ -33,6 +33,6 @@ Per-container VEX statements for `Immich` live alongside these SBOMs in [`vex.op
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `v1.125.7` | `67d758fe1b25` | debian | 10033 | 5 | 75C / 538H | 100.0 | [official--v1.125.7__67d758fe1b25.cdx.json.gz](./archive/official--v1.125.7__67d758fe1b25.cdx.json.gz) |
+| official | `release` | `be19f9297929` | debian 13.8 | 8464 | 0 | 4C / 118H | 100.0 | [official--release__be19f9297929.cdx.json.gz](./archive/official--release__be19f9297929.cdx.json.gz) |
 | official | `release` | `ddf4f32a1ad2` | debian 13.7 | 8256 | 0 | 6C / 194H | 100.0 | [official--release__ddf4f32a1ad2.cdx.json.gz](./archive/official--release__ddf4f32a1ad2.cdx.json.gz) |
-| official | `release` | `be19f9297929` | debian 13.8 | 8464 | 0 | 4C / 109H | 100.0 | [official--release__be19f9297929.cdx.json.gz](./archive/official--release__be19f9297929.cdx.json.gz) |
 | official | `release` | `17eee2e51be1` | debian 13.7 | 8256 | 0 | 15C / 223H | 100.0 | [official--release__17eee2e51be1.cdx.json.gz](./archive/official--release__17eee2e51be1.cdx.json.gz) |

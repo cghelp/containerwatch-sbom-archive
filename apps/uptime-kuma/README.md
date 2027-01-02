@@ -7,7 +7,7 @@ Fancy self-hosted uptime monitoring and status page application.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2027-01-01T13:54:10+00:00
+- **Last Updated:** 2027-01-02T12:45:10+00:00
 
 ## VEX Exclusions
 
@@ -19,18 +19,18 @@ Per-container VEX statements for `Uptime Kuma` live alongside these SBOMs in [`v
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `latest` | `88f41c2fcf67` | debian 10.13 | 7253 | 1 | 31C / 232H | 100.0 | [official--latest__88f41c2fcf67.cdx.json.gz](./current/official--latest__88f41c2fcf67.cdx.json.gz) |
 | official | `1` | `88f41c2fcf67` | debian 10.13 | 7253 | 1 | 31C / 232H | 100.0 | [official--1__88f41c2fcf67.cdx.json.gz](./current/official--1__88f41c2fcf67.cdx.json.gz) |
-| official | `2.5.13` | `42cb991ea774` | debian 12.15 | 17338 | 1 | 132C / 611H | 100.0 | [official--2.5.13__42cb991ea774.cdx.json.gz](./current/official--2.5.13__42cb991ea774.cdx.json.gz) |
-| official | `2.5.12` | `bc81e600a1b1` | debian 12.15 | 17337 | 1 | 132C / 611H | 100.0 | [official--2.5.12__bc81e600a1b1.cdx.json.gz](./current/official--2.5.12__bc81e600a1b1.cdx.json.gz) |
-| official | `2.5.11` | `40c577ada948` | debian 12.15 | 17337 | 1 | 132C / 614H | 100.0 | [official--2.5.11__40c577ada948.cdx.json.gz](./current/official--2.5.11__40c577ada948.cdx.json.gz) |
-| official | `2.5.10` | `79e2757483d2` | debian 12.15 | 17335 | 1 | 130C / 616H | 100.0 | [official--2.5.10__79e2757483d2.cdx.json.gz](./current/official--2.5.10__79e2757483d2.cdx.json.gz) |
-| official | `2.5.9` | `92eb954ce9a6` | debian 12.15 | 17320 | 2 | 166C / 926H | 100.0 | [official--2.5.9__92eb954ce9a6.cdx.json.gz](./current/official--2.5.9__92eb954ce9a6.cdx.json.gz) |
-| official | `2.5.8` | `a3d1aa0de332` | debian 12.15 | 17320 | 2 | 166C / 929H | 100.0 | [official--2.5.8__a3d1aa0de332.cdx.json.gz](./current/official--2.5.8__a3d1aa0de332.cdx.json.gz) |
-| official | `2.5.7` | `2e1a606449aa` | debian 12.15 | 17322 | 2 | 166C / 931H | 100.0 | [official--2.5.7__2e1a606449aa.cdx.json.gz](./current/official--2.5.7__2e1a606449aa.cdx.json.gz) |
-| official | `2.5.6` | `99286a05eb86` | debian 12.14 | 17234 | 5 | 543C / 1984H | 100.0 | [official--2.5.6__99286a05eb86.cdx.json.gz](./current/official--2.5.6__99286a05eb86.cdx.json.gz) |
+| official | `2.5.13` | `42cb991ea774` | debian 12.15 | 17338 | 1 | 145C / 654H | 100.0 | [official--2.5.13__42cb991ea774.cdx.json.gz](./current/official--2.5.13__42cb991ea774.cdx.json.gz) |
+| official | `2.5.12` | `bc81e600a1b1` | debian 12.15 | 17337 | 1 | 145C / 654H | 100.0 | [official--2.5.12__bc81e600a1b1.cdx.json.gz](./current/official--2.5.12__bc81e600a1b1.cdx.json.gz) |
+| official | `2.5.11` | `40c577ada948` | debian 12.15 | 17337 | 1 | 145C / 657H | 100.0 | [official--2.5.11__40c577ada948.cdx.json.gz](./current/official--2.5.11__40c577ada948.cdx.json.gz) |
+| official | `2.5.10` | `79e2757483d2` | debian 12.15 | 17335 | 1 | 143C / 659H | 100.0 | [official--2.5.10__79e2757483d2.cdx.json.gz](./current/official--2.5.10__79e2757483d2.cdx.json.gz) |
+| official | `2.5.9` | `92eb954ce9a6` | debian 12.15 | 17320 | 2 | 179C / 969H | 100.0 | [official--2.5.9__92eb954ce9a6.cdx.json.gz](./current/official--2.5.9__92eb954ce9a6.cdx.json.gz) |
+| official | `2.5.8` | `a3d1aa0de332` | debian 12.15 | 17320 | 2 | 179C / 972H | 100.0 | [official--2.5.8__a3d1aa0de332.cdx.json.gz](./current/official--2.5.8__a3d1aa0de332.cdx.json.gz) |
+| official | `2.5.7` | `2e1a606449aa` | debian 12.15 | 17322 | 2 | 179C / 974H | 100.0 | [official--2.5.7__2e1a606449aa.cdx.json.gz](./current/official--2.5.7__2e1a606449aa.cdx.json.gz) |
+| official | `2.5.6` | `99286a05eb86` | debian 12.14 | 17234 | 5 | 558C / 2039H | 100.0 | [official--2.5.6__99286a05eb86.cdx.json.gz](./current/official--2.5.6__99286a05eb86.cdx.json.gz) |
 
 ## Archived Releases (Historical — Older than 10 Releases)
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `2.5.5` | `22f93b4ee7d9` | debian 12.14 | 17234 | 5 | 543C / 1986H | 100.0 | [official--2.5.5__22f93b4ee7d9.cdx.json.gz](./archive/official--2.5.5__22f93b4ee7d9.cdx.json.gz) |
-| official | `2.5.4` | `50a107108f28` | debian 12.14 | 17232 | 5 | 543C / 1986H | 100.0 | [official--2.5.4__50a107108f28.cdx.json.gz](./archive/official--2.5.4__50a107108f28.cdx.json.gz) |
+| official | `2.5.5` | `22f93b4ee7d9` | debian 12.14 | 17234 | 5 | 558C / 2041H | 100.0 | [official--2.5.5__22f93b4ee7d9.cdx.json.gz](./archive/official--2.5.5__22f93b4ee7d9.cdx.json.gz) |
+| official | `2.5.4` | `50a107108f28` | debian 12.14 | 17232 | 5 | 547C / 2000H | 100.0 | [official--2.5.4__50a107108f28.cdx.json.gz](./archive/official--2.5.4__50a107108f28.cdx.json.gz) |

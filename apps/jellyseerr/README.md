@@ -7,7 +7,7 @@ Open-source media request and discovery manager for Jellyfin, Emby, and Plex.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2027-01-01T13:54:10+00:00
+- **Last Updated:** 2027-01-02T12:45:10+00:00
 
 ## VEX Exclusions
 
@@ -32,4 +32,4 @@ Per-container VEX statements for `Jellyseerr` live alongside these SBOMs in [`ve
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `2.3.0` | `54dbb8d97c52` | alpine 3.21.2 | 5906 | 2 | 17C / 184H | 100.0 | [official--2.3.0__54dbb8d97c52.cdx.json.gz](./archive/official--2.3.0__54dbb8d97c52.cdx.json.gz) |
+| official | `2.3.0` | `54dbb8d97c52` | alpine 3.21.2 | 5906 | 2 | 21C / 194H | 100.0 | [official--2.3.0__54dbb8d97c52.cdx.json.gz](./archive/official--2.3.0__54dbb8d97c52.cdx.json.gz) |

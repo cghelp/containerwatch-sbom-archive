@@ -7,7 +7,7 @@ Open-source no-code workflow automation alternative with AI agent flows.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2027-01-01T13:54:10+00:00
+- **Last Updated:** 2027-01-02T12:45:10+00:00
 
 ## VEX Exclusions
 
@@ -17,10 +17,10 @@ Per-container VEX statements for `Activepieces` live alongside these SBOMs in [`
 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
-| official | `latest` | `bbc48fa5a77b` | debian 12.15 | 12195 | 1 | 15C / 175H | 100.0 | [official--latest__bbc48fa5a77b.cdx.json.gz](./current/official--latest__bbc48fa5a77b.cdx.json.gz) |
-| official | `0.95.0` | `bbc48fa5a77b` | debian 12.15 | 12195 | 1 | 15C / 175H | 100.0 | [official--0.95.0__bbc48fa5a77b.cdx.json.gz](./current/official--0.95.0__bbc48fa5a77b.cdx.json.gz) |
-| official | `0.94.0` | `24bb1e5e1a0c` | debian 12.15 | 12200 | 1 | 17C / 179H | 100.0 | [official--0.94.0__24bb1e5e1a0c.cdx.json.gz](./current/official--0.94.0__24bb1e5e1a0c.cdx.json.gz) |
-| official | `0.93.0` | `6ed79f941fd4` | debian 12.15 | 12206 | 2 | 18C / 179H | 100.0 | [official--0.93.0__6ed79f941fd4.cdx.json.gz](./current/official--0.93.0__6ed79f941fd4.cdx.json.gz) |
+| official | `latest` | `bbc48fa5a77b` | debian 12.15 | 12195 | 1 | 27C / 207H | 100.0 | [official--latest__bbc48fa5a77b.cdx.json.gz](./current/official--latest__bbc48fa5a77b.cdx.json.gz) |
+| official | `0.95.0` | `bbc48fa5a77b` | debian 12.15 | 12195 | 1 | 27C / 207H | 100.0 | [official--0.95.0__bbc48fa5a77b.cdx.json.gz](./current/official--0.95.0__bbc48fa5a77b.cdx.json.gz) |
+| official | `0.94.0` | `24bb1e5e1a0c` | debian 12.15 | 12200 | 1 | 29C / 211H | 100.0 | [official--0.94.0__24bb1e5e1a0c.cdx.json.gz](./current/official--0.94.0__24bb1e5e1a0c.cdx.json.gz) |
+| official | `0.93.0` | `6ed79f941fd4` | debian 12.15 | 12206 | 2 | 30C / 211H | 100.0 | [official--0.93.0__6ed79f941fd4.cdx.json.gz](./current/official--0.93.0__6ed79f941fd4.cdx.json.gz) |
 | official | `0.92.3` | `4b719ac8cb9a` | debian 11.11 | 12453 | 2 | 32C / 235H | 100.0 | [official--0.92.3__4b719ac8cb9a.cdx.json.gz](./current/official--0.92.3__4b719ac8cb9a.cdx.json.gz) |
 | official | `0.92.2` | `3e49e72cc25e` | debian 11.11 | 12451 | 2 | 32C / 235H | 100.0 | [official--0.92.2__3e49e72cc25e.cdx.json.gz](./current/official--0.92.2__3e49e72cc25e.cdx.json.gz) |
 | official | `0.92.1` | `783934afd05d` | debian 11.11 | 12451 | 2 | 32C / 237H | 100.0 | [official--0.92.1__783934afd05d.cdx.json.gz](./current/official--0.92.1__783934afd05d.cdx.json.gz) |

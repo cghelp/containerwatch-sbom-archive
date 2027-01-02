@@ -7,7 +7,7 @@ Self-hosted audiobook and podcast server with mobile client support.
 - **Submit a VEX Exclusion:** [Submit VEX Form](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=submit-vex.yml)
 - **Request Pro Watchlist Early Access:** [Open Request](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=early-access.yml)
 - **Request Another Platform / Container:** [Suggest Container](https://github.com/cghelp/containerwatch-sbom-archive/issues/new?template=request-platform.yml)
-- **Last Updated:** 2027-01-01T13:54:10+00:00
+- **Last Updated:** 2027-01-02T12:45:10+00:00
 
 ## VEX Exclusions
 
@@ -33,7 +33,7 @@ Per-container VEX statements for `Audiobookshelf` live alongside these SBOMs in 
 | Variant | Tag | Digest | Base OS | Pkgs | KEV | Crit / High | Risk | SBOM File |
 | --- | --- | --- | --- | ---: | ---: | --- | ---: | --- |
 | official | `2.35.1` | `54a0f832278d` | alpine 3.23.4 | 2427 | 1 | 16C / 272H | 100.0 | [official--2.35.1__54a0f832278d.cdx.json.gz](./archive/official--2.35.1__54a0f832278d.cdx.json.gz) |
-| official | `2.35.0` | `501b8add626d` | alpine 3.23.4 | 2427 | 1 | 13C / 246H | 100.0 | [official--2.35.0__501b8add626d.cdx.json.gz](./archive/official--2.35.0__501b8add626d.cdx.json.gz) |
-| official | `2.34.0` | `4ac90a4f6669` | alpine 3.23.4 | 2427 | 1 | 13C / 246H | 100.0 | [official--2.34.0__4ac90a4f6669.cdx.json.gz](./archive/official--2.34.0__4ac90a4f6669.cdx.json.gz) |
+| official | `2.35.0` | `501b8add626d` | alpine 3.23.4 | 2427 | 1 | 12C / 238H | 100.0 | [official--2.35.0__501b8add626d.cdx.json.gz](./archive/official--2.35.0__501b8add626d.cdx.json.gz) |
+| official | `2.34.0` | `4ac90a4f6669` | alpine 3.23.4 | 2427 | 1 | 12C / 238H | 100.0 | [official--2.34.0__4ac90a4f6669.cdx.json.gz](./archive/official--2.34.0__4ac90a4f6669.cdx.json.gz) |
 | official | `latest` | `e7172e673298` | alpine 3.25.0 | 2329 | 0 | 3C / 98H | 100.0 | [official--latest__e7172e673298.cdx.json.gz](./archive/official--latest__e7172e673298.cdx.json.gz) |
 | official | `latest` | `9f2c6ed529f7` | alpine 3.25.1 | 2473 | 0 | 3C / 98H | 100.0 | [official--latest__9f2c6ed529f7.cdx.json.gz](./archive/official--latest__9f2c6ed529f7.cdx.json.gz) |
